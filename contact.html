@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact Us | Naivas Supermarket Kenya</title>
+<meta name="description" content="Get in touch with Naivas Supermarket Kenya — customer care, careers, corporate B2B, fraud awareness and more. Call 0711 080 000 or send us a message online." />
+
+<link rel="icon" type="image/png" href="images/favicon.png" />
+<link rel="apple-touch-icon" href="images/favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<style>
+:root{
+  --green:#006837; --green-deep:#1b4d3e; --orange:#F7941D; --orange-soft:#FFF1E0;
+  --cream:#FDF6EC; --text:#1F2937; --muted:#6B7280; --white:#FFFFFF; --border:#E5E7EB;
+  --radius:18px; --shadow:0 10px 30px rgba(0,0,0,.08); --shadow-hover:0 18px 40px rgba(0,0,0,.12);
+  --max:1200px; --success:#15803d; --danger:#DC2626;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Poppins",sans-serif;color:var(--text);background:var(--white);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+.container{width:92%;max-width:var(--max);margin-inline:auto}
+section{scroll-margin-top:90px}
+
+/* ===== BUTTONS ===== */
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.7rem;border-radius:50px;font-weight:600;font-size:.95rem;transition:all .25s ease;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover:not(:disabled){background:#e07e0f;transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover:not(:disabled){background:var(--green-deep);transform:translateY(-2px)}
+.btn-outline{border-color:var(--white);color:#fff}
+.btn-outline:hover:not(:disabled){background:#fff;color:var(--green)}
+.btn-ghost{background:#fff;border-color:var(--border);color:var(--text)}
+.btn-ghost:hover:not(:disabled){border-color:var(--orange);color:var(--orange)}
+.btn-sm{padding:.55rem 1.1rem;font-size:.82rem}
+.btn:disabled{opacity:.65;cursor:not-allowed;transform:none}
+
+/* ===== HEADER ===== */
+header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.45rem;color:var(--green)}
+.logo img{height:42px;width:auto}
+.logo span{color:var(--orange)}
+.nav-links{display:flex;gap:1.4rem;align-items:center}
+.nav-links a{font-size:.9rem;font-weight:500;color:var(--text);position:relative;padding:.25rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-3px;width:0;height:2.5px;background:var(--orange);transition:width .25s ease}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-links a.active{color:var(--green);font-weight:600}
+.nav-cta{display:flex;gap:.6rem;align-items:center}
+.nav-cta .btn{padding:.6rem 1.2rem;font-size:.85rem}
+.menu-toggle{display:none;background:none;border:none;font-size:1.5rem;color:var(--green);cursor:pointer}
+
+/* ===== HERO ===== */
+.contact-hero{position:relative;min-height:52vh;display:flex;align-items:center;
+  background:linear-gradient(100deg,rgba(0,104,55,.94) 0%,rgba(27,77,62,.88) 60%,rgba(0,0,0,.35) 100%),
+  url("https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  color:#fff;padding:3rem 0}
+.contact-hero .hero-content{max-width:700px;text-align:center;margin:0 auto}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(247,148,29,.2);border:1px solid rgba(247,148,29,.6);color:#FFD8A8;padding:.35rem 1rem;border-radius:50px;font-size:.78rem;font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-bottom:1rem}
+.contact-hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.15;font-weight:800;margin-bottom:1rem}
+.contact-hero h1 span{color:var(--orange)}
+.contact-hero p{font-size:1.02rem;opacity:.92;max-width:560px;margin:0 auto 1.6rem}
+.hero-pills{display:flex;gap:.55rem;justify-content:center;flex-wrap:wrap}
+.hero-pill{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;padding:.35rem 1rem;border-radius:50px;font-size:.78rem;font-weight:600;display:inline-flex;align-items:center;gap:.4rem}
+.hero-pill i{color:var(--orange);font-size:.75rem}
+
+/* ===== SECTION HEADS ===== */
+.section-head{text-align:center;max-width:680px;margin:0 auto 2.2rem}
+.section-tag{color:var(--orange);font-weight:700;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.2rem);font-weight:800;margin:.4rem 0 .5rem;color:var(--green-deep)}
+.section-head p{color:var(--muted);font-size:.95rem}
+
+/* ===== QUICK CONTACT CARDS ===== */
+.quick-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.quick-card{background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:1.7rem 1.4rem;text-align:center;transition:transform .25s,box-shadow .25s;border-top:4px solid var(--orange)}
+.quick-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.quick-card.phone{border-top-color:var(--green)}
+.quick-card.email{border-top-color:var(--orange)}
+.quick-card.hq{border-top-color:var(--green-deep)}
+.quick-card.hours{border-top-color:var(--orange)}
+.quick-icon{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-size:1.4rem;margin:0 auto 1rem;color:#fff}
+.quick-card.phone .quick-icon{background:linear-gradient(135deg,#00A651,var(--green))}
+.quick-card.email .quick-icon{background:linear-gradient(135deg,var(--orange),#B45309)}
+.quick-card.hq .quick-icon{background:linear-gradient(135deg,var(--green-deep),#0F2E24)}
+.quick-card.hours .quick-icon{background:linear-gradient(135deg,#F59E0B,#D97706)}
+.quick-card h3{font-size:1rem;font-weight:800;color:var(--green-deep);margin-bottom:.3rem}
+.quick-card p{font-size:.82rem;color:var(--muted);margin-bottom:.65rem;line-height:1.6}
+.quick-card a{font-size:.9rem;font-weight:700;color:var(--green);word-break:break-word}
+.quick-card a:hover{color:var(--orange)}
+
+/* ===== MAIN CONTACT SECTION (FORM + DEPARTMENTS) ===== */
+.contact-main{display:grid;grid-template-columns:1.3fr 0.7fr;gap:2rem;align-items:flex-start}
+
+/* ===== FORM ===== */
+.form-card{background:#fff;border-radius:22px;box-shadow:var(--shadow);padding:2rem}
+.form-card h2{font-size:clamp(1.4rem,2.6vw,1.8rem);font-weight:800;color:var(--green-deep);margin-bottom:.35rem}
+.form-card .form-sub{color:var(--muted);font-size:.88rem;margin-bottom:1.4rem}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:.95rem 1.1rem}
+.form-group{display:flex;flex-direction:column;gap:.32rem}
+.form-group.full{grid-column:1 / -1}
+.form-group label{font-size:.8rem;font-weight:600;color:var(--text)}
+.req{color:var(--danger)}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:.75rem .9rem;border:2px solid var(--border);border-radius:10px;font-family:inherit;font-size:.88rem;background:#fff;transition:border-color .2s}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(247,148,29,.12)}
+.form-group textarea{resize:vertical;min-height:110px}
+.form-group .hint{font-size:.72rem;color:var(--muted)}
+.char-counter{font-size:.72rem;color:var(--muted);text-align:right;margin-top:.2rem}
+.char-counter.warn{color:var(--danger);font-weight:600}
+
+.error-summary{display:none;background:#FEF2F2;border:2px solid var(--danger);border-radius:14px;padding:1.1rem 1.3rem;margin-bottom:1.3rem}
+.error-summary h4{color:var(--danger);font-size:.95rem;font-weight:700;display:flex;align-items:center;gap:.5rem;margin-bottom:.5rem}
+.error-summary p{font-size:.84rem;color:#7F1D1D;margin-bottom:.6rem}
+.error-summary ul{list-style:none;display:flex;flex-direction:column;gap:.32rem}
+.error-summary li{font-size:.82rem;color:#7F1D1D;display:flex;gap:.5rem;align-items:flex-start}
+.error-summary li i{color:var(--danger);margin-top:.3rem;font-size:.7rem}
+
+.form-actions{margin-top:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap}
+.form-actions .btn{flex:1;justify-content:center;min-width:160px}
+
+/* Success */
+.success-box{display:none;background:#F0FDF4;border:2px solid var(--green);border-radius:22px;padding:2.5rem 1.8rem;text-align:center;max-width:640px;margin:1rem auto 0}
+.success-box i.big{font-size:3rem;color:var(--green);margin-bottom:.8rem}
+.success-box h2{font-size:1.5rem;font-weight:800;color:var(--green-deep);margin-bottom:.4rem}
+.success-box p{color:var(--muted);font-size:.9rem;margin-bottom:.5rem}
+.ref-box{background:#fff;border-radius:12px;padding:.7rem 1.2rem;display:inline-block;font-weight:800;color:var(--green);font-size:1.1rem;letter-spacing:1px;box-shadow:0 4px 14px rgba(0,0,0,.06);margin:.6rem 0 1rem}
+.success-box .btn-group{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:.8rem}
+
+/* ===== DEPARTMENTS ===== */
+.dept-card{background:var(--cream);border-radius:22px;padding:1.6rem;box-shadow:var(--shadow);position:sticky;top:90px}
+.dept-card h3{font-size:1.05rem;font-weight:800;color:var(--green-deep);margin-bottom:.9rem;display:flex;align-items:center;gap:.5rem}
+.dept-card h3 i{color:var(--orange)}
+.dept-list{display:flex;flex-direction:column;gap:.85rem}
+.dept-item{background:#fff;border-radius:12px;padding:.85rem 1rem;border-left:4px solid var(--orange);transition:transform .2s,box-shadow .2s}
+.dept-item:hover{transform:translateX(4px);box-shadow:0 4px 14px rgba(0,0,0,.06)}
+.dept-item strong{display:block;font-size:.85rem;color:var(--green-deep);font-weight:700;margin-bottom:.15rem}
+.dept-item span{display:block;font-size:.78rem;color:var(--muted);line-height:1.55}
+.dept-item a{color:var(--green);font-weight:600;font-size:.78rem}
+.dept-item a:hover{text-decoration:underline}
+
+/* ===== HQ + REGIONAL OFFICES ===== */
+.offices-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.office-card{background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:1.5rem 1.4rem;border-top:4px solid var(--green);transition:transform .25s,box-shadow .25s}
+.office-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.office-card h3{font-size:1rem;font-weight:800;color:var(--green-deep);margin-bottom:.6rem;display:flex;align-items:center;gap:.45rem}
+.office-card h3 i{color:var(--orange);font-size:.9rem}
+.office-info{font-size:.85rem;color:var(--text);display:flex;gap:.5rem;align-items:flex-start;margin-bottom:.5rem}
+.office-info i{color:var(--green);font-size:.78rem;margin-top:.35rem;flex-shrink:0}
+.office-info span{line-height:1.55}
+
+/* ===== SOCIAL CARDS ===== */
+.social-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.social-card{background:#fff;border-radius:14px;box-shadow:var(--shadow);padding:1.3rem 1rem;text-align:center;transition:transform .25s,box-shadow .25s;color:var(--text)}
+.social-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);color:#fff}
+.social-card.insta:hover{background:linear-gradient(135deg,#F58529,#DD2A7B,#8134AF)}
+.social-card.fb:hover{background:linear-gradient(135deg,#1877F2,#0A66C2)}
+.social-card.x:hover{background:linear-gradient(135deg,#000,#333)}
+.social-card.wa:hover{background:linear-gradient(135deg,#25D366,#128C7E)}
+.social-icon{width:52px;height:52px;border-radius:50%;background:var(--orange-soft);color:var(--orange);display:grid;place-items:center;font-size:1.3rem;margin:0 auto .8rem;transition:all .25s}
+.social-card:hover .social-icon{background:rgba(255,255,255,.2);color:#fff}
+.social-card strong{display:block;font-size:.9rem;font-weight:700;margin-bottom:.15rem}
+.social-card span{font-size:.75rem;opacity:.75}
+
+/* ===== FRAUD WARNING ===== */
+.fraud-warning{background:linear-gradient(135deg,#FEF3C7,#FDE68A);border:2px solid #D97706;border-radius:20px;padding:1.8rem 1.6rem;display:flex;gap:1rem;align-items:flex-start;box-shadow:var(--shadow)}
+.fraud-icon{width:56px;height:56px;border-radius:50%;background:#D97706;color:#fff;display:grid;place-items:center;font-size:1.5rem;flex-shrink:0}
+.fraud-content h3{font-size:1.05rem;font-weight:800;color:#7C2D12;margin-bottom:.5rem}
+.fraud-content p{font-size:.87rem;color:#7C2D12;line-height:1.7;margin-bottom:.6rem}
+.fraud-content strong{color:#991B1B}
+.fraud-content ul{display:flex;flex-direction:column;gap:.35rem;margin-top:.5rem}
+.fraud-content ul li{font-size:.82rem;color:#7C2D12;display:flex;gap:.5rem;align-items:flex-start}
+.fraud-content ul i{color:#D97706;margin-top:.3rem;font-size:.72rem}
+
+/* ===== QUICK LINKS ===== */
+.qlink-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.qlink-card{background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:1.5rem 1.3rem;text-align:center;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;align-items:center}
+.qlink-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.qlink-icon{width:54px;height:54px;border-radius:14px;background:var(--orange-soft);color:var(--orange);display:grid;place-items:center;font-size:1.4rem;margin-bottom:.85rem}
+.qlink-card h3{font-size:.95rem;font-weight:800;color:var(--green-deep);margin-bottom:.35rem}
+.qlink-card p{font-size:.8rem;color:var(--muted);line-height:1.6;margin-bottom:.9rem;flex:1}
+.qlink-card .btn{margin-top:auto}
+
+/* ===== CTA BANNER ===== */
+.cta-banner{background:linear-gradient(120deg,var(--green) 0%,var(--green-deep) 100%);color:#fff;border-radius:24px;padding:2.5rem 1.8rem;text-align:center;box-shadow:var(--shadow)}
+.cta-banner h2{font-size:clamp(1.4rem,2.8vw,2rem);font-weight:800;margin-bottom:.6rem}
+.cta-banner p{font-size:.95rem;opacity:.9;max-width:560px;margin:0 auto 1.3rem}
+.cta-banner .btn-group{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+
+/* ===== FOOTER ===== */
+footer{background:var(--green-deep);color:#D1D5DB;padding:3.5rem 0 1.5rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2.5rem}
+.footer-brand .logo{color:#fff;margin-bottom:.8rem}
+.footer-brand p{font-size:.85rem;line-height:1.8;opacity:.8}
+.footer-col h4{color:#fff;font-size:.95rem;font-weight:700;margin-bottom:1rem}
+.footer-col ul li{margin-bottom:.5rem}
+.footer-col ul li a{font-size:.85rem;opacity:.8;transition:opacity .2s,color .2s}
+.footer-col ul li a:hover{opacity:1;color:var(--orange)}
+.footer-contact li{display:flex;align-items:flex-start;gap:.6rem;font-size:.85rem;margin-bottom:.8rem;opacity:.85}
+.footer-contact i{color:var(--orange);margin-top:.2rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.3rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.8rem;opacity:.7}
+.social-links{display:flex;gap:.8rem;margin-top:1rem}
+.social-links a{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;transition:background .25s,transform .25s}
+.social-links a:hover{background:var(--orange);transform:translateY(-3px)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:992px){
+  .contact-main{grid-template-columns:1fr}
+  .dept-card{position:static}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{position:absolute;top:100%;left:0;width:100%;background:#fff;flex-direction:column;gap:0;padding:.5rem 0;box-shadow:0 12px 20px rgba(0,0,0,.08);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.8rem 5%;width:100%;border-bottom:1px solid #F3F4F6}
+  .nav-cta{display:none}
+  .contact-hero{min-height:44vh}
+  .form-card{padding:1.4rem}
+  .form-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .fraud-warning{flex-direction:column}
+}
+@media(max-width:480px){
+  .form-actions{flex-direction:column}
+  .form-actions .btn{width:100%}
+  .cta-banner .btn-group{flex-direction:column}
+  .cta-banner .btn{width:100%;justify-content:center}
+  .quick-grid,.offices-grid,.social-grid,.qlink-grid{grid-template-columns:1fr}
+  .success-box .btn-group{flex-direction:column}
+  .success-box .btn-group .btn{width:100%;justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo" aria-label="Naivas home">
+      <img src="images/naivas-logo.png" alt="Naivas Supermarket logo" />
+      <span>naivas</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="careers.html">Careers</a>
+      <a href="stores.html">Stores</a>
+      <a href="products.html">Products</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html" class="active">Contact</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="careers.html" class="btn btn-green">Join Our Team</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="contact-hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fa-solid fa-envelope"></i> Contact Us</div>
+      <h1>We’re here to <span>help you</span></h1>
+      <p>Whether it’s a question, feedback, or a business enquiry — reach out and our team will get back to you within 24 hours.</p>
+      <div class="hero-pills">
+        <span class="hero-pill"><i class="fa-solid fa-phone"></i> 0711 080 000</span>
+        <span class="hero-pill"><i class="fa-solid fa-envelope"></i> onlinesupport@naivas.co.ke</span>
+        <span class="hero-pill"><i class="fa-solid fa-clock"></i> 8 AM – 8 PM daily</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= QUICK CONTACT CARDS ================= -->
+<section style="padding:3rem 0 2rem">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Get in Touch</div>
+      <h2>Quick contact</h2>
+      <p>Pick the channel that works for you — we respond fast.</p>
+    </div>
+
+    <div class="quick-grid">
+      <div class="quick-card phone">
+        <div class="quick-icon"><i class="fa-solid fa-phone"></i></div>
+        <h3>Call Us</h3>
+        <p>Talk to our customer care team 7 days a week</p>
+        <a href="tel:+254711080000">0711 080 000</a>
+      </div>
+
+      <div class="quick-card email">
+        <div class="quick-icon"><i class="fa-solid fa-envelope"></i></div>
+        <h3>Email</h3>
+        <p>We reply within 24 hours</p>
+        <a href="mailto:onlinesupport@naivas.co.ke">onlinesupport@naivas.co.ke</a>
+      </div>
+
+      <div class="quick-card hq">
+        <div class="quick-icon"><i class="fa-solid fa-location-dot"></i></div>
+        <h3>Head Office</h3>
+        <p>Visit our headquarters</p>
+        <a href="stores.html">Sameer Industrial Park, Nairobi</a>
+      </div>
+
+      <div class="quick-card hours">
+        <div class="quick-icon"><i class="fa-solid fa-clock"></i></div>
+        <h3>Working Hours</h3>
+        <p>Customer care hours</p>
+        <a href="#form">Mon – Sun, 8 AM – 8 PM</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MAIN CONTACT FORM + DEPARTMENTS ================= -->
+<section id="form" style="padding:1rem 0 3rem">
+  <div class="container">
+    <div class="contact-main">
+
+      <!-- FORM -->
+      <div class="form-card" id="formCard">
+        <h2>Send us a message</h2>
+        <p class="form-sub">Fill in the form below and we’ll get back to you. Fields marked <span class="req">*</span> are required.</p>
+
+        <div class="error-summary" id="errorSummary"></div>
+
+        <form id="contactForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Full Name <span class="req">*</span></label>
+              <input type="text" id="fullName" placeholder="e.g. Jane Wanjiku Otieno" autocomplete="name" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address <span class="req">*</span></label>
+              <input type="email" id="email" placeholder="e.g. jane@example.com" autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number <span class="req">*</span></label>
+              <input type="tel" id="phone" placeholder="e.g. 0712345678" autocomplete="tel" />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject <span class="req">*</span></label>
+              <select id="subject">
+                <option value="">Select subject…</option>
+                <option>General Enquiry</option>
+                <option>Feedback &amp; Compliments</option>
+                <option>Complaint</option>
+                <option>Careers &amp; Recruitment</option>
+                <option>Corporate &amp; B2B</option>
+                <option>Fraud Report</option>
+                <option>Media &amp; Press</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="department">Route to Department <span class="req">*</span></label>
+              <select id="department">
+                <option value="">Select department…</option>
+                <option>Customer Care</option>
+                <option>Human Resources</option>
+                <option>Corporate &amp; B2B</option>
+                <option>Media &amp; Communications</option>
+                <option>Fraud &amp; Security</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="reference">Order / Reference Number <span class="hint">(optional)</span></label>
+              <input type="text" id="reference" placeholder="e.g. NVS-2025-482913" />
+            </div>
+
+            <div class="form-group full">
+              <label for="message">Your Message <span class="req">*</span></label>
+              <textarea id="message" placeholder="Type your message here… (min 20 characters)" maxlength="1000"></textarea>
+              <div class="char-counter" id="charCounter">0 / 1000</div>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="submitBtn">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+            <button type="button" class="btn btn-ghost" id="resetBtn">
+              <i class="fa-solid fa-rotate-left"></i> Reset Form
+            </button>
+          </div>
+        </form>
+
+        <!-- SUCCESS -->
+        <div class="success-box" id="successBox">
+          <i class="fa-solid fa-circle-check big"></i>
+          <h2>Message Sent!</h2>
+          <p>Thank you for getting in touch. Our team will respond within 24 hours.</p>
+          <div class="ref-box" id="refNumber">MSG-2025-000000</div>
+          <p style="font-size:.82rem">Please keep this reference number for follow-up.</p>
+          <div class="btn-group">
+            <button type="button" class="btn btn-green btn-sm" id="sendAnother">
+              <i class="fa-solid fa-plus"></i> Send Another Message
+            </button>
+            <a href="faq.html" class="btn btn-ghost btn-sm">
+              <i class="fa-solid fa-circle-question"></i> Check FAQs
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- DEPARTMENTS -->
+      <aside class="dept-card">
+        <h3><i class="fa-solid fa-address-book"></i> Department Contacts</h3>
+        <div class="dept-list">
+          <div class="dept-item">
+            <strong>Customer Care</strong>
+            <span>Orders, deliveries, complaints</span>
+            <a href="tel:+254711080000">0711 080 000</a><br>
+            <a href="mailto:onlinesupport@naivas.co.ke">onlinesupport@naivas.co.ke</a>
+          </div>
+          <div class="dept-item">
+            <strong>Careers &amp; Recruitment</strong>
+            <span>Jobs, applications, HR</span>
+            <a href="careers.html">Visit Careers Page</a>
+          </div>
+          <div class="dept-item">
+            <strong>Corporate &amp; B2B</strong>
+            <span>Bulk orders, invoicing, partnerships</span>
+            <a href="mailto:b2b@naivas.co.ke">b2b@naivas.co.ke</a>
+          </div>
+          <div class="dept-item">
+            <strong>Fraud &amp; Security</strong>
+            <span>Report suspicious activity</span>
+            <a href="mailto:security@naivas.co.ke">security@naivas.co.ke</a>
+          </div>
+          <div class="dept-item">
+            <strong>Media &amp; Press</strong>
+            <span>Interviews, press enquiries</span>
+            <a href="mailto:media@naivas.co.ke">media@naivas.co.ke</a>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= FRAUD WARNING ================= -->
+<section style="padding:1rem 0 3rem">
+  <div class="container">
+    <div class="fraud-warning">
+      <div class="fraud-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+      <div class="fraud-content">
+        <h3>Fraud Awareness Notice</h3>
+        <p>
+          Naivas Supermarket <strong>never asks for money</strong> during job recruitment, promotions or prize claims. Any message or call asking you to send money to a personal number, till number, or M-Pesa account that is not our official one is a <strong>scam</strong>.
+        </p>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> Official M-Pesa Till for application fees: <strong>5401672</strong></li>
+          <li><i class="fa-solid fa-check"></i> Official customer care: <strong>0711 080 000</strong></li>
+          <li><i class="fa-solid fa-check"></i> Official email domains end in <strong>@naivas.co.ke</strong></li>
+          <li><i class="fa-solid fa-check"></i> Report suspicious activity to <strong>security@naivas.co.ke</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HQ & REGIONAL OFFICES ================= -->
+<section style="padding:1rem 0 3rem">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Our Offices</div>
+      <h2>Find us in person</h2>
+      <p>Visit our head office or regional offices for in-person enquiries.</p>
+    </div>
+
+    <div class="offices-grid">
+      <div class="office-card">
+        <h3><i class="fa-solid fa-building"></i> Head Office</h3>
+        <div class="office-info"><i class="fa-solid fa-location-dot"></i><span>Sameer Industrial Park, Industrial Area, Nairobi</span></div>
+        <div class="office-info"><i class="fa-solid fa-phone"></i><span><a href="tel:+254711080000">0711 080 000</a></span></div>
+        <div class="office-info"><i class="fa-solid fa-envelope"></i><span><a href="mailto:onlinesupport@naivas.co.ke">onlinesupport@naivas.co.ke</a></span></div>
+        <div class="office-info"><i class="fa-solid fa-clock"></i><span>Mon – Fri: 8 AM – 5 PM<br>Sat: 9 AM – 1 PM</span></div>
+      </div>
+
+      <div class="office-card">
+        <h3><i class="fa-solid fa-building"></i> Coast Regional Office</h3>
+        <div class="office-info"><i class="fa-solid fa-location-dot"></i><span>Nyali Cinemax Complex, Malindi Road, Mombasa</span></div>
+        <div class="office-info"><i class="fa-solid fa-phone"></i><span><a href="tel:+254711080025">0711 080 025</a></span></div>
+        <div class="office-info"><i class="fa-solid fa-envelope"></i><span><a href="mailto:coast@naivas.co.ke">coast@naivas.co.ke</a></span></div>
+        <div class="office-info"><i class="fa-solid fa-clock"></i><span>Mon – Fri: 8 AM – 5 PM</span></div>
+      </div>
+
+      <div class="office-card">
+        <h3><i class="fa-solid fa-building"></i> Western Regional Office</h3>
+        <div class="office-info"><i class="fa-solid fa-location-dot"></i><span>Mega City Mall, Kisumu</span></div>
+        <div class="office-info"><i class="fa-solid fa-phone"></i><span><a href="tel:+254711080034">0711 080 034</a></span></div>
+        <div class="office-info"><i class="fa-solid fa-envelope"></i><span><a href="mailto:western@naivas.co.ke">western@naivas.co.ke</a></span></div>
+        <div class="office-info"><i class="fa-solid fa-clock"></i><span>Mon – Fri: 8 AM – 5 PM</span></div>
+      </div>
+
+      <div class="office-card">
+        <h3><i class="fa-solid fa-building"></i> Rift Valley Regional Office</h3>
+        <div class="office-info"><i class="fa-solid fa-location-dot"></i><span>Kenyatta Street, Eldoret CBD</span></div>
+        <div class="office-info"><i class="fa-solid fa-phone"></i><span><a href="tel:+254711080032">0711 080 032</a></span></div>
+        <div class="office-info"><i class="fa-solid fa-envelope"></i><span><a href="mailto:rift@naivas.co.ke">rift@naivas.co.ke</a></span></div>
+        <div class="office-info"><i class="fa-solid fa-clock"></i><span>Mon – Fri: 8 AM – 5 PM</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SOCIAL MEDIA ================= -->
+<section style="background:var(--cream);padding:3.5rem 0">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Follow Us</div>
+      <h2>Connect on social media</h2>
+      <p>Get the latest offers, new store openings and behind-the-scenes stories.</p>
+    </div>
+
+    <div class="social-grid">
+      <a href="https://www.instagram.com/naivas" target="_blank" rel="noopener" class="social-card insta">
+        <div class="social-icon"><i class="fa-brands fa-instagram"></i></div>
+        <strong>@naivas</strong>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/naivas" target="_blank" rel="noopener" class="social-card fb">
+        <div class="social-icon"><i class="fa-brands fa-facebook-f"></i></div>
+        <strong>Naivas</strong>
+        <span>Facebook</span>
+      </a>
+      <a href="https://twitter.com/naivas" target="_blank" rel="noopener" class="social-card x">
+        <div class="social-icon"><i class="fa-brands fa-x-twitter"></i></div>
+        <strong>@naivas</strong>
+        <span>X (Twitter)</span>
+      </a>
+      <a href="https://wa.me/254711080000" target="_blank" rel="noopener" class="social-card wa">
+        <div class="social-icon"><i class="fa-brands fa-whatsapp"></i></div>
+        <strong>+254 711 080 000</strong>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= QUICK LINKS ================= -->
+<section style="padding:3.5rem 0">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Explore More</div>
+      <h2>Looking for something else?</h2>
+      <p>These pages may have what you need.</p>
+    </div>
+
+    <div class="qlink-grid">
+      <div class="qlink-card">
+        <div class="qlink-icon"><i class="fa-solid fa-store"></i></div>
+        <h3>Find a Store</h3>
+        <p>Locate your nearest Naivas branch with directions.</p>
+        <a href="stores.html" class="btn btn-primary btn-sm">Store Locator</a>
+      </div>
+
+      <div class="qlink-card">
+        <div class="qlink-icon"><i class="fa-solid fa-briefcase"></i></div>
+        <h3>Careers</h3>
+        <p>Explore open positions and apply online.</p>
+        <a href="careers.html" class="btn btn-primary btn-sm">View Jobs</a>
+      </div>
+
+      <div class="qlink-card">
+        <div class="qlink-icon"><i class="fa-solid fa-circle-question"></i></div>
+        <h3>FAQ</h3>
+        <p>Answers to the most common questions.</p>
+        <a href="faq.html" class="btn btn-primary btn-sm">See FAQs</a>
+      </div>
+
+      <div class="qlink-card">
+        <div class="qlink-icon"><i class="fa-solid fa-headset"></i></div>
+        <h3>Services</h3>
+        <p>Delivery, loyalty, corporate solutions and more.</p>
+        <a href="services.html" class="btn btn-primary btn-sm">Our Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA BANNER ================= -->
+<section style="padding:1rem 0 3rem">
+  <div class="container">
+    <div class="cta-banner">
+      <h2>Need a quick answer?</h2>
+      <p>Our customer care team is one call away — 7 days a week, 8 AM to 8 PM.</p>
+      <div class="btn-group">
+        <a href="tel:+254711080000" class="btn btn-outline"><i class="fa-solid fa-phone"></i> Call 0711 080 000</a>
+        <a href="https://wa.me/254711080000" target="_blank" rel="noopener" class="btn btn-primary"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="images/naivas-logo.png" alt="Naivas logo" />
+          <span>naivas</span>
+        </div>
+        <p>Kenya’s leading retailer by financials and branch network. Homegrown since 1990, serving freshness, quality, variety and value.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Naivas</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="stores.html">Store Locator</a></li>
+          <li><a href="products.html">Products</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help &amp; Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="faq.html">Fraud Awareness</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>Get in Touch</h4>
+        <ul>
+          <li><i class="fa-solid fa-phone"></i> 0711 080 000</li>
+          <li><i class="fa-solid fa-envelope"></i> onlinesupport@naivas.co.ke</li>
+          <li><i class="fa-solid fa-location-dot"></i> Sameer Industrial Park, Nairobi</li>
+        </ul>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Naivas Supermarket. All rights reserved.</span>
+      <span>Built for learning • Hosted on GitHub Pages</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   HELPERS
+========================================================= */
+const $ = id => document.getElementById(id);
+const delay = ms => new Promise(r => setTimeout(r, ms));
+const PHONE_RE = /^(?:\+254|254|0)(7\d{8}|1\d{8})$/;
+const val = id => ($(id).value || "").trim();
+const cleanPhone = v => (v||"").replace(/\s+/g,"");
+
+/* =========================================================
+   FORM VALIDATION
+========================================================= */
+function validateForm(){
+  const errors = [];
+
+  if (!/^[A-Za-z\s'.-]{3,}$/.test(val("fullName")))
+    errors.push("Enter a valid full name (letters and spaces, at least 3 characters).");
+
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val("email")))
+    errors.push("Enter a valid email address.");
+
+  if (!PHONE_RE.test(cleanPhone(val("phone"))))
+    errors.push("Enter a valid Kenyan phone number (e.g. 0712345678).");
+
+  if (!val("subject"))
+    errors.push("Please select a subject.");
+
+  if (!val("department"))
+    errors.push("Please select the department to route your message to.");
+
+  if (val("message").length < 20)
+    errors.push("Your message must be at least 20 characters long.");
+
+  return errors;
+}
+
+function showErrors(errors){
+  const box = $("errorSummary");
+  box.innerHTML = `
+    <h4><i class="fa-solid fa-triangle-exclamation"></i> Please fix the following</h4>
+    <p>Found <strong>${errors.length}</strong> issue(s):</p>
+    <ul>${errors.map(e => `<li><i class="fa-solid fa-circle-exclamation"></i> ${e}</li>`).join("")}</ul>
+  `;
+  box.style.display = "block";
+  box.scrollIntoView({behavior:"smooth", block:"start"});
+}
+function hideErrors(){
+  $("errorSummary").style.display = "none";
+}
+
+/* =========================================================
+   CHARACTER COUNTER
+========================================================= */
+$("message").addEventListener("input", e => {
+  const len = e.target.value.length;
+  const c = $("charCounter");
+  c.textContent = `${len} / 1000`;
+  c.classList.toggle("warn", len > 950);
+});
+
+/* =========================================================
+   SUBMIT
+========================================================= */
+let submitting = false;
+
+$("contactForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  if (submitting) return;
+
+  hideErrors();
+  const errors = validateForm();
+
+  if (errors.length > 0){
+    showErrors(errors);
+    return;
+  }
+
+  /* Loading state */
+  submitting = true;
+  const btn = $("submitBtn");
+  const originalHtml = btn.innerHTML;
+  btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending message…';
+  btn.disabled = true;
+
+  await delay(1800);
+
+  /* Success */
+  const ref = "MSG-" + new Date().getFullYear() + "-" + Math.floor(100000 + Math.random()*900000);
+  $("refNumber").textContent = ref;
+
+  $("contactForm").style.display = "none";
+  $("errorSummary").style.display = "none";
+  $("successBox").style.display = "block";
+  $("successBox").scrollIntoView({behavior:"smooth", block:"center"});
+
+  btn.innerHTML = originalHtml;
+  btn.disabled = false;
+  submitting = false;
+});
+
+/* =========================================================
+   RESET FORM
+========================================================= */
+$("resetBtn").addEventListener("click", () => {
+  $("contactForm").reset();
+  $("charCounter").textContent = "0 / 1000";
+  $("charCounter").classList.remove("warn");
+  hideErrors();
+});
+
+/* =========================================================
+   SEND ANOTHER
+========================================================= */
+$("sendAnother").addEventListener("click", () => {
+  $("successBox").style.display = "none";
+  $("contactForm").style.display = "block";
+  $("contactForm").reset();
+  $("charCounter").textContent = "0 / 1000";
+  hideErrors();
+  $("formCard").scrollIntoView({behavior:"smooth", block:"start"});
+});
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+$("menuToggle").addEventListener("click", () => {
+  $("navLinks").classList.toggle("open");
+});
+</script>
+
+</body>
+</html>

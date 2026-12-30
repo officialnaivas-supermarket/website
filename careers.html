@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Careers at Naivas Supermarket Kenya | Apply Today</title>
+<meta name="description" content="Careers at Naivas Supermarket Kenya. Browse low, mid and high level jobs across 114+ branches and apply online in simple steps." />
+
+<link rel="icon" type="image/png" href="images/favicon.png" />
+<link rel="apple-touch-icon" href="images/favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<style>
+:root{
+  --green:#006837; --green-deep:#1b4d3e; --orange:#F7941D; --orange-soft:#FFF1E0;
+  --cream:#FDF6EC; --text:#1F2937; --muted:#6B7280; --white:#FFFFFF; --border:#E5E7EB;
+  --radius:18px; --shadow:0 10px 30px rgba(0,0,0,.08); --shadow-hover:0 18px 40px rgba(0,0,0,.12);
+  --max:1200px; --danger:#DC2626; --success:#15803d;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Poppins",sans-serif;color:var(--text);background:var(--white);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+.container{width:92%;max-width:var(--max);margin-inline:auto}
+section{scroll-margin-top:90px}
+
+/* ===== BUTTONS ===== */
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.7rem;border-radius:50px;font-weight:600;font-size:.95rem;transition:all .25s ease;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover:not(:disabled){background:#e07e0f;transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover:not(:disabled){background:var(--green-deep);transform:translateY(-2px)}
+.btn-outline{border-color:var(--white);color:#fff}
+.btn-outline:hover:not(:disabled){background:#fff;color:var(--green)}
+.btn-ghost{background:#fff;border-color:var(--border);color:var(--text)}
+.btn-ghost:hover:not(:disabled){border-color:var(--orange);color:var(--orange)}
+.btn-lg{width:100%;justify-content:center;padding:1rem 1.7rem;font-size:1.02rem}
+.btn:disabled{opacity:.65;cursor:not-allowed;transform:none}
+@keyframes btnPulse{
+  0%,100%{box-shadow:0 0 0 0 rgba(247,148,29,.55)}
+  50%{box-shadow:0 0 0 10px rgba(247,148,29,0)}
+}
+.btn.pulse{animation:btnPulse 1.8s infinite}
+
+/* ===== COPY BUTTON (brighter, text variant supported) ===== */
+.copy-btn{
+  background:var(--orange);color:#fff;border:none;cursor:pointer;
+  padding:.45rem .9rem;border-radius:10px;font-size:.78rem;font-weight:600;
+  display:inline-flex;align-items:center;gap:.4rem;transition:all .2s;
+  font-family:inherit;box-shadow:0 3px 8px rgba(247,148,29,.4);
+  white-space:nowrap;align-self:flex-start;
+}
+.copy-btn:hover{background:var(--green);transform:translateY(-1px);box-shadow:0 5px 12px rgba(0,104,55,.35)}
+.copy-btn:active{transform:translateY(0)}
+.copy-btn.copied{background:var(--green)}
+.copy-btn i{font-size:.85rem}
+.copy-btn-icon{padding:0;width:34px;height:34px;justify-content:center;border-radius:50%}
+.copy-btn-icon i{font-size:.95rem}
+.copy-row{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+
+/* ===== HEADER ===== */
+header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.45rem;color:var(--green)}
+.logo img{height:42px;width:auto}
+.logo span{color:var(--orange)}
+.nav-links{display:flex;gap:1.4rem;align-items:center}
+.nav-links a{font-size:.9rem;font-weight:500;color:var(--text);position:relative;padding:.25rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-3px;width:0;height:2.5px;background:var(--orange);transition:width .25s ease}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-links a.active{color:var(--green);font-weight:600}
+.nav-cta{display:flex;gap:.6rem;align-items:center}
+.nav-cta .btn{padding:.6rem 1.2rem;font-size:.85rem}
+.menu-toggle{display:none;background:none;border:none;font-size:1.5rem;color:var(--green);cursor:pointer}
+
+/* ===== HERO ===== */
+.careers-hero{position:relative;min-height:46vh;display:flex;align-items:center;
+  background:linear-gradient(100deg,rgba(0,104,55,.94) 0%,rgba(27,77,62,.88) 60%,rgba(0,0,0,.35) 100%),
+  url("https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  color:#fff;padding:3rem 0}
+.careers-hero .hero-content{max-width:680px}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(247,148,29,.2);border:1px solid rgba(247,148,29,.6);color:#FFD8A8;padding:.35rem 1rem;border-radius:50px;font-size:.78rem;font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-bottom:1rem}
+.careers-hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.15;font-weight:800;margin-bottom:.9rem}
+.careers-hero h1 span{color:var(--orange)}
+.careers-hero p{font-size:1rem;opacity:.92;max-width:560px}
+
+/* ===== SECTION HEADS ===== */
+.section-head{text-align:center;max-width:680px;margin:0 auto 2rem}
+.section-tag{color:var(--orange);font-weight:700;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.2rem);font-weight:800;margin:.4rem 0 .5rem;color:var(--green-deep)}
+.section-head p{color:var(--muted);font-size:.95rem}
+
+/* ===== JOB CONTROLS ===== */
+.jobs-controls{display:flex;flex-direction:column;gap:1rem;margin-bottom:1.6rem}
+.search-box{position:relative;max-width:480px;margin:0 auto;width:100%}
+.search-box i{position:absolute;left:1.1rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.9rem}
+.search-box input{width:100%;padding:.85rem 1.1rem .85rem 2.6rem;border:2px solid var(--border);border-radius:50px;font-family:inherit;font-size:.9rem;background:#fff;transition:border-color .2s}
+.search-box input:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(247,148,29,.12)}
+.filter-tabs{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}
+.filter-tab{background:#fff;border:2px solid var(--border);color:var(--text);padding:.55rem 1.2rem;border-radius:50px;font-weight:600;font-size:.82rem;cursor:pointer;font-family:inherit;transition:all .2s}
+.filter-tab:hover{border-color:var(--orange);color:var(--orange)}
+.filter-tab.active{background:var(--green);border-color:var(--green);color:#fff}
+
+/* ===== JOB ACCORDION ===== */
+.jobs-list{display:flex;flex-direction:column;gap:.8rem;max-width:900px;margin:0 auto}
+.job-item{background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.06);border-left:5px solid var(--green);overflow:hidden;transition:box-shadow .25s}
+.job-item:hover{box-shadow:var(--shadow-hover)}
+.job-item.low{border-left-color:var(--green)}
+.job-item.mid{border-left-color:var(--orange)}
+.job-item.high{border-left-color:var(--green-deep)}
+.job-header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.3rem;cursor:pointer;user-select:none;flex-wrap:wrap}
+.job-header-left{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;min-width:0}
+.job-header-left h3{font-size:1.05rem;font-weight:700;color:var(--green-deep)}
+.class-badge{font-size:.66rem;font-weight:700;letter-spacing:.5px;padding:.25rem .65rem;border-radius:50px;text-transform:uppercase;white-space:nowrap}
+.class-badge.low{background:#E8F5E9;color:var(--green)}
+.class-badge.mid{background:var(--orange-soft);color:#B45309}
+.class-badge.high{background:var(--green-deep);color:#fff}
+.job-header-right{display:flex;align-items:center;gap:1rem;font-size:.82rem;color:var(--muted)}
+.job-salary{font-weight:700;color:var(--green);font-size:.88rem}
+.expand-icon{transition:transform .25s;color:#fff;background:var(--orange);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;flex-shrink:0;box-shadow:0 3px 8px rgba(247,148,29,.4)}
+.job-item.expanded .expand-icon{transform:rotate(180deg)}
+.job-body{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.3rem}
+.job-item.expanded .job-body{max-height:1200px;padding-bottom:1.3rem}
+.job-body-inner{border-top:1px solid var(--border);padding-top:1rem}
+.job-desc{font-size:.9rem;color:var(--text);margin-bottom:1rem}
+.job-body h4{font-size:.82rem;text-transform:uppercase;letter-spacing:.5px;color:var(--orange);margin-bottom:.5rem;font-weight:700}
+.job-quals{display:flex;flex-direction:column;gap:.4rem;font-size:.87rem;color:var(--text);margin-bottom:1rem}
+.job-quals li{display:flex;gap:.5rem;align-items:flex-start}
+.job-quals i{color:var(--green);font-size:.72rem;margin-top:.35rem}
+.job-meta{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;font-size:.78rem;color:var(--muted);padding:.7rem 0;border-top:1px dashed var(--border);border-bottom:1px dashed var(--border);margin-bottom:.9rem}
+.job-meta i{color:var(--orange);margin-right:.3rem}
+.branch-label{display:block;font-size:.8rem;font-weight:600;color:var(--text);margin-bottom:.35rem}
+.card-branch{width:100%;padding:.7rem .9rem;border-radius:10px;border:2px solid var(--border);font-family:inherit;font-size:.88rem;background:#fff;cursor:pointer;transition:border-color .2s}
+.card-branch:focus{outline:none;border-color:var(--orange)}
+.apply-btn{margin-top:1rem;width:100%;justify-content:center}
+.no-jobs{text-align:center;padding:2rem;color:var(--muted);font-size:.95rem}
+
+/* ===== FORM WRAPPER + STEPS ===== */
+#apply{padding:2rem 0 3rem}
+.form-wrapper{background:#fff;border-radius:24px;box-shadow:var(--shadow);padding:2rem;max-width:900px;margin:0 auto}
+.form-wrapper h2{font-size:clamp(1.4rem,2.8vw,1.9rem);font-weight:800;color:var(--green-deep);margin-bottom:.3rem}
+.form-wrapper .sub{color:var(--muted);font-size:.88rem;margin-bottom:1.4rem}
+
+/* Step progress */
+.step-progress{display:flex;gap:.4rem;overflow-x:auto;padding:0 0 1rem 0;margin-bottom:1.4rem;border-bottom:1px solid var(--border);scrollbar-width:thin}
+.step-progress::-webkit-scrollbar{height:4px}
+.step-progress::-webkit-scrollbar-thumb{background:var(--border);border-radius:2px}
+.step-item{display:flex;align-items:center;gap:.45rem;flex-shrink:0;padding:.4rem .6rem;border-radius:8px;font-size:.78rem;font-weight:600;color:var(--muted);transition:all .25s}
+.step-item.active{color:var(--green-deep);background:var(--orange-soft)}
+.step-item.done{color:var(--green)}
+.step-num{width:22px;height:22px;border-radius:50%;background:var(--border);display:grid;place-items:center;font-size:.7rem;font-weight:800;color:#fff;flex-shrink:0}
+.step-item.active .step-num{background:var(--green)}
+.step-item.done .step-num{background:var(--green)}
+
+.step-panel{display:none;animation:fadeIn .3s ease}
+.step-panel.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.step-panel h3{font-size:1.05rem;font-weight:700;color:var(--green-deep);margin-bottom:1rem;display:flex;align-items:center;gap:.5rem}
+.step-panel h3 i{color:var(--orange)}
+
+/* Form grid */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:.95rem 1.1rem}
+.form-group{display:flex;flex-direction:column;gap:.32rem}
+.form-group.full{grid-column:1 / -1}
+.form-group label{font-size:.8rem;font-weight:600;color:var(--text)}
+.req{color:var(--danger)}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:.72rem .9rem;border:2px solid var(--border);border-radius:10px;font-family:inherit;font-size:.87rem;background:#fff;transition:border-color .2s}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{outline:none;border-color:var(--orange);box-shadow:0 0 0 3px rgba(247,148,29,.12)}
+.form-group textarea{resize:vertical;min-height:64px}
+.form-group .hint{font-size:.72rem;color:var(--muted)}
+.readonly{background:#F9FAFB !important;color:var(--muted)}
+
+/* Live confirm hint */
+.live-hint{font-size:.74rem;font-weight:600;min-height:1rem;margin-top:.15rem;display:flex;align-items:center;gap:.35rem}
+.live-hint.ok{color:var(--success)}
+.live-hint.err{color:var(--danger)}
+.live-hint i{font-size:.78rem}
+
+/* Step actions */
+.step-actions{display:flex;gap:.7rem;margin-top:1.6rem;flex-wrap:wrap}
+.step-actions .btn{flex:1;justify-content:center;min-width:130px}
+
+/* CV upload */
+.upload-box{border:2px dashed #D1D5DB;border-radius:12px;padding:1.2rem;text-align:center;background:#FAFAFA}
+.upload-box input[type=file]{display:none}
+.upload-btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--green);color:#fff;padding:.6rem 1.3rem;border-radius:50px;font-weight:600;font-size:.85rem;cursor:pointer;transition:background .2s}
+.upload-btn:hover{background:var(--green-deep)}
+.upload-note{font-size:.76rem;color:var(--muted);margin-top:.5rem}
+.progress-wrap{margin-top:.9rem;display:none}
+.progress-bar{height:10px;background:var(--border);border-radius:50px;overflow:hidden}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--orange),var(--green));border-radius:50px;transition:width .25s ease}
+.progress-status{font-size:.8rem;font-weight:600;margin-top:.4rem;color:var(--text)}
+.progress-status.success{color:var(--success)}
+.progress-status i{margin-right:.3rem}
+
+/* Payment box */
+.payment-box{background:linear-gradient(135deg,#FFF7ED,#FFF1E0);border:2px solid var(--orange);border-radius:16px;padding:1.4rem;margin-bottom:1.2rem}
+.payment-box .pay-head{display:flex;align-items:center;gap:.6rem;font-weight:800;color:var(--green-deep);font-size:1.02rem;margin-bottom:.4rem}
+.payment-box .pay-head i{color:var(--orange);font-size:1.3rem}
+.payment-amount{display:flex;flex-wrap:wrap;gap:.9rem;margin:.9rem 0}
+.pay-pill{background:#fff;border-radius:12px;padding:.85rem 1.1rem;box-shadow:0 4px 14px rgba(0,0,0,.06);flex:1;min-width:170px;display:flex;flex-direction:column;gap:.4rem}
+.pay-pill span{display:block;font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;font-weight:600}
+.pay-pill strong{font-size:1.2rem;color:var(--green);font-weight:800}
+.payment-reason{font-size:.84rem;color:var(--text);background:rgba(255,255,255,.7);border-radius:10px;padding:.75rem 1rem}
+.payment-reason strong{color:var(--green-deep)}
+.payment-note{font-size:.74rem;color:var(--muted);margin-top:.55rem;font-style:italic}
+
+/* Error summary */
+.error-summary{display:none;background:#FEF2F2;border:2px solid var(--danger);border-radius:14px;padding:1.1rem 1.3rem;margin-bottom:1.2rem}
+.error-summary h4{color:var(--danger);font-size:.95rem;font-weight:700;display:flex;align-items:center;gap:.5rem;margin-bottom:.4rem}
+.error-summary p{font-size:.84rem;color:#7F1D1D;margin-bottom:.6rem}
+.error-summary ul{list-style:none;display:flex;flex-direction:column;gap:.32rem}
+.error-summary li{font-size:.82rem;color:#7F1D1D;display:flex;gap:.5rem;align-items:flex-start}
+.error-summary li i{color:var(--danger);margin-top:.3rem;font-size:.7rem}
+
+/* Preview inline */
+.preview-grid{display:grid;grid-template-columns:1fr 1fr;gap:.65rem 1.2rem;font-size:.85rem;background:#FAFAFA;border-radius:14px;padding:1.3rem;border:1px solid var(--border)}
+.preview-grid .full{grid-column:1 / -1}
+.preview-grid strong{display:block;font-size:.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:.4px;font-weight:600}
+.preview-grid span{color:var(--text);font-weight:500;word-break:break-word}
+.preview-section-title{grid-column:1 / -1;font-weight:700;color:var(--green-deep);font-size:.86rem;border-bottom:1px solid var(--border);padding-bottom:.3rem;margin-top:.5rem}
+
+/* Success box */
+.success-box{display:none;background:#F0FDF4;border:2px solid var(--green);border-radius:22px;padding:2.2rem 1.8rem;text-align:center;max-width:680px;margin:1rem auto 0}
+.success-box i.big{font-size:3rem;color:var(--green);margin-bottom:.8rem}
+.success-box h2{font-size:1.5rem;font-weight:800;color:var(--green-deep);margin-bottom:.4rem}
+.success-box p{color:var(--muted);font-size:.9rem;margin-bottom:.5rem}
+.ref-box{background:#fff;border-radius:12px;padding:.7rem 1rem .7rem 1.2rem;display:inline-flex;align-items:center;gap:.7rem;box-shadow:0 4px 14px rgba(0,0,0,.06);margin:.6rem 0 1rem}
+.ref-box #refNumber{font-weight:800;color:var(--green);font-size:1.1rem;letter-spacing:1px}
+
+/* Success summary */
+.success-summary{background:#fff;border-radius:14px;padding:1.2rem 1.4rem;text-align:left;margin:1rem auto;box-shadow:0 4px 14px rgba(0,0,0,.06);max-width:520px}
+.success-summary h4{font-size:.92rem;color:var(--green-deep);margin-bottom:.6rem;display:flex;align-items:center;gap:.5rem;padding-bottom:.5rem;border-bottom:2px solid var(--orange)}
+.success-summary h4 i{color:var(--orange)}
+.success-row{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px dashed var(--border);font-size:.85rem}
+.success-row:last-child{border-bottom:none}
+.success-row span:first-child{color:var(--muted);font-weight:500;flex-shrink:0}
+.success-row span:last-child{color:var(--text);font-weight:600;text-align:right;word-break:break-word;max-width:65%}
+
+/* ===== FOOTER ===== */
+footer{background:var(--green-deep);color:#D1D5DB;padding:3rem 0 1.5rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2rem}
+.footer-brand .logo{color:#fff;margin-bottom:.8rem}
+.footer-brand p{font-size:.85rem;line-height:1.8;opacity:.8}
+.footer-col h4{color:#fff;font-size:.9rem;font-weight:700;margin-bottom:.9rem}
+.footer-col ul li{margin-bottom:.45rem}
+.footer-col ul li a{font-size:.82rem;opacity:.8;transition:opacity .2s,color .2s}
+.footer-col ul li a:hover{opacity:1;color:var(--orange)}
+.footer-contact li{display:flex;align-items:flex-start;gap:.6rem;font-size:.82rem;margin-bottom:.7rem;opacity:.85}
+.footer-contact i{color:var(--orange);margin-top:.2rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.78rem;opacity:.7}
+.social-links{display:flex;gap:.7rem;margin-top:.9rem}
+.social-links a{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;transition:background .25s,transform .25s}
+.social-links a:hover{background:var(--orange);transform:translateY(-3px)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:992px){
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{position:absolute;top:100%;left:0;width:100%;background:#fff;flex-direction:column;gap:0;padding:.5rem 0;box-shadow:0 12px 20px rgba(0,0,0,.08);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.8rem 5%;width:100%;border-bottom:1px solid #F3F4F6}
+  .nav-cta{display:none}
+  .careers-hero{min-height:40vh}
+  .form-wrapper{padding:1.4rem}
+  .form-grid{grid-template-columns:1fr}
+  .preview-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .job-header{padding:.9rem 1rem;gap:.6rem}
+  .job-header-right{gap:.7rem;font-size:.78rem}
+  .job-body{padding:0 1rem}
+  .step-item{font-size:.72rem;padding:.35rem .5rem}
+  .step-actions{flex-direction:column-reverse}
+  .step-actions .btn{width:100%}
+  .success-summary{padding:1rem}
+  .success-row{font-size:.82rem}
+  .success-box{padding:1.6rem 1rem}
+}
+@media(max-width:480px){
+  .job-header{flex-direction:column;align-items:flex-start;gap:.5rem}
+  .job-header-right{width:100%;justify-content:space-between}
+  .filter-tab{font-size:.75rem;padding:.5rem 1rem}
+  .pay-pill{min-width:100%}
+  .ref-box #refNumber{font-size:.95rem}
+  .success-row{flex-direction:column;gap:.15rem;padding:.45rem 0}
+  .success-row span:last-child{text-align:left;max-width:100%}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo" aria-label="Naivas home">
+      <img src="images/naivas-logo.png" alt="Naivas Supermarket logo" />
+      <span>naivas</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="careers.html" class="active">Careers</a>
+      <a href="stores.html">Stores</a>
+      <a href="products.html">Products</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#apply" class="btn btn-green">Apply Now</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="careers-hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fa-solid fa-briefcase"></i> Careers at Naivas</div>
+      <h1>Build your career with <span>Kenya’s leading retailer</span></h1>
+      <p>Join 8,000+ Kenyans working across 114+ branches. Browse open roles, expand one to see requirements, and apply in simple steps.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= JOBS LIST ================= -->
+<section id="jobs" style="padding:3rem 0 2rem">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Open Positions</div>
+      <h2>Current Vacancies</h2>
+      <p>Tap any job to see requirements, available branches and to apply. Only the job you open expands, keeping the list compact.</p>
+    </div>
+
+    <div class="jobs-controls">
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="jobSearch" placeholder="Search jobs by title or keyword…" aria-label="Search jobs" />
+      </div>
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-tab active" data-filter="all">All Jobs</button>
+        <button class="filter-tab" data-filter="low">Low Level</button>
+        <button class="filter-tab" data-filter="mid">Mid Level</button>
+        <button class="filter-tab" data-filter="high">High Level</button>
+      </div>
+    </div>
+
+    <div class="jobs-list" id="jobsList"></div>
+  </div>
+</section>
+
+<!-- ================= APPLICATION FORM (STEPS) ================= -->
+<section id="apply">
+  <div class="container">
+    <div class="form-wrapper">
+      <h2>Application Form</h2>
+      <p class="sub">Complete the short steps below. Fields marked <span class="req">*</span> are required.</p>
+
+      <div class="step-progress" id="stepProgress"></div>
+
+      <div class="error-summary" id="errorSummary"></div>
+
+      <form id="applicationForm" novalidate>
+
+        <!-- STEP 1: POSITION -->
+        <div class="step-panel active" data-step="position">
+          <h3><i class="fa-solid fa-briefcase"></i> Step 1: Position &amp; Branch</h3>
+          <input type="hidden" id="jobId" />
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="position">Position Applied For <span class="req">*</span></label>
+              <input type="text" id="position" class="readonly" readonly placeholder="Select a job above and click Apply Now" />
+            </div>
+            <div class="form-group">
+              <label for="branch">Preferred Branch <span class="req">*</span></label>
+              <select id="branch"><option value="">Select a job first…</option></select>
+            </div>
+          </div>
+          <div class="step-actions">
+            <button type="button" class="btn btn-primary" data-nav="next">Next: Personal Details <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- STEP 2: PERSONAL -->
+        <div class="step-panel" data-step="personal">
+          <h3><i class="fa-solid fa-user"></i> Step 2: Personal Details</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Full Name <span class="req">*</span></label>
+              <input type="text" id="fullName" placeholder="e.g. Jane Wanjiku Otieno" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address <span class="req">*</span></label>
+              <input type="email" id="email" placeholder="e.g. jane@example.com" autocomplete="email" />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number <span class="req">*</span></label>
+              <input type="tel" id="phone" placeholder="e.g. 0712345678" autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="nationalId">National ID Number <span class="req">*</span></label>
+              <input type="text" id="nationalId" placeholder="7 or 8 digits" inputmode="numeric" />
+            </div>
+            <div class="form-group">
+              <label for="dob">Date of Birth <span class="req">*</span></label>
+              <input type="date" id="dob" />
+            </div>
+            <div class="form-group">
+              <label for="gender">Gender <span class="req">*</span></label>
+              <select id="gender">
+                <option value="">Select…</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Prefer not to say</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="nationality">Nationality <span class="req">*</span></label>
+              <input type="text" id="nationality" value="Kenyan" autocomplete="country-name" />
+            </div>
+            <div class="form-group">
+              <label for="maritalStatus">Marital Status <span class="req">*</span></label>
+              <select id="maritalStatus">
+                <option value="">Select…</option>
+                <option>Single</option>
+                <option>Married</option>
+                <option>Divorced</option>
+                <option>Widowed</option>
+                <option>Prefer not to say</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="county">County <span class="req">*</span></label>
+              <select id="county"><option value="">Select county…</option></select>
+            </div>
+            <div class="form-group">
+              <label for="subCounty">Sub-County / Town <span class="req">*</span></label>
+              <input type="text" id="subCounty" placeholder="e.g. Embakasi East" />
+            </div>
+            <div class="form-group full">
+              <label for="postalAddress">Postal Address <span class="req">*</span></label>
+              <input type="text" id="postalAddress" placeholder="e.g. P.O. Box 1234-00100, Nairobi" />
+            </div>
+            <div class="form-group">
+              <label for="emergencyName">Emergency Contact Name <span class="req">*</span></label>
+              <input type="text" id="emergencyName" placeholder="Full name" />
+            </div>
+            <div class="form-group">
+              <label for="emergencyPhone">Emergency Contact Phone <span class="req">*</span></label>
+              <input type="tel" id="emergencyPhone" placeholder="e.g. 0722000111" />
+            </div>
+          </div>
+          <div class="step-actions">
+            <button type="button" class="btn btn-ghost" data-nav="back"><i class="fa-solid fa-arrow-left"></i> Back</button>
+            <button type="button" class="btn btn-primary" data-nav="next">Next: Professional Details <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- STEP 3: PROFESSIONAL -->
+        <div class="step-panel" data-step="professional">
+          <h3><i class="fa-solid fa-graduation-cap"></i> Step 3: Professional Details</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="education">Highest Education Level <span class="req">*</span></label>
+              <select id="education">
+                <option value="">Select…</option>
+                <option>KCSE / Secondary</option>
+                <option>Certificate</option>
+                <option>Diploma</option>
+                <option>Bachelor’s Degree</option>
+                <option>Master’s Degree</option>
+                <option>PhD</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="fieldOfStudy">Field of Study <span class="req">*</span></label>
+              <input type="text" id="fieldOfStudy" placeholder="e.g. Business Administration" />
+            </div>
+            <div class="form-group">
+              <label for="experience">Years of Experience <span class="req">*</span></label>
+              <select id="experience">
+                <option value="">Select…</option>
+                <option>No experience</option>
+                <option>Less than 1 year</option>
+                <option>1 – 2 years</option>
+                <option>3 – 5 years</option>
+                <option>5 – 10 years</option>
+                <option>10+ years</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="noticePeriod">Notice Period <span class="req">*</span></label>
+              <select id="noticePeriod">
+                <option value="">Select…</option>
+                <option>Immediately available</option>
+                <option>1 week</option>
+                <option>2 weeks</option>
+                <option>1 month</option>
+                <option>More than 1 month</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="currentEmployer">Current Employer <span class="hint">(optional)</span></label>
+              <input type="text" id="currentEmployer" placeholder="If any" />
+            </div>
+            <div class="form-group">
+              <label for="expectedSalary">Expected Salary (KSh) <span class="hint">(optional)</span></label>
+              <input type="text" id="expectedSalary" placeholder="e.g. 25,000" />
+            </div>
+          </div>
+          <div class="step-actions">
+            <button type="button" class="btn btn-ghost" data-nav="back"><i class="fa-solid fa-arrow-left"></i> Back</button>
+            <button type="button" class="btn btn-primary" data-nav="next">Next: CV Upload <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- STEP 4: CV -->
+        <div class="step-panel" data-step="cv">
+          <h3><i class="fa-solid fa-file-arrow-up"></i> Step 4: Upload CV <span style="font-weight:400;color:var(--muted);font-size:.8rem">(optional)</span></h3>
+          <div class="upload-box">
+            <label for="cvFile" class="upload-btn"><i class="fa-solid fa-cloud-arrow-up"></i> Choose CV File</label>
+            <input type="file" id="cvFile" accept=".pdf,.doc,.docx" />
+            <div class="upload-note">Accepted: PDF, DOC, DOCX. This is a simulated upload for demo purposes.</div>
+            <div class="progress-wrap" id="cvProgressWrap">
+              <div class="progress-bar"><div class="progress-fill" id="cvProgress"></div></div>
+              <div class="progress-status" id="cvStatus"></div>
+            </div>
+          </div>
+          <div class="step-actions">
+            <button type="button" class="btn btn-ghost" data-nav="back"><i class="fa-solid fa-arrow-left"></i> Back</button>
+            <button type="button" class="btn btn-primary" data-nav="next">Next: Job Questions <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- STEP 5: QUESTIONS -->
+        <div class="step-panel" data-step="questions">
+          <h3><i class="fa-solid fa-circle-question"></i> Step 5: Job-Specific Questions</h3>
+          <div id="jobQuestions">
+            <p class="hint" style="font-size:.85rem;color:var(--muted)">Select a job above and click <strong>Apply Now</strong> to load the relevant questions.</p>
+          </div>
+          <div class="step-actions">
+            <button type="button" class="btn btn-ghost" data-nav="back"><i class="fa-solid fa-arrow-left"></i> Back</button>
+            <button type="button" class="btn btn-primary" data-nav="next">Next: Payment <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+
+        <!-- STEP 6: PAYMENT -->
+        <div class="step-panel" data-step="payment">
+          <h3><i class="fa-solid fa-mobile-screen"></i> Step 6: Application Processing Fee</h3>
+          <div class="payment-box">
+            <div class="pay-head"><i class="fa-solid fa-circle-info"></i> Pay Ksh 80 to complete your application</div>
+            <div class="payment-amount">
+              <div class="pay-pill">
+                <span>Amount</span>
+                <strong>Ksh 80</strong>
+              </div>
+              <div class="pay-pill">
+                <span>M-Pesa Till</span>
+                <strong>5401672</strong>
+                <button type="button" class="copy-btn" id="copyTillBtn" title="Copy till number">
+                  <i class="fa-regular fa-copy"></i> Click here to copy
+                </button>
+              </div>
+            </div>
+            <div class="payment-reason">
+              <strong>Why this fee?</strong> The Ksh 80 processing fee is used to <strong>moderate and screen applications</strong> so only serious candidates are processed, keeping recruitment fair and efficient. This is the only fee payable — no other payment is required at any stage.
+            </div>
+            <div class="payment-note">After paying via M-Pesa to Till <strong>5401672</strong>, enter the number you used below and confirm it.</div>
+          </div>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="mpesaNumber">M-Pesa Number Used to Pay <span class="req">*</span></label>
+              <input type="tel" id="mpesaNumber" placeholder="e.g. 0712345678" />
+            </div>
+            <div class="form-group">
+              <label for="confirmMpesa">Confirm M-Pesa Number <span class="req">*</span></label>
+              <input type="tel" id="confirmMpesa" placeholder="Re-enter the same number" />
+              <div class="live-hint" id="confirmHint" aria-live="polite"></div>
+            </div>
+            <div class="form-group full" style="flex-direction:row;align-items:flex-start;gap:.6rem;margin-top:.2rem">
+              <input type="checkbox" id="paidCheck" style="width:18px;height:18px;margin-top:.3rem;accent-color:var(--green)" />
+              <label for="paidCheck" style="font-weight:500;font-size:.85rem">I confirm that I have paid <strong>Ksh 80</strong> to M-Pesa Till <strong>5401672</strong> and the number above is the one I used. <span class="req">*</span></label>
+            </div>
+          </div>
+
+          <div class="step-actions">
+            <button type="button" class="btn btn-ghost" data-nav="back"><i class="fa-solid fa-arrow-left"></i> Back</button>
+            <button type="button" class="btn btn-primary" id="validateBtn"><i class="fa-solid fa-shield-halved"></i> Validate Application</button>
+          </div>
+          <p class="hint" style="text-align:center;font-size:.78rem;color:var(--muted);margin-top:.8rem">
+            Payment confirmation requires <strong>3 validation clicks</strong>, with a 10-second wait between each attempt. The button is disabled while waiting.
+          </p>
+        </div>
+
+        <!-- STEP 7: REVIEW -->
+        <div class="step-panel" data-step="review">
+          <h3><i class="fa-solid fa-file-lines"></i> Step 7: Review &amp; Submit</h3>
+          <div class="preview-grid" id="previewBody"></div>
+          <div class="step-actions">
+            <button type="button" class="btn btn-ghost" data-nav="back"><i class="fa-solid fa-arrow-left"></i> Back to Edit</button>
+            <button type="button" class="btn btn-green" id="submitBtn"><i class="fa-solid fa-paper-plane"></i> Submit Application</button>
+          </div>
+        </div>
+
+      </form>
+
+      <!-- SUCCESS -->
+      <div class="success-box" id="successBox">
+        <i class="fa-solid fa-circle-check big"></i>
+        <h2>Application Submitted Successfully!</h2>
+        <p>Thank you for applying to Naivas Supermarket. Your application has been received and is being moderated.</p>
+
+        <div class="ref-box">
+          <span id="refNumber">NVS-2025-000000</span>
+          <button type="button" class="copy-btn copy-btn-icon" id="copyRefBtn" title="Copy reference number" aria-label="Copy reference number">
+            <i class="fa-regular fa-copy"></i>
+          </button>
+        </div>
+
+        <div class="success-summary" id="successSummary"></div>
+
+        <p style="font-size:.8rem">Keep this reference number. Only shortlisted candidates will be contacted through official Naivas channels.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="images/naivas-logo.png" alt="Naivas logo" />
+          <span>naivas</span>
+        </div>
+        <p>Kenya’s leading retailer by financials and branch network. Homegrown since 1990, serving freshness, quality, variety and value.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Naivas</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="stores.html">Store Locator</a></li>
+          <li><a href="products.html">Products</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help &amp; Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="faq.html">Fraud Awareness</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>Get in Touch</h4>
+        <ul>
+          <li><i class="fa-solid fa-phone"></i> 0711 080 000</li>
+          <li><i class="fa-solid fa-envelope"></i> onlinesupport@naivas.co.ke</li>
+          <li><i class="fa-solid fa-location-dot"></i> Sameer Industrial Park, Nairobi</li>
+        </ul>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Naivas Supermarket. All rights reserved.</span>
+      <span>Built for learning • Hosted on GitHub Pages</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   DATA
+========================================================= */
+const BRANCHES = [
+  "Nairobi – Westlands","Nairobi – Ngong Road","Nairobi – Kilimani","Nairobi – Buruburu",
+  "Nairobi – Eastleigh","Nairobi – Umoja","Nairobi – Kasarani","Nairobi – Embakasi",
+  "Nairobi – Komarock","Nairobi – Kayole","Nairobi – Rongai","Nairobi – Kitengela",
+  "Nairobi – Ruiru","Nairobi – Kahawa Wendani","Nairobi – Thika Road","Nairobi – Garden City",
+  "Nairobi – Two Rivers","Nairobi – Imara Daima","Nairobi – Langata","Nairobi – Karen",
+  "Nakuru – CBD","Naivasha","Eldoret","Kisumu – Mega","Nyeri","Meru","Machakos",
+  "Thika","Mombasa – Nyali","Mombasa – Mtwapa","Mombasa – Changamwe","Malindi",
+  "Likoni","Kakamega","Kisii","Kitale","Embu","Garissa","Kericho","Bungoma"
+];
+
+const COUNTIES = [
+  "Mombasa","Kwale","Kilifi","Tana River","Lamu","Taita Taveta","Garissa","Wajir","Mandera",
+  "Marsabit","Isiolo","Meru","Tharaka-Nithi","Embu","Kitui","Machakos","Makueni","Nyandarua",
+  "Nyeri","Kirinyaga","Murang'a","Kiambu","Turkana","West Pokot","Samburu","Trans Nzoia",
+  "Uasin Gishu","Elgeyo-Marakwet","Nandi","Baringo","Laikipia","Nakuru","Narok","Kajiado",
+  "Kericho","Bomet","Kakamega","Vihiga","Bungoma","Busia","Siaya","Kisumu","Homa Bay",
+  "Migori","Kisii","Nyamira","Nairobi City"
+];
+
+const JOBS = [
+  { id:"shop-attendant", title:"Shop Attendant", cls:"low",
+    salary:"KSh 18,000 – 22,000", personsRange:[6,12],
+    description:"Attend to customers, arrange stock on shelves, and keep the shopping area clean and welcoming.",
+    qualifications:["KCSE Certificate (D+ and above)","Good communication and customer care skills","Able to work shifts including weekends and holidays","Valid Kenyan National ID"],
+    questions:["Do you have a valid Kenyan National ID? (Yes/No)","Are you able to work shifts including weekends and public holidays? (Yes/No)","Describe any previous retail or customer service experience you have."] },
+  { id:"cashier", title:"Cashier", cls:"low",
+    salary:"KSh 20,000 – 25,000", personsRange:[4,8],
+    description:"Process customer payments accurately, handle cash and M-Pesa transactions, and issue receipts.",
+    qualifications:["KCSE Certificate (C- and above)","Basic numeracy and cash handling skills","Experience with POS systems is an advantage","Valid certificate of good conduct"],
+    questions:["Do you have experience using a POS or cash register? (Yes/No)","Are you comfortable handling cash and reconciling daily sales? (Yes/No)","Do you have a valid certificate of good conduct? (Yes/No)"] },
+  { id:"shelf-stocker", title:"Shelf Stocker / Packer", cls:"low",
+    salary:"KSh 16,000 – 20,000", personsRange:[8,15],
+    description:"Receive, arrange and replenish stock on shelves so products are always available for customers.",
+    qualifications:["KCSE Certificate (D+ and above)","Able to lift and move stock up to 20kg","Physically fit and able to work early or night shifts","Team player with attention to detail"],
+    questions:["Are you able to lift and move stock up to 20kg? (Yes/No)","Do you have experience in stock arrangement or merchandising? (Yes/No)","Are you available for early morning or night shifts? (Yes/No)"] },
+  { id:"cleaner", title:"Cleaner", cls:"low",
+    salary:"KSh 15,000 – 18,000", personsRange:[4,8],
+    description:"Maintain high hygiene standards across the store, including floors, shelves, washrooms and back areas.",
+    qualifications:["KCSE Certificate (D and above)","Experience in commercial cleaning is an advantage","Familiar with hygiene and safety standards","Able to work flexible hours"],
+    questions:["Do you have experience in commercial cleaning? (Yes/No)","Are you familiar with hygiene and safety standards? (Yes/No)","Are you able to work flexible hours including weekends? (Yes/No)"] },
+  { id:"security-guard", title:"Security Guard", cls:"low",
+    salary:"KSh 17,000 – 21,000", personsRange:[4,8],
+    description:"Protect customers, staff and property by monitoring the store entrance, conducting patrols and reporting incidents.",
+    qualifications:["KCSE Certificate (D+ and above)","Valid security guard licence","Prior security experience is an advantage","Able to work night shifts"],
+    questions:["Do you have a valid security guard licence? (Yes/No)","Do you have prior security experience? (Yes/No)","Are you able to work night shifts? (Yes/No)"] },
+
+  { id:"store-supervisor", title:"Store Supervisor", cls:"mid",
+    salary:"KSh 35,000 – 45,000", personsRange:[2,4],
+    description:"Supervise shop attendants and cashiers, manage daily operations, and ensure excellent customer service.",
+    qualifications:["Diploma in Business, Retail Management or related field","At least 2 years of retail supervisory experience","Strong leadership and communication skills","Experience with stock control and daily sales reporting"],
+    questions:["How many years of supervisory experience do you have, and where?","Describe how you would handle an underperforming team member.","Have you managed stock control and daily sales reporting before? Explain."] },
+  { id:"inventory-controller", title:"Inventory / Stock Controller", cls:"mid",
+    salary:"KSh 32,000 – 40,000", personsRange:[1,3],
+    description:"Track stock levels, coordinate deliveries, reconcile inventory records and minimise shrinkage.",
+    qualifications:["Diploma in Supply Chain, Procurement or Business","At least 2 years of inventory experience","Proficient in inventory management systems","Strong analytical and reconciliation skills"],
+    questions:["Which inventory management systems have you used?","Describe how you would reduce stock shrinkage in a branch.","How do you ensure accurate stock reconciliation?"] },
+  { id:"hr-assistant", title:"HR Assistant", cls:"mid",
+    salary:"KSh 30,000 – 38,000", personsRange:[1,2],
+    description:"Support recruitment, onboarding, staff records and employee relations across the branch network.",
+    qualifications:["Diploma or Degree in Human Resource Management","At least 1 year of HR experience","Knowledge of Kenyan labour laws","High level of confidentiality and integrity"],
+    questions:["What experience do you have in recruitment and onboarding?","How familiar are you with Kenyan labour laws?","Describe a time you handled a confidential employee matter."] },
+
+  { id:"branch-manager", title:"Branch Manager", cls:"high",
+    salary:"KSh 90,000 – 130,000", personsRange:[1,2],
+    description:"Lead the branch team, drive sales and profitability, manage budgets and ensure operational excellence.",
+    qualifications:["Bachelor’s Degree in Business, Retail or related field","At least 5 years of retail or branch management experience","Proven leadership and team-building skills","Strong financial acumen and customer focus"],
+    questions:["How many years of branch or retail management experience do you have?","Describe how you would improve branch profitability.","How do you lead and motivate a team of 50+ staff?"] },
+  { id:"finance-ops-manager", title:"Finance & Operations Manager", cls:"high",
+    salary:"KSh 100,000 – 150,000", personsRange:[1,2],
+    description:"Oversee financial reporting, budgeting and operational efficiency across the branch network.",
+    qualifications:["Bachelor’s Degree in Finance, Accounting or related field","CPA/ACCA qualification is an advantage","At least 5 years of finance or operations experience","Proficiency in accounting systems"],
+    questions:["What is your experience with financial reporting and budgeting?","Describe how you would manage operational costs across branches.","Which accounting systems are you proficient in?"] }
+];
+
+/* =========================================================
+   HELPERS
+========================================================= */
+const $ = id => document.getElementById(id);
+const delay = ms => new Promise(r => setTimeout(r, ms));
+const randomInt = (min,max) => Math.floor(Math.random()*(max-min+1))+min;
+function shuffle(a){ for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+function addDays(d,days){ const x=new Date(d); x.setDate(x.getDate()+days); return x; }
+function fmt(d){ return d.toLocaleDateString("en-GB",{day:"numeric",month:"short"}); }
+const PHONE_RE = /^(?:\+254|254|0)(7\d{8}|1\d{8})$/;
+const val = id => ($(id).value || "").trim();
+const cleanPhone = v => (v||"").replace(/\s+/g,"");
+
+/* Computed once at page load */
+JOBS.forEach(job=>{
+  job.persons = randomInt(job.personsRange[0], job.personsRange[1]);
+  job.posted  = addDays(new Date(), -randomInt(2,10));
+  job.deadline = addDays(new Date(), randomInt(1,3));
+  job.branches = shuffle(BRANCHES.slice()).slice(0,6);
+});
+
+/* =========================================================
+   STATE
+========================================================= */
+let currentFilter = "all";
+let expandedJobId = null;
+let currentStepIdx = 0;
+let validateAttempts = 0;
+let validating = false;
+let submitting = false;
+let cooldownUntil = 0;
+
+const COOLDOWN_MS = 10000; /* 10 seconds between clicks */
+
+const STEP_ORDER = ["position","personal","professional","cv","questions","payment","review"];
+
+const STEP_META = [
+  { id:"position",     label:"Position",     icon:"fa-briefcase" },
+  { id:"personal",     label:"Personal",     icon:"fa-user" },
+  { id:"professional", label:"Professional", icon:"fa-graduation-cap" },
+  { id:"cv",           label:"CV",           icon:"fa-file-arrow-up" },
+  { id:"questions",    label:"Questions",    icon:"fa-circle-question" },
+  { id:"payment",      label:"Payment",      icon:"fa-mobile-screen" },
+  { id:"review",       label:"Review",       icon:"fa-file-lines" }
+];
+
+/* =========================================================
+   COPY TO CLIPBOARD
+========================================================= */
+function copyToClipboard(text, btn){
+  if (!text) return;
+  if (navigator.clipboard && window.isSecureContext){
+    navigator.clipboard.writeText(text).then(()=> showCopyFeedback(btn)).catch(()=> fallbackCopy(text, btn));
+  } else {
+    fallbackCopy(text, btn);
+  }
+}
+function fallbackCopy(text, btn){
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  ta.style.position = "fixed"; ta.style.top = "-1000px"; ta.style.opacity = "0";
+  document.body.appendChild(ta);
+  ta.focus(); ta.select();
+  try {
+    document.execCommand("copy");
+    showCopyFeedback(btn);
+  } catch(err){
+    alert("Could not copy automatically. Please copy manually: " + text);
+  }
+  document.body.removeChild(ta);
+}
+function showCopyFeedback(btn){
+  const original = btn.innerHTML;
+  const isIconOnly = btn.classList.contains("copy-btn-icon");
+  btn.innerHTML = isIconOnly
+    ? '<i class="fa-solid fa-check"></i>'
+    : '<i class="fa-solid fa-check"></i> Copied!';
+  btn.classList.add("copied");
+  setTimeout(()=>{
+    btn.innerHTML = original;
+    btn.classList.remove("copied");
+  }, 1500);
+}
+
+/* Till copy button — "Click here to copy" */
+$("copyTillBtn").addEventListener("click", ()=> copyToClipboard("5401672", $("copyTillBtn")));
+
+/* Reference copy button (icon-only) */
+$("copyRefBtn").addEventListener("click", ()=>{
+  const ref = $("refNumber").textContent.trim();
+  copyToClipboard(ref, $("copyRefBtn"));
+});
+
+/* =========================================================
+   RENDER JOBS (accordion)
+========================================================= */
+function renderJobs(){
+  const list = $("jobsList");
+  const query = ($("jobSearch").value || "").toLowerCase().trim();
+
+  let jobs = JOBS.slice();
+  if (currentFilter !== "all") jobs = jobs.filter(j => j.cls === currentFilter);
+  if (query) jobs = jobs.filter(j =>
+    j.title.toLowerCase().includes(query) ||
+    j.description.toLowerCase().includes(query)
+  );
+
+  if (jobs.length === 0){
+    list.innerHTML = '<p class="no-jobs"><i class="fa-solid fa-circle-info"></i> No jobs match your search. Try a different keyword or clear the filter.</p>';
+    return;
+  }
+
+  list.innerHTML = jobs.map(job => {
+    const expanded = (expandedJobId === job.id);
+    return `
+    <div class="job-item ${job.cls} ${expanded?'expanded':''}" data-job-id="${job.id}">
+      <div class="job-header" data-toggle="${job.id}">
+        <div class="job-header-left">
+          <h3>${job.title}</h3>
+          <span class="class-badge ${job.cls}">${job.cls} level</span>
+        </div>
+        <div class="job-header-right">
+          <span class="job-salary">${job.salary}</span>
+          <span style="color:var(--muted)"><i class="fa-solid fa-calendar" style="color:var(--orange);margin-right:.3rem"></i>Closes ${fmt(job.deadline)}</span>
+          <span class="expand-icon"><i class="fa-solid fa-chevron-down"></i></span>
+        </div>
+      </div>
+      <div class="job-body">
+        <div class="job-body-inner">
+          <p class="job-desc">${job.description}</p>
+          <h4>Requirements</h4>
+          <ul class="job-quals">
+            ${job.qualifications.map(q=>`<li><i class="fa-solid fa-check"></i> ${q}</li>`).join("")}
+          </ul>
+          <div class="job-meta">
+            <span><i class="fa-solid fa-user-group"></i>${job.persons} position(s)</span>
+            <span><i class="fa-solid fa-calendar"></i>Posted ${fmt(job.posted)}</span>
+            <span><i class="fa-solid fa-hourglass-half"></i>Deadline ${fmt(job.deadline)}</span>
+          </div>
+          <label class="branch-label" for="branch-${job.id}">Preferred Branch</label>
+          <select id="branch-${job.id}" class="card-branch">
+            ${job.branches.map(b=>`<option value="${b}">${b}</option>`).join("")}
+          </select>
+          <button type="button" class="btn btn-primary apply-btn" data-job="${job.id}">
+            <i class="fa-solid fa-paper-plane"></i> Apply Now
+          </button>
+        </div>
+      </div>
+    </div>`;
+  }).join("");
+}
+
+/* Toggle expand via delegation */
+$("jobsList").addEventListener("click", e => {
+  const toggle = e.target.closest("[data-toggle]");
+  const applyBtn = e.target.closest(".apply-btn");
+
+  if (applyBtn){
+    e.stopPropagation();
+    startApplication(applyBtn.dataset.job);
+    return;
+  }
+  if (toggle){
+    const id = toggle.dataset.toggle;
+    expandedJobId = (expandedJobId === id) ? null : id;
+    renderJobs();
+  }
+});
+
+/* Search & filters */
+$("jobSearch").addEventListener("input", renderJobs);
+$("filterTabs").addEventListener("click", e => {
+  const btn = e.target.closest(".filter-tab");
+  if (!btn) return;
+  document.querySelectorAll(".filter-tab").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  currentFilter = btn.dataset.filter;
+  renderJobs();
+});
+
+/* =========================================================
+   START APPLICATION
+========================================================= */
+function startApplication(jobId){
+  const job = JOBS.find(j => j.id === jobId);
+  if (!job) return;
+
+  /* Reset flow state */
+  validateAttempts = 0;
+  cooldownUntil = 0;
+  validating = false;
+  hideErrors();
+  $("successBox").style.display = "none";
+  $("applicationForm").style.display = "block";
+  $("stepProgress").style.display = "flex";
+
+  /* Reset validate button state */
+  resetValidateButton();
+
+  /* Clear confirm hint */
+  $("confirmHint").textContent = "";
+  $("confirmHint").className = "live-hint";
+
+  /* Set position & branch */
+  $("jobId").value = job.id;
+  $("position").value = job.title;
+
+  const cardBranch = $("branch-"+job.id);
+  const chosen = cardBranch ? cardBranch.value : job.branches[0];
+  $("branch").innerHTML = job.branches.map(b =>
+    `<option value="${b}" ${b===chosen?"selected":""}>${b}</option>`
+  ).join("");
+
+  renderQuestions(job);
+  renderStepProgress();
+  goToStep("position");
+  $("apply").scrollIntoView({behavior:"smooth"});
+}
+
+function renderQuestions(job){
+  $("jobQuestions").innerHTML = job.questions.map((q,i)=>`
+    <div class="form-group" style="margin-bottom:1rem">
+      <label for="q${i}">Question ${i+1}: ${q} <span class="req">*</span></label>
+      <textarea id="q${i}" rows="2" placeholder="Type your answer…"></textarea>
+    </div>
+  `).join("");
+}
+
+/* =========================================================
+   STEP PROGRESS + NAVIGATION
+========================================================= */
+function renderStepProgress(){
+  $("stepProgress").innerHTML = STEP_META.map((s,i)=>{
+    const done = i < currentStepIdx;
+    const active = i === currentStepIdx;
+    return `<div class="step-item ${active?'active':''} ${done?'done':''}">
+      <div class="step-num">${done ? '<i class="fa-solid fa-check" style="font-size:.6rem"></i>' : (i+1)}</div>
+      <span>${s.label}</span>
+    </div>`;
+  }).join("");
+}
+
+function goToStep(stepId){
+  currentStepIdx = STEP_ORDER.indexOf(stepId);
+  document.querySelectorAll(".step-panel").forEach(p => {
+    p.classList.toggle("active", p.dataset.step === stepId);
+  });
+  renderStepProgress();
+  if (stepId === "review") renderPreview();
+  $("apply").scrollIntoView({behavior:"smooth", block:"start"});
+}
+
+/* Per-step Next button */
+document.querySelectorAll("[data-nav='next']").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const panel = btn.closest(".step-panel");
+    const stepId = panel.dataset.step;
+    const errors = validateStep(stepId);
+    if (errors.length){
+      showErrors(errors, `Step "${stepId}" needs attention`);
+      return;
+    }
+    hideErrors();
+    const idx = STEP_ORDER.indexOf(stepId);
+    goToStep(STEP_ORDER[idx+1]);
+  });
+});
+
+document.querySelectorAll("[data-nav='back']").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const panel = btn.closest(".step-panel");
+    const stepId = panel.dataset.step;
+    const idx = STEP_ORDER.indexOf(stepId);
+    if (idx > 0){
+      hideErrors();
+      goToStep(STEP_ORDER[idx-1]);
+    }
+  });
+});
+
+/* =========================================================
+   STEP-LEVEL VALIDATION
+========================================================= */
+function validateStep(stepId){
+  switch(stepId){
+    case "position":     return validatePosition();
+    case "personal":     return validatePersonal();
+    case "professional": return validateProfessional();
+    case "cv":           return [];
+    case "questions":    return validateQuestions();
+    case "payment":      return validatePayment();
+    case "review":       return [];
+  }
+  return [];
+}
+function validateAll(){
+  return [
+    ...validatePosition(),
+    ...validatePersonal(),
+    ...validateProfessional(),
+    ...validateQuestions(),
+    ...validatePayment()
+  ];
+}
+
+function validatePosition(){
+  const e = [];
+  if (!val("jobId")) e.push("Please select a job from the list above and click “Apply Now”.");
+  if (!val("branch")) e.push("Please select your preferred branch.");
+  return e;
+}
+function validatePersonal(){
+  const e = [];
+  if (!/^[A-Za-z\s'.-]{3,}$/.test(val("fullName"))) e.push("Enter a valid full name (letters and spaces, at least 3 characters).");
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val("email"))) e.push("Enter a valid email address.");
+  if (!PHONE_RE.test(cleanPhone(val("phone")))) e.push("Enter a valid Kenyan phone number (e.g. 0712345678).");
+  if (!/^\d{7,8}$/.test(val("nationalId"))) e.push("Enter a valid National ID (7–8 digits).");
+  if (!val("dob")) e.push("Enter your date of birth.");
+  else {
+    const dob = new Date(val("dob"));
+    if (isNaN(dob.getTime())) e.push("Enter a valid date of birth.");
+    else {
+      const age = (Date.now() - dob.getTime()) / (365.25*24*3600*1000);
+      if (age < 18) e.push("You must be at least 18 years old to apply.");
+    }
+  }
+  if (!val("gender")) e.push("Select your gender.");
+  if (val("nationality").length < 2) e.push("Enter your nationality.");
+  if (!val("county")) e.push("Select your county.");
+  if (val("subCounty").length < 2) e.push("Enter your sub-county or town.");
+  if (val("postalAddress").length < 3) e.push("Enter your postal address.");
+  if (!val("maritalStatus")) e.push("Select your marital status.");
+  if (val("emergencyName").length < 3) e.push("Enter an emergency contact name.");
+  if (!PHONE_RE.test(cleanPhone(val("emergencyPhone")))) e.push("Enter a valid emergency contact phone number.");
+  return e;
+}
+function validateProfessional(){
+  const e = [];
+  if (!val("education")) e.push("Select your highest education level.");
+  if (val("fieldOfStudy").length < 2) e.push("Enter your field of study.");
+  if (!val("experience")) e.push("Select your years of experience.");
+  if (!val("noticePeriod")) e.push("Select your notice period.");
+  return e;
+}
+function validateQuestions(){
+  const e = [];
+  const job = JOBS.find(j => j.id === val("jobId"));
+  if (!job) return ["Please select a job first."];
+  job.questions.forEach((_,i)=>{
+    if (val("q"+i).length < 2) e.push(`Answer job question ${i+1} (at least 2 characters).`);
+  });
+  return e;
+}
+function validatePayment(){
+  const e = [];
+  const mpesa = cleanPhone(val("mpesaNumber"));
+  const confirm = cleanPhone(val("confirmMpesa"));
+  if (!PHONE_RE.test(mpesa)) e.push("Enter the valid M-Pesa number you used to pay the Ksh 80 fee.");
+  if (!confirm) e.push("Re-enter the M-Pesa number to confirm it.");
+  else if (confirm !== mpesa) e.push("The confirmed M-Pesa number does not match the number entered above.");
+  if (!$("paidCheck").checked) e.push("Confirm that you have paid Ksh 80 to M-Pesa Till 5401672.");
+  return e;
+}
+
+/* =========================================================
+   ERROR DISPLAY
+========================================================= */
+function showErrors(errors, title){
+  const box = $("errorSummary");
+  box.innerHTML = `
+    <h4><i class="fa-solid fa-triangle-exclamation"></i> ${title || "Please fix the following"}</h4>
+    <p>Found <strong>${errors.length}</strong> issue(s):</p>
+    <ul>${errors.map(e=>`<li><i class="fa-solid fa-circle-exclamation"></i> ${e}</li>`).join("")}</ul>
+  `;
+  box.style.display = "block";
+  box.scrollIntoView({behavior:"smooth", block:"start"});
+}
+function hideErrors(){ $("errorSummary").style.display = "none"; }
+
+/* =========================================================
+   CV UPLOAD SIMULATION
+========================================================= */
+$("cvFile").addEventListener("change", e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const wrap = $("cvProgressWrap");
+  const fill = $("cvProgress");
+  const status = $("cvStatus");
+  wrap.style.display = "block";
+  fill.style.width = "0%";
+  status.className = "progress-status";
+  status.textContent = "Uploading " + file.name + "…";
+
+  let pct = 0;
+  const timer = setInterval(()=>{
+    pct += Math.random()*18 + 6;
+    if (pct >= 100){
+      pct = 100;
+      clearInterval(timer);
+      status.innerHTML = '<i class="fa-solid fa-circle-check"></i> Upload completed — ' + file.name;
+      status.classList.add("success");
+    }
+    fill.style.width = pct + "%";
+  }, 180);
+});
+
+/* =========================================================
+   LIVE CONFIRM-NUMBER MATCH CHECK
+========================================================= */
+function updateConfirmHint(){
+  const mpesa = cleanPhone(val("mpesaNumber"));
+  const confirm = cleanPhone(val("confirmMpesa"));
+  const hint = $("confirmHint");
+
+  if (!confirm){
+    hint.textContent = "";
+    hint.className = "live-hint";
+    return;
+  }
+  if (!mpesa){
+    hint.innerHTML = '<i class="fa-solid fa-circle-info"></i> Enter the M-Pesa number above first';
+    hint.className = "live-hint";
+    return;
+  }
+  if (mpesa === confirm){
+    hint.innerHTML = '<i class="fa-solid fa-circle-check"></i> Numbers match';
+    hint.className = "live-hint ok";
+  } else {
+    hint.innerHTML = '<i class="fa-solid fa-circle-xmark"></i> Numbers do not match';
+    hint.className = "live-hint err";
+  }
+}
+$("mpesaNumber").addEventListener("input", updateConfirmHint);
+$("confirmMpesa").addEventListener("input", updateConfirmHint);
+
+/* =========================================================
+   VALIDATE BUTTON STATE
+========================================================= */
+function resetValidateButton(){
+  const btn = $("validateBtn");
+  btn.innerHTML = '<i class="fa-solid fa-shield-halved"></i> Validate Application';
+  btn.disabled = false;
+  btn.classList.remove("pulse");
+}
+function setRetryButton(){
+  const btn = $("validateBtn");
+  btn.innerHTML = '<i class="fa-solid fa-rotate-right"></i> Click Again to Validate';
+  btn.disabled = false;
+  btn.classList.add("pulse");
+  btn.scrollIntoView({behavior:"smooth", block:"center"});
+}
+function setValidateLoading(){
+  const btn = $("validateBtn");
+  btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Validating with M-Pesa…';
+  btn.disabled = true;
+  btn.classList.remove("pulse");
+}
+
+/* 10-second cooldown between clicks — button disabled with countdown */
+function startCooldown(){
+  const btn = $("validateBtn");
+  cooldownUntil = Date.now() + COOLDOWN_MS;
+  btn.disabled = true;
+  btn.classList.remove("pulse");
+
+  const tick = () => {
+    const remaining = Math.ceil((cooldownUntil - Date.now()) / 1000);
+    if (remaining > 0){
+      btn.innerHTML = `<i class="fa-solid fa-clock"></i> Please wait ${remaining}s before clicking again…`;
+      setTimeout(tick, 200);
+    } else {
+      setRetryButton();
+      validating = false;
+    }
+  };
+  tick();
+}
+
+/* =========================================================
+   VALIDATE BUTTON — 3 clicks required, 10s cooldown between
+========================================================= */
+$("validateBtn").addEventListener("click", async () => {
+  if (validating) return;
+  if (Date.now() < cooldownUntil) return; /* safety */
+  validating = true;
+  hideErrors();
+  setValidateLoading();
+
+  /* 2.5s processing simulation */
+  await delay(2500);
+  validateAttempts++;
+
+  /* ---------- Attempt 1 ---------- */
+  if (validateAttempts === 1){
+    showErrors(
+      ["You must have paid the Ksh 80 processing fee to M-Pesa Till 5401672 before your application can be validated. Please wait for the cooldown, then click the button again."],
+      "Payment not verified"
+    );
+    startCooldown();
+    return;
+  }
+
+  /* ---------- Attempt 2 ---------- */
+  if (validateAttempts === 2){
+    showErrors(
+      ["Payment is still being confirmed with M-Pesa. Please wait for the cooldown, then click the button once more to confirm your payment."],
+      "Payment still confirming"
+    );
+    startCooldown();
+    return;
+  }
+
+  /* ---------- Attempt 3+: Payment confirmed — full validation ---------- */
+  const errors = validateAll();
+  if (errors.length){
+    validating = false;
+    showErrors(errors, "Some fields need attention");
+    setRetryButton();
+    return;
+  }
+
+  /* Payment confirmed + everything valid */
+  validating = false;
+  resetValidateButton();
+  goToStep("review");
+});
+
+/* =========================================================
+   PREVIEW (Step 7)
+========================================================= */
+function renderPreview(){
+  const job = JOBS.find(j => j.id === val("jobId"));
+  const v = id => val(id) || "—";
+
+  let questionsHtml = "";
+  if (job){
+    job.questions.forEach((q,i)=>{
+      questionsHtml += `<div class="full"><strong>Q${i+1}: ${q}</strong><span>${v("q"+i)}</span></div>`;
+    });
+  }
+
+  $("previewBody").innerHTML = `
+    <div class="preview-section-title">Position</div>
+    <div><strong>Job Title</strong><span>${job ? job.title : "—"}</span></div>
+    <div><strong>Branch</strong><span>${v("branch")}</span></div>
+    <div><strong>Level</strong><span>${job ? job.cls.toUpperCase() : "—"}</span></div>
+    <div><strong>Salary</strong><span>${job ? job.salary : "—"}</span></div>
+
+    <div class="preview-section-title">Personal Details</div>
+    <div><strong>Full Name</strong><span>${v("fullName")}</span></div>
+    <div><strong>Email</strong><span>${v("email")}</span></div>
+    <div><strong>Phone</strong><span>${v("phone")}</span></div>
+    <div><strong>National ID</strong><span>${v("nationalId")}</span></div>
+    <div><strong>Date of Birth</strong><span>${v("dob")}</span></div>
+    <div><strong>Gender</strong><span>${v("gender")}</span></div>
+    <div><strong>Nationality</strong><span>${v("nationality")}</span></div>
+    <div><strong>Marital Status</strong><span>${v("maritalStatus")}</span></div>
+    <div><strong>County</strong><span>${v("county")}</span></div>
+    <div><strong>Sub-County / Town</strong><span>${v("subCounty")}</span></div>
+    <div class="full"><strong>Postal Address</strong><span>${v("postalAddress")}</span></div>
+    <div><strong>Emergency Contact</strong><span>${v("emergencyName")}</span></div>
+    <div><strong>Emergency Phone</strong><span>${v("emergencyPhone")}</span></div>
+
+    <div class="preview-section-title">Professional Details</div>
+    <div><strong>Education</strong><span>${v("education")}</span></div>
+    <div><strong>Field of Study</strong><span>${v("fieldOfStudy")}</span></div>
+    <div><strong>Experience</strong><span>${v("experience")}</span></div>
+    <div><strong>Notice Period</strong><span>${v("noticePeriod")}</span></div>
+    <div><strong>Current Employer</strong><span>${v("currentEmployer")}</span></div>
+    <div><strong>Expected Salary</strong><span>${v("expectedSalary")}</span></div>
+
+    <div class="preview-section-title">Job-Specific Answers</div>
+    ${questionsHtml}
+
+    <div class="preview-section-title">Payment</div>
+    <div><strong>M-Pesa Number</strong><span>${v("mpesaNumber")}</span></div>
+    <div><strong>Confirmed Number</strong><span>${v("confirmMpesa")}</span></div>
+    <div class="full"><strong>Fee Paid</strong><span>Ksh 80 to M-Pesa Till 5401672 — Confirmed</span></div>
+  `;
+}
+
+/* =========================================================
+   SUCCESS SUMMARY
+========================================================= */
+function populateSuccessSummary(){
+  const submittedOn = new Date().toLocaleString("en-GB", {
+    day: "numeric", month: "short", year: "numeric",
+    hour: "2-digit", minute: "2-digit"
+  });
+
+  $("successSummary").innerHTML = `
+    <h4><i class="fa-solid fa-clipboard-list"></i> Application Summary</h4>
+    <div class="success-row"><span>Full Name</span><span>${val("fullName") || "—"}</span></div>
+    <div class="success-row"><span>National ID</span><span>${val("nationalId") || "—"}</span></div>
+    <div class="success-row"><span>Email</span><span>${val("email") || "—"}</span></div>
+    <div class="success-row"><span>Phone</span><span>${val("phone") || "—"}</span></div>
+    <div class="success-row"><span>Position</span><span>${val("position") || "—"}</span></div>
+    <div class="success-row"><span>Branch</span><span>${val("branch") || "—"}</span></div>
+    <div class="success-row"><span>M-Pesa Number</span><span>${val("mpesaNumber") || "—"}</span></div>
+    <div class="success-row"><span>Processing Fee</span><span>Ksh 80</span></div>
+    <div class="success-row"><span>Submitted On</span><span>${submittedOn}</span></div>
+  `;
+}
+
+/* =========================================================
+   SUBMIT BUTTON (loading + success)
+========================================================= */
+$("submitBtn").addEventListener("click", async () => {
+  if (submitting) return;
+  submitting = true;
+  hideErrors();
+  $("submitBtn").innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Submitting application…';
+  $("submitBtn").disabled = true;
+
+  await delay(3000);
+
+  /* Safety re-validation */
+  const errors = validateAll();
+  if (errors.length){
+    $("submitBtn").innerHTML = '<i class="fa-solid fa-paper-plane"></i> Submit Application';
+    $("submitBtn").disabled = false;
+    submitting = false;
+    showErrors(errors, "Some fields need attention");
+    return;
+  }
+
+  const ref = "NVS-" + new Date().getFullYear() + "-" + Math.floor(100000 + Math.random()*900000);
+  $("refNumber").textContent = ref;
+  populateSuccessSummary();
+
+  $("applicationForm").style.display = "none";
+  $("stepProgress").style.display = "none";
+  $("successBox").style.display = "block";
+  $("successBox").scrollIntoView({behavior:"smooth", block:"center"});
+
+  $("submitBtn").innerHTML = '<i class="fa-solid fa-paper-plane"></i> Submit Application';
+  $("submitBtn").disabled = false;
+  submitting = false;
+});
+
+/* =========================================================
+   COUNTY DROPDOWN
+========================================================= */
+COUNTIES.forEach(c=>{
+  const opt = document.createElement("option");
+  opt.value = c; opt.textContent = c;
+  $("county").appendChild(opt);
+});
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+$("menuToggle").addEventListener("click", () => {
+  $("navLinks").classList.toggle("open");
+});
+
+/* =========================================================
+   INIT
+========================================================= */
+renderJobs();
+renderStepProgress();
+</script>
+
+</body>
+</html>

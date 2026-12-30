@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FAQ — Frequently Asked Questions | Naivas Supermarket Kenya</title>
+<meta name="description" content="Answers to common Naivas questions — orders, delivery, payments, careers, stores, products, loyalty, and fraud awareness. Search FAQs or contact our team." />
+
+<link rel="icon" type="image/png" href="images/favicon.png" />
+<link rel="apple-touch-icon" href="images/favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<style>
+:root{
+  --green:#006837; --green-deep:#1b4d3e; --orange:#F7941D; --orange-soft:#FFF1E0;
+  --cream:#FDF6EC; --text:#1F2937; --muted:#6B7280; --white:#FFFFFF; --border:#E5E7EB;
+  --radius:18px; --shadow:0 10px 30px rgba(0,0,0,.08); --shadow-hover:0 18px 40px rgba(0,0,0,.12);
+  --max:1200px; --success:#15803d; --danger:#DC2626;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Poppins",sans-serif;color:var(--text);background:var(--white);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+.container{width:92%;max-width:var(--max);margin-inline:auto}
+section{scroll-margin-top:90px}
+
+/* ===== BUTTONS ===== */
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.7rem;border-radius:50px;font-weight:600;font-size:.95rem;transition:all .25s ease;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:#e07e0f;transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-deep);transform:translateY(-2px)}
+.btn-outline{border-color:var(--white);color:#fff}
+.btn-outline:hover{background:#fff;color:var(--green)}
+.btn-ghost{background:#fff;border-color:var(--border);color:var(--text)}
+.btn-ghost:hover{border-color:var(--orange);color:var(--orange)}
+.btn-sm{padding:.55rem 1.1rem;font-size:.82rem}
+
+/* ===== HEADER ===== */
+header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.45rem;color:var(--green)}
+.logo img{height:42px;width:auto}
+.logo span{color:var(--orange)}
+.nav-links{display:flex;gap:1.4rem;align-items:center}
+.nav-links a{font-size:.9rem;font-weight:500;color:var(--text);position:relative;padding:.25rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-3px;width:0;height:2.5px;background:var(--orange);transition:width .25s ease}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-links a.active{color:var(--green);font-weight:600}
+.nav-cta{display:flex;gap:.6rem;align-items:center}
+.nav-cta .btn{padding:.6rem 1.2rem;font-size:.85rem}
+.menu-toggle{display:none;background:none;border:none;font-size:1.5rem;color:var(--green);cursor:pointer}
+
+/* ===== HERO ===== */
+.faq-hero{position:relative;min-height:52vh;display:flex;align-items:center;
+  background:linear-gradient(100deg,rgba(0,104,55,.94) 0%,rgba(27,77,62,.88) 60%,rgba(0,0,0,.35) 100%),
+  url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  color:#fff;padding:3rem 0}
+.faq-hero .hero-content{max-width:700px;text-align:center;margin:0 auto}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(247,148,29,.2);border:1px solid rgba(247,148,29,.6);color:#FFD8A8;padding:.35rem 1rem;border-radius:50px;font-size:.78rem;font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-bottom:1rem}
+.faq-hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.15;font-weight:800;margin-bottom:1rem}
+.faq-hero h1 span{color:var(--orange)}
+.faq-hero p{font-size:1.02rem;opacity:.92;max-width:560px;margin:0 auto 1.6rem}
+.hero-search{position:relative;max-width:520px;margin:0 auto;width:100%}
+.hero-search i{position:absolute;left:1.2rem;top:50%;transform:translateY(-50%);color:var(--green);font-size:.95rem}
+.hero-search input{width:100%;padding:1rem 1.2rem 1rem 2.9rem;border:2px solid transparent;border-radius:50px;font-family:inherit;font-size:.95rem;background:#fff;color:var(--text);box-shadow:0 8px 24px rgba(0,0,0,.15)}
+.hero-search input:focus{outline:none;border-color:var(--orange)}
+
+/* ===== SECTION HEADS ===== */
+.section-head{text-align:center;max-width:680px;margin:0 auto 2.2rem}
+.section-tag{color:var(--orange);font-weight:700;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.2rem);font-weight:800;margin:.4rem 0 .5rem;color:var(--green-deep)}
+.section-head p{color:var(--muted);font-size:.95rem}
+
+/* ===== CATEGORY TABS ===== */
+.cat-tabs{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-bottom:1.5rem}
+.cat-tab{background:#fff;border:2px solid var(--border);color:var(--text);padding:.55rem 1.15rem;border-radius:50px;font-weight:600;font-size:.82rem;cursor:pointer;font-family:inherit;transition:all .2s;display:inline-flex;align-items:center;gap:.4rem}
+.cat-tab:hover{border-color:var(--orange);color:var(--orange)}
+.cat-tab.active{background:var(--green);border-color:var(--green);color:#fff}
+.cat-tab i{font-size:.75rem}
+
+/* ===== FAQ LIST ===== */
+.results-info{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem;font-size:.85rem;color:var(--muted);max-width:860px;margin-left:auto;margin-right:auto}
+.results-info strong{color:var(--green-deep)}
+.reset-btn{background:none;border:none;color:var(--orange);font-weight:600;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;font-family:inherit}
+.reset-btn:hover{text-decoration:underline}
+
+.faq-list{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.06);overflow:hidden;border-left:4px solid var(--orange);transition:box-shadow .25s}
+.faq-item:hover{box-shadow:var(--shadow-hover)}
+.faq-item.cat-orders{border-left-color:var(--green)}
+.faq-item.cat-payments{border-left-color:var(--orange)}
+.faq-item.cat-careers{border-left-color:var(--green-deep)}
+.faq-item.cat-stores{border-left-color:var(--orange)}
+.faq-item.cat-products{border-left-color:var(--green)}
+.faq-item.cat-loyalty{border-left-color:#D97706}
+.faq-item.cat-fraud{border-left-color:var(--danger)}
+.faq-q{padding:1.1rem 1.3rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;font-weight:700;font-size:.95rem;color:var(--green-deep);user-select:none;transition:background .2s}
+.faq-q:hover{background:var(--cream)}
+.faq-item.open .faq-q{background:var(--orange-soft)}
+.faq-q-left{display:flex;align-items:flex-start;gap:.6rem;flex:1}
+.faq-q-left i{color:var(--orange);font-size:.85rem;margin-top:.35rem;flex-shrink:0}
+.faq-q-right{display:flex;align-items:center;gap:.6rem;flex-shrink:0}
+.faq-cat-pill{font-size:.65rem;font-weight:700;letter-spacing:.4px;text-transform:uppercase;background:var(--cream);color:var(--green-deep);padding:.18rem .55rem;border-radius:50px;white-space:nowrap}
+.faq-chevron{color:var(--orange);transition:transform .25s;font-size:.85rem}
+.faq-item.open .faq-chevron{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-item.open .faq-a{max-height:600px}
+.faq-a-inner{padding:0 1.3rem 1.3rem 3.2rem;font-size:.88rem;color:var(--text);line-height:1.8}
+.faq-a-inner p{margin-bottom:.6rem}
+.faq-a-inner p:last-child{margin-bottom:0}
+.faq-a-inner strong{color:var(--green-deep)}
+.faq-a-inner ul{display:flex;flex-direction:column;gap:.35rem;margin:.5rem 0}
+.faq-a-inner ul li{display:flex;gap:.5rem;align-items:flex-start;font-size:.86rem;color:var(--text)}
+.faq-a-inner ul i{color:var(--green);font-size:.7rem;margin-top:.4rem;flex-shrink:0}
+.faq-a-inner a{color:var(--green);font-weight:600}
+.faq-a-inner a:hover{text-decoration:underline}
+.highlight{background:rgba(247,148,29,.25);font-weight:700;padding:0 2px;border-radius:3px}
+
+/* ===== NO RESULTS ===== */
+.no-results{display:none;text-align:center;padding:3rem 1.5rem;background:var(--cream);border-radius:18px;max-width:860px;margin:0 auto}
+.no-results.show{display:block}
+.no-results i{font-size:2.5rem;color:var(--orange);margin-bottom:.8rem}
+.no-results h3{font-size:1.15rem;font-weight:700;color:var(--green-deep);margin-bottom:.4rem}
+.no-results p{font-size:.9rem;color:var(--muted);margin-bottom:1rem}
+
+/* ===== FRAUD WARNING BLOCK ===== */
+.fraud-section{background:var(--cream);padding:3.5rem 0}
+.fraud-warning{background:linear-gradient(135deg,#FEF3C7,#FDE68A);border:2px solid #D97706;border-radius:20px;padding:2rem 1.8rem;display:flex;gap:1.2rem;align-items:flex-start;box-shadow:var(--shadow);max-width:860px;margin:0 auto}
+.fraud-icon{width:60px;height:60px;border-radius:50%;background:#D97706;color:#fff;display:grid;place-items:center;font-size:1.6rem;flex-shrink:0}
+.fraud-content h3{font-size:1.15rem;font-weight:800;color:#7C2D12;margin-bottom:.6rem}
+.fraud-content > p{font-size:.9rem;color:#7C2D12;line-height:1.75;margin-bottom:.8rem}
+.fraud-content strong{color:#991B1B}
+.fraud-content ul{display:flex;flex-direction:column;gap:.45rem;margin-bottom:.9rem}
+.fraud-content ul li{font-size:.86rem;color:#7C2D12;display:flex;gap:.55rem;align-items:flex-start}
+.fraud-content ul i{color:#D97706;margin-top:.35rem;font-size:.75rem}
+.fraud-content .btn{margin-top:.4rem}
+
+/* ===== STILL NEED HELP ===== */
+.help-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.help-card{background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:1.7rem 1.4rem;text-align:center;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;align-items:center}
+.help-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.help-icon{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;color:#fff;margin-bottom:1rem}
+.help-card.call .help-icon{background:linear-gradient(135deg,#00A651,var(--green))}
+.help-card.email .help-icon{background:linear-gradient(135deg,var(--orange),#B45309)}
+.help-card.wa .help-icon{background:linear-gradient(135deg,#25D366,#128C7E)}
+.help-card.visit .help-icon{background:linear-gradient(135deg,var(--green-deep),#0F2E24)}
+.help-card h3{font-size:1rem;font-weight:800;color:var(--green-deep);margin-bottom:.35rem}
+.help-card p{font-size:.82rem;color:var(--muted);margin-bottom:.75rem;line-height:1.6;flex:1}
+.help-card a{font-size:.87rem;font-weight:700;color:var(--green)}
+.help-card a:hover{color:var(--orange)}
+
+/* ===== CTA BANNER ===== */
+.cta-banner{background:linear-gradient(120deg,var(--green) 0%,var(--green-deep) 100%);color:#fff;border-radius:24px;padding:2.5rem 1.8rem;text-align:center;box-shadow:var(--shadow)}
+.cta-banner h2{font-size:clamp(1.4rem,2.8vw,2rem);font-weight:800;margin-bottom:.6rem}
+.cta-banner p{font-size:.95rem;opacity:.9;max-width:560px;margin:0 auto 1.3rem}
+.cta-banner .btn-group{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+
+/* ===== FOOTER ===== */
+footer{background:var(--green-deep);color:#D1D5DB;padding:3.5rem 0 1.5rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2.5rem}
+.footer-brand .logo{color:#fff;margin-bottom:.8rem}
+.footer-brand p{font-size:.85rem;line-height:1.8;opacity:.8}
+.footer-col h4{color:#fff;font-size:.95rem;font-weight:700;margin-bottom:1rem}
+.footer-col ul li{margin-bottom:.5rem}
+.footer-col ul li a{font-size:.85rem;opacity:.8;transition:opacity .2s,color .2s}
+.footer-col ul li a:hover{opacity:1;color:var(--orange)}
+.footer-contact li{display:flex;align-items:flex-start;gap:.6rem;font-size:.85rem;margin-bottom:.8rem;opacity:.85}
+.footer-contact i{color:var(--orange);margin-top:.2rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.3rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.8rem;opacity:.7}
+.social-links{display:flex;gap:.8rem;margin-top:1rem}
+.social-links a{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;transition:background .25s,transform .25s}
+.social-links a:hover{background:var(--orange);transform:translateY(-3px)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:992px){
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{position:absolute;top:100%;left:0;width:100%;background:#fff;flex-direction:column;gap:0;padding:.5rem 0;box-shadow:0 12px 20px rgba(0,0,0,.08);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.8rem 5%;width:100%;border-bottom:1px solid #F3F4F6}
+  .nav-cta{display:none}
+  .faq-hero{min-height:44vh}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .fraud-warning{flex-direction:column}
+  .faq-q{padding:.95rem 1.1rem;font-size:.88rem}
+  .faq-a-inner{padding:0 1.1rem 1.1rem 1.1rem}
+  .faq-cat-pill{display:none}
+}
+@media(max-width:480px){
+  .cta-banner .btn-group{flex-direction:column}
+  .cta-banner .btn{width:100%;justify-content:center}
+  .cat-tabs{gap:.4rem}
+  .cat-tab{font-size:.75rem;padding:.45rem .95rem}
+  .help-grid{grid-template-columns:1fr}
+  .faq-q{flex-direction:column;align-items:flex-start;gap:.5rem}
+  .faq-q-right{width:100%;justify-content:space-between}
+  .fraud-warning{padding:1.5rem 1.2rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo" aria-label="Naivas home">
+      <img src="images/naivas-logo.png" alt="Naivas Supermarket logo" />
+      <span>naivas</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="careers.html">Careers</a>
+      <a href="stores.html">Stores</a>
+      <a href="products.html">Products</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html" class="active">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="careers.html" class="btn btn-green">Join Our Team</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="faq-hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fa-solid fa-circle-question"></i> FAQ</div>
+      <h1>Frequently asked <span>questions</span></h1>
+      <p>Answers to common questions about orders, delivery, payments, careers, stores, products, loyalty and fraud awareness.</p>
+      <div class="hero-search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="faqSearch" placeholder="Search FAQs by keyword…" aria-label="Search FAQs" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ MAIN ================= -->
+<section style="padding:3rem 0 2rem">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Browse Topics</div>
+      <h2>Find your answer</h2>
+      <p>Filter by category or search above — click any question to expand the answer.</p>
+    </div>
+
+    <div class="cat-tabs" id="catTabs">
+      <button class="cat-tab active" data-cat="all"><i class="fa-solid fa-layer-group"></i> All</button>
+      <button class="cat-tab" data-cat="orders"><i class="fa-solid fa-cart-shopping"></i> Orders &amp; Delivery</button>
+      <button class="cat-tab" data-cat="payments"><i class="fa-solid fa-credit-card"></i> Payments</button>
+      <button class="cat-tab" data-cat="careers"><i class="fa-solid fa-briefcase"></i> Careers</button>
+      <button class="cat-tab" data-cat="stores"><i class="fa-solid fa-store"></i> Stores</button>
+      <button class="cat-tab" data-cat="products"><i class="fa-solid fa-bag-shopping"></i> Products</button>
+      <button class="cat-tab" data-cat="loyalty"><i class="fa-solid fa-gem"></i> Loyalty</button>
+      <button class="cat-tab" data-cat="fraud"><i class="fa-solid fa-triangle-exclamation"></i> Fraud</button>
+    </div>
+
+    <div class="results-info">
+      <span id="resultsText">Showing <strong>0</strong> FAQs</span>
+      <button type="button" class="reset-btn" id="resetBtn" style="display:none">
+        <i class="fa-solid fa-rotate-left"></i> Reset search
+      </button>
+    </div>
+
+    <div class="faq-list" id="faqList"></div>
+
+    <div class="no-results" id="noResults">
+      <i class="fa-solid fa-magnifying-glass-minus"></i>
+      <h3>No FAQs found</h3>
+      <p>Try different keywords or browse by category. Can't find what you're looking for? Contact our team.</p>
+      <button type="button" class="btn btn-primary btn-sm" id="resetFromNoResults">
+        <i class="fa-solid fa-rotate-left"></i> Reset search
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FRAUD WARNING ================= -->
+<section class="fraud-section">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Stay Safe</div>
+      <h2>Fraud Awareness Notice</h2>
+      <p>Protect yourself — read before responding to any Naivas message.</p>
+    </div>
+
+    <div class="fraud-warning">
+      <div class="fraud-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+      <div class="fraud-content">
+        <h3>Naivas never asks for money for jobs, prizes or promotions</h3>
+        <p>
+          It has come to our attention that fraudsters are impersonating Naivas through fake job offers, prize giveaways and fake promotions. <strong>Naivas Supermarket does not ask anyone to send money</strong> for job applications outside our official process, prize claims, promotions, or any other reason.
+        </p>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> <strong>Official application fee:</strong> Ksh 80 to M-Pesa Till <strong>5401672</strong> — via our official careers page only</li>
+          <li><i class="fa-solid fa-check"></i> <strong>Official customer care:</strong> 0711 080 000</li>
+          <li><i class="fa-solid fa-check"></i> <strong>Official email domains</strong> end in <strong>@naivas.co.ke</strong></li>
+          <li><i class="fa-solid fa-check"></i> We never ask for money for prizes, promotions, or "processing" of giveaways</li>
+          <li><i class="fa-solid fa-check"></i> Only shortlisted candidates are contacted via official channels</li>
+        </ul>
+        <p style="font-size:.82rem;margin-top:.6rem">
+          If you receive a suspicious message, call or email, please report it immediately:
+        </p>
+        <a href="mailto:security@naivas.co.ke" class="btn btn-primary btn-sm">
+          <i class="fa-solid fa-envelope"></i> Report to security@naivas.co.ke
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STILL NEED HELP ================= -->
+<section style="padding:3.5rem 0">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Get in Touch</div>
+      <h2>Still need help?</h2>
+      <p>Our customer care team is one click away — 7 days a week, 8 AM to 8 PM.</p>
+    </div>
+
+    <div class="help-grid">
+      <div class="help-card call">
+        <div class="help-icon"><i class="fa-solid fa-phone"></i></div>
+        <h3>Call Us</h3>
+        <p>Talk to a real person about any question</p>
+        <a href="tel:+254711080000">0711 080 000</a>
+      </div>
+
+      <div class="help-card email">
+        <div class="help-icon"><i class="fa-solid fa-envelope"></i></div>
+        <h3>Email Us</h3>
+        <p>We reply within 24 hours</p>
+        <a href="mailto:onlinesupport@naivas.co.ke">onlinesupport@naivas.co.ke</a>
+      </div>
+
+      <div class="help-card wa">
+        <div class="help-icon"><i class="fa-brands fa-whatsapp"></i></div>
+        <h3>WhatsApp</h3>
+        <p>Chat with our team instantly</p>
+        <a href="https://wa.me/254711080000" target="_blank" rel="noopener">+254 711 080 000</a>
+      </div>
+
+      <div class="help-card visit">
+        <div class="help-icon"><i class="fa-solid fa-store"></i></div>
+        <h3>Visit a Store</h3>
+        <p>Speak to our staff at any branch</p>
+        <a href="stores.html">Find a Store</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA BANNER ================= -->
+<section style="padding:1rem 0 3rem">
+  <div class="container">
+    <div class="cta-banner">
+      <h2>Ready to explore Naivas?</h2>
+      <p>Browse our open roles or send us a message — we're always happy to hear from you.</p>
+      <div class="btn-group">
+        <a href="careers.html" class="btn btn-outline"><i class="fa-solid fa-briefcase"></i> Explore Careers</a>
+        <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="images/naivas-logo.png" alt="Naivas logo" />
+          <span>naivas</span>
+        </div>
+        <p>Kenya’s leading retailer by financials and branch network. Homegrown since 1990, serving freshness, quality, variety and value.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Naivas</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="stores.html">Store Locator</a></li>
+          <li><a href="products.html">Products</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help &amp; Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="faq.html">Fraud Awareness</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>Get in Touch</h4>
+        <ul>
+          <li><i class="fa-solid fa-phone"></i> 0711 080 000</li>
+          <li><i class="fa-solid fa-envelope"></i> onlinesupport@naivas.co.ke</li>
+          <li><i class="fa-solid fa-location-dot"></i> Sameer Industrial Park, Nairobi</li>
+        </ul>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Naivas Supermarket. All rights reserved.</span>
+      <span>Built for learning • Hosted on GitHub Pages</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   FAQ DATA — 34 questions across 7 categories
+========================================================= */
+const FAQS = [
+  /* ---------- ORDERS & DELIVERY ---------- */
+  { id:"o1", category:"orders", question:"How do I place an online order?",
+    answer:`<p>Add products to your cart on our website, then proceed to checkout. Choose <strong>Home Delivery</strong> or <strong>Click &amp; Collect</strong> at your preferred branch, select your payment method, and confirm your order.</p><p>You will receive an SMS and email confirmation with your order reference number.</p>` },
+
+  { id:"o2", category:"orders", question:"What are the delivery times?",
+    answer:`<p>Deliveries run <strong>8 AM – 8 PM, 7 days a week</strong>. Orders placed before <strong>2 PM</strong> in supported zones are eligible for same-day delivery. Orders placed after 2 PM are delivered the next day.</p><p>Delivery windows depend on your zone — check the delivery coverage table on our <a href="services.html">Services page</a>.</p>` },
+
+  { id:"o3", category:"orders", question:"How much is delivery?",
+    answer:`<p>Delivery fees start from <strong>KSh 150</strong> for Nairobi Central and go up to <strong>KSh 300</strong> for other towns.</p><p>Delivery is <strong>free</strong> above certain order thresholds depending on your zone:</p><ul><li>Nairobi Central: free above KSh 3,000</li><li>Nairobi Suburbs: free above KSh 3,500</li><li>Mombasa, Kisumu, Eldoret: free above KSh 4,000</li><li>Other towns: free above KSh 5,000</li></ul>` },
+
+  { id:"o4", category:"orders", question:"Can I change or cancel my order?",
+    answer:`<p>Yes — you can change or cancel an order by calling our customer care team on <a href="tel:+254711080000">0711 080 000</a> before the order is dispatched.</p><p>Once an order has been dispatched for delivery, changes are not possible. You may still return incorrect or damaged items as per our returns policy.</p>` },
+
+  { id:"o5", category:"orders", question:"What is Click & Collect?",
+    answer:`<p>Click &amp; Collect lets you <strong>order online and pick up at your nearest Naivas branch</strong>. You skip the queue and collect from a dedicated counter.</p><p>Orders are typically ready within 2–4 hours of confirmation. You'll receive an SMS when your order is ready for collection.</p>` },
+
+  { id:"o6", category:"orders", question:"What if my order arrives incorrect or damaged?",
+    answer:`<p>We're sorry to hear that — please contact our customer care team within <strong>24 hours</strong> of delivery on <a href="tel:+254711080000">0711 080 000</a> or email <a href="mailto:onlinesupport@naivas.co.ke">onlinesupport@naivas.co.ke</a>.</p><p>We'll arrange a replacement or a refund as appropriate. Please keep the original packaging and receipt.</p>` },
+
+  /* ---------- PAYMENTS ---------- */
+  { id:"p1", category:"payments", question:"What payment methods do you accept?",
+    answer:`<p>We accept:</p><ul><li><strong>M-Pesa</strong> — in-store and online</li><li><strong>Debit &amp; credit cards</strong> — Visa, Mastercard at selected branches</li><li><strong>Cash</strong> — all branches, plus cash on delivery in selected zones</li><li><strong>Naivas vouchers</strong> — redeemable at any branch</li></ul>` },
+
+  { id:"p2", category:"payments", question:"How do I pay with M-Pesa online?",
+    answer:`<p>At checkout, choose M-Pesa. Enter your phone number and confirm the prompt on your phone. You'll receive an SMS confirmation with your receipt once payment is successful.</p><p>Never share your M-Pesa PIN with anyone — including people claiming to be from Naivas.</p>` },
+
+  { id:"p3", category:"payments", question:"Can I pay with cash on delivery?",
+    answer:`<p>Yes — cash on delivery is available in selected zones. The exact amount must be ready as our delivery riders do not carry change for large notes.</p><p>M-Pesa on delivery is also accepted in most zones.</p>` },
+
+  { id:"p4", category:"payments", question:"Do you accept Naivas gift vouchers?",
+    answer:`<p>Yes — Naivas gift vouchers are redeemable at all 114+ branches and online. Vouchers are perfect for birthdays, weddings, staff appreciation and corporate gifting.</p><p>To purchase vouchers, contact our customer care team on <a href="tel:+254711080000">0711 080 000</a>.</p>` },
+
+  { id:"p5", category:"payments", question:"Is there a fee to apply for a job at Naivas?",
+    answer:`<p>Yes — there is an official <strong>Ksh 80 application processing fee</strong> payable to <strong>M-Pesa Till 5401672</strong> on our careers page only.</p><p>This fee is used to moderate and screen applications. <strong>No other payment is required at any stage.</strong></p><p>If anyone asks you for a different amount or to send money to a personal number, it is a scam — please report it immediately.</p>` },
+
+  /* ---------- CAREERS ---------- */
+  { id:"c1", category:"careers", question:"How do I apply for a job at Naivas?",
+    answer:`<p>All applications are through our <a href="careers.html">Careers page</a>. Browse open positions, click <strong>Apply Now</strong>, and complete the application form in 7 steps.</p><p>You will need your ID, contact details, education information, and the ability to answer a few job-specific questions.</p>` },
+
+  { id:"c2", category:"careers", question:"What documents do I need to apply?",
+    answer:`<p>To complete your application, have the following ready:</p><ul><li>Valid Kenyan National ID</li><li>Active email address and phone number</li><li>Your education details (KCSE, diploma, degree)</li><li>Optional: your CV (PDF or Word)</li><li>M-Pesa number for the Ksh 80 processing fee</li></ul>` },
+
+  { id:"c3", category:"careers", question:"How long does recruitment take?",
+    answer:`<p>Applications are reviewed within <strong>2–3 weeks</strong> of the closing date. Only <strong>shortlisted candidates</strong> are contacted for interviews.</p><p>If you do not hear from us within 3 weeks of the closing date, your application was not successful this time. We encourage you to apply for future openings.</p>` },
+
+  { id:"c4", category:"careers", question:"Do you offer internships or graduate programmes?",
+    answer:`<p>Yes — Naivas runs a structured <strong>graduate training programme</strong> for recent graduates, plus periodic internship opportunities across departments including stores, HR, supply chain, finance and marketing.</p><p>Check our <a href="careers.html">Careers page</a> regularly for openings.</p>` },
+
+  { id:"c5", category:"careers", question:"Are there opportunities for career growth?",
+    answer:`<p>Absolutely. Many of our senior managers started at entry level. We invest in training, mentorship and internal promotions.</p><p>There are clear paths from entry-level roles (Shop Attendant, Cashier) into supervisory and management positions across stores and head office.</p>` },
+
+  { id:"c6", category:"careers", question:"Is Naivas an equal opportunity employer?",
+    answer:`<p>Yes — Naivas is committed to being an <strong>equal opportunity employer</strong>. We do not discriminate based on gender, ethnicity, religion, disability, or any other status.</p><p>We welcome applications from all qualified Kenyans — including persons with disabilities.</p>` },
+
+  /* ---------- STORES ---------- */
+  { id:"s1", category:"stores", question:"How many Naivas branches are there?",
+    answer:`<p>We have over <strong>114 branches</strong> across <strong>47 counties</strong> in Kenya — from Nairobi to Mombasa, Kisumu to Nyeri, and everywhere in between.</p><p>Use our <a href="stores.html">Store Locator</a> to find the branch nearest you.</p>` },
+
+  { id:"s2", category:"stores", question:"What are your opening hours?",
+    answer:`<p>Most Naivas branches operate <strong>7 days a week</strong>, typically from 7 AM to 9 PM or 8 AM to 10 PM. Hyper and Express stores may have extended hours.</p><p>Individual branch hours are displayed on our <a href="stores.html">Store Locator</a> — look for the <strong>Open now / Closed</strong> badge.</p>` },
+
+  { id:"s3", category:"stores", question:"Do all branches have butchery and bakery?",
+    answer:`<p>Most <strong>Foodmarket</strong> and <strong>Hyper</strong> branches have fresh butchery, bakery, deli and produce sections. Smaller <strong>Express</strong> stores may have a reduced fresh range.</p><p>Each branch card on our <a href="stores.html">Store Locator</a> lists the available features — look for the feature tags (Butchery, Bakery, Deli, Pharmacy, ATM, Parking, M-Pesa, Wi-Fi).</p>` },
+
+  { id:"s4", category:"stores", question:"Are new branches opening near me?",
+    answer:`<p>We're opening new branches every year across Kenya. Follow us on social media or check the <a href="stores.html">Store Locator</a> regularly for the latest additions.</p><p>If you'd like a Naivas in your area, let us know via <a href="contact.html">our contact page</a> — we value community feedback.</p>` },
+
+  /* ---------- PRODUCTS ---------- */
+  { id:"pr1", category:"products", question:"What is Naivas Private Label?",
+    answer:`<p>Naivas Private Label is our own brand range — everyday essentials at prices that stretch your budget further, packed locally for Kenyan homes.</p><p>Look for the <strong>Naivas</strong> badge on products like sugar, maize flour, cooking oil, detergent, toilet tissue, bathing soap, baby diapers and more.</p><p>Browse our <a href="products.html">Products page</a> to see the full range.</p>` },
+
+  { id:"pr2", category:"products", question:"Are the prices the same in all branches?",
+    answer:`<p>Prices are generally consistent across branches, but some regional variations may occur due to logistics or local promotions. Any regional differences are clearly marked in-store.</p>` },
+
+  { id:"pr3", category:"products", question:"How do I check product availability at my nearest branch?",
+    answer:`<p>Our online shop shows product availability per branch. Add your location or preferred branch to see live stock levels.</p><p>Alternatively, call the branch directly — numbers are listed on our <a href="stores.html">Store Locator</a>.</p>` },
+
+  { id:"pr4", category:"products", question:"Do you sell organic or special diet products?",
+    answer:`<p>Yes — selected branches stock organic produce, gluten-free, sugar-free and other special diet items. Availability varies by branch size and format.</p><p>Foodmarket and Hyper branches carry the widest selection.</p>` },
+
+  /* ---------- LOYALTY ---------- */
+  { id:"l1", category:"loyalty", question:"Is the Naivas Loyalty Programme free?",
+    answer:`<p>Yes — enrolment is <strong>completely free</strong>. Sign up at any Naivas checkout or through our customer care team. No card is required.</p>` },
+
+  { id:"l2", category:"loyalty", question:"How do I earn points?",
+    answer:`<p>You earn <strong>1 point per KSh 100 spent</strong> at Bronze tier, <strong>1.5 points per KSh 100</strong> at Silver, and <strong>2 points per KSh 100</strong> at Gold.</p><p>Points accumulate automatically and can be redeemed for discounts on future purchases.</p>` },
+
+  { id:"l3", category:"loyalty", question:"What are the loyalty tiers?",
+    answer:`<p>There are three tiers:</p><ul><li><strong>Bronze</strong> — entry level (all members)</li><li><strong>Silver</strong> — KSh 30,000+ per year</li><li><strong>Gold</strong> — KSh 80,000+ per year</li></ul><p>Each tier unlocks additional benefits — see our <a href="services.html">Services page</a> for full details.</p>` },
+
+  { id:"l4", category:"loyalty", question:"Do loyalty points expire?",
+    answer:`<p>Loyalty points are valid for <strong>12 months</strong> from the date they are earned. Any unredeemed points older than 12 months will expire.</p><p>Points can be redeemed any time at checkout.</p>` },
+
+  /* ---------- FRAUD ---------- */
+  { id:"f1", category:"fraud", question:"I received a message saying I won a Naivas prize — is it real?",
+    answer:`<p><strong>Do not respond or send money.</strong> Naivas does not run prize draws that require payment.</p><p>Legitimate Naivas promotions are announced only through our <strong>official social media accounts</strong> (Instagram, Facebook, X) and our website. We never ask winners to send money to claim a prize.</p><p>Report suspicious messages to <a href="mailto:security@naivas.co.ke">security@naivas.co.ke</a>.</p>` },
+
+  { id:"f2", category:"fraud", question:"Someone called asking for my M-Pesa PIN — is that Naivas?",
+    answer:`<p><strong>No.</strong> Naivas will never ask for your M-Pesa PIN, password, or any other sensitive information over the phone.</p><p>If someone claims to be from Naivas and asks for your PIN, hang up immediately and report it to <a href="mailto:security@naivas.co.ke">security@naivas.co.ke</a>.</p>` },
+
+  { id:"f3", category:"fraud", question:"How do I know if a job offer is genuine?",
+    answer:`<p>Genuine Naivas job offers follow our official process:</p><ul><li>All applications go through our <a href="careers.html">Careers page</a></li><li>The only fee is <strong>Ksh 80 to M-Pesa Till 5401672</strong></li><li>Emails come from <strong>@naivas.co.ke</strong> domain</li><li>Shortlisted candidates are contacted through official channels only</li><li>We never ask for money for interviews, training, or "job placement"</li></ul><p>If any of these don't match, it's a scam. Report it to <a href="mailto:security@naivas.co.ke">security@naivas.co.ke</a>.</p>` },
+
+  { id:"f4", category:"fraud", question:"Where do I report a scam impersonating Naivas?",
+    answer:`<p>Please report suspicious activity to any of these channels:</p><ul><li>Email: <a href="mailto:security@naivas.co.ke">security@naivas.co.ke</a></li><li>Phone: <a href="tel:+254711080000">0711 080 000</a></li><li>In person: at any Naivas branch</li></ul><p>Your report helps us protect other customers and the Naivas brand.</p>` },
+
+  { id:"f5", category:"fraud", question:"Are there fake Naivas websites or social media accounts?",
+    answer:`<p>Yes — fraudsters create fake Naivas pages to trick customers. Always verify:</p><ul><li>Our only official website is the URL you're currently on — bookmarked from an official source</li><li>Our official social media accounts are linked in the footer of this website</li><li>If a page asks for money, personal details, or your M-Pesa PIN — it is not us</li></ul><p>When in doubt, call <a href="tel:+254711080000">0711 080 000</a> to verify.</p>` }
+];
+
+/* =========================================================
+   STATE
+========================================================= */
+let state = { category: "all", search: "" };
+let openIds = new Set();
+
+/* =========================================================
+   HELPERS
+========================================================= */
+const $ = id => document.getElementById(id);
+
+function categoryLabel(cat){
+  return { orders:"Orders", payments:"Payments", careers:"Careers", stores:"Stores",
+           products:"Products", loyalty:"Loyalty", fraud:"Fraud" }[cat] || cat;
+}
+
+/* Highlight matches from search */
+function highlight(text, query){
+  if (!query) return text;
+  const escaped = query.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const re = new RegExp("(" + escaped + ")", "gi");
+  return text.replace(re, '<span class="highlight">$1</span>');
+}
+
+/* Strip HTML for searchable text */
+function stripHtml(html){
+  const tmp = document.createElement("div");
+  tmp.innerHTML = html;
+  return tmp.textContent || tmp.innerText || "";
+}
+
+/* =========================================================
+   RENDER FAQS
+========================================================= */
+function renderFaqs(){
+  const list = $("faqList");
+  const results = $("resultsText");
+  const resetBtn = $("resetBtn");
+  const noResults = $("noResults");
+
+  const q = state.search.toLowerCase().trim();
+
+  let items = FAQS.filter(f => {
+    if (state.category !== "all" && f.category !== state.category) return false;
+    if (q){
+      const questionMatch = f.question.toLowerCase().includes(q);
+      const answerMatch = stripHtml(f.answer).toLowerCase().includes(q);
+      if (!questionMatch && !answerMatch) return false;
+    }
+    return true;
+  });
+
+  const hasFilters = state.search || state.category !== "all";
+  resetBtn.style.display = hasFilters ? "inline-flex" : "none";
+
+  results.innerHTML = `Showing <strong>${items.length}</strong> of <strong>${FAQS.length}</strong> FAQs`;
+
+  if (items.length === 0){
+    list.innerHTML = "";
+    noResults.classList.add("show");
+    return;
+  }
+  noResults.classList.remove("show");
+
+  list.innerHTML = items.map(f => {
+    const isOpen = openIds.has(f.id);
+    return `
+      <div class="faq-item cat-${f.category} ${isOpen ? 'open' : ''}" data-id="${f.id}">
+        <div class="faq-q">
+          <div class="faq-q-left">
+            <i class="fa-solid fa-circle-question"></i>
+            <span>${highlight(f.question, state.search)}</span>
+          </div>
+          <div class="faq-q-right">
+            <span class="faq-cat-pill">${categoryLabel(f.category)}</span>
+            <i class="fa-solid fa-chevron-down faq-chevron"></i>
+          </div>
+        </div>
+        <div class="faq-a">
+          <div class="faq-a-inner">${f.answer}</div>
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+/* =========================================================
+   EVENT LISTENERS
+========================================================= */
+$("faqList").addEventListener("click", e => {
+  const q = e.target.closest(".faq-q");
+  if (!q) return;
+  const item = q.closest(".faq-item");
+  const id = item.dataset.id;
+
+  if (openIds.has(id)){
+    openIds.delete(id);
+    item.classList.remove("open");
+  } else {
+    openIds.add(id);
+    item.classList.add("open");
+  }
+});
+
+$("faqSearch").addEventListener("input", e => {
+  state.search = e.target.value;
+  renderFaqs();
+});
+
+$("catTabs").addEventListener("click", e => {
+  const btn = e.target.closest(".cat-tab");
+  if (!btn) return;
+  document.querySelectorAll(".cat-tab").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  state.category = btn.dataset.cat;
+  renderFaqs();
+});
+
+function resetAll(){
+  state = { category: "all", search: "" };
+  $("faqSearch").value = "";
+  document.querySelectorAll(".cat-tab").forEach(b => b.classList.remove("active"));
+  document.querySelector('.cat-tab[data-cat="all"]').classList.add("active");
+  renderFaqs();
+}
+$("resetBtn").addEventListener("click", resetAll);
+$("resetFromNoResults").addEventListener("click", resetAll);
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+$("menuToggle").addEventListener("click", () => {
+  $("navLinks").classList.toggle("open");
+});
+
+/* =========================================================
+   INIT
+========================================================= */
+renderFaqs();
+</script>
+
+</body>
+</html>

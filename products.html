@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Products & Offers | Naivas Supermarket Kenya</title>
+<meta name="description" content="Shop Naivas products online — fresh food, pantry essentials, household items, Naivas private label, and weekly offers across 114+ branches in Kenya." />
+
+<link rel="icon" type="image/png" href="images/favicon.png" />
+<link rel="apple-touch-icon" href="images/favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<style>
+:root{
+  --green:#006837; --green-deep:#1b4d3e; --orange:#F7941D; --orange-soft:#FFF1E0;
+  --cream:#FDF6EC; --text:#1F2937; --muted:#6B7280; --white:#FFFFFF; --border:#E5E7EB;
+  --radius:18px; --shadow:0 10px 30px rgba(0,0,0,.08); --shadow-hover:0 18px 40px rgba(0,0,0,.12);
+  --max:1200px; --success:#15803d; --danger:#DC2626;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Poppins",sans-serif;color:var(--text);background:var(--white);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+.container{width:92%;max-width:var(--max);margin-inline:auto}
+section{scroll-margin-top:90px}
+
+/* ===== BUTTONS ===== */
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.7rem;border-radius:50px;font-weight:600;font-size:.95rem;transition:all .25s ease;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:#e07e0f;transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-deep);transform:translateY(-2px)}
+.btn-outline{border-color:var(--white);color:#fff}
+.btn-outline:hover{background:#fff;color:var(--green)}
+.btn-ghost{background:#fff;border-color:var(--border);color:var(--text)}
+.btn-ghost:hover{border-color:var(--orange);color:var(--orange)}
+.btn-sm{padding:.55rem 1.1rem;font-size:.82rem}
+
+/* ===== HEADER ===== */
+header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.45rem;color:var(--green)}
+.logo img{height:42px;width:auto}
+.logo span{color:var(--orange)}
+.nav-links{display:flex;gap:1.4rem;align-items:center}
+.nav-links a{font-size:.9rem;font-weight:500;color:var(--text);position:relative;padding:.25rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-3px;width:0;height:2.5px;background:var(--orange);transition:width .25s ease}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-links a.active{color:var(--green);font-weight:600}
+.nav-cta{display:flex;gap:.6rem;align-items:center}
+.nav-cta .btn{padding:.6rem 1.2rem;font-size:.85rem}
+.cart-btn{position:relative;background:none;border:2px solid var(--border);width:42px;height:42px;border-radius:50%;color:var(--green-deep);font-size:1rem;cursor:pointer;display:grid;place-items:center;font-family:inherit;transition:all .2s}
+.cart-btn:hover{border-color:var(--orange);color:var(--orange)}
+.cart-count{position:absolute;top:-4px;right:-4px;background:var(--orange);color:#fff;font-size:.65rem;font-weight:700;min-width:18px;height:18px;border-radius:50%;display:none;align-items:center;justify-content:center;padding:0 4px}
+.cart-count.show{display:inline-flex}
+.menu-toggle{display:none;background:none;border:none;font-size:1.5rem;color:var(--green);cursor:pointer}
+
+/* ===== HERO ===== */
+.prod-hero{position:relative;min-height:52vh;display:flex;align-items:center;
+  background:linear-gradient(100deg,rgba(0,104,55,.94) 0%,rgba(27,77,62,.88) 60%,rgba(0,0,0,.35) 100%),
+  url("https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  color:#fff;padding:3rem 0}
+.prod-hero .hero-content{max-width:700px;text-align:center;margin:0 auto}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(247,148,29,.2);border:1px solid rgba(247,148,29,.6);color:#FFD8A8;padding:.35rem 1rem;border-radius:50px;font-size:.78rem;font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-bottom:1rem}
+.prod-hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.15;font-weight:800;margin-bottom:1rem}
+.prod-hero h1 span{color:var(--orange)}
+.prod-hero p{font-size:1.02rem;opacity:.92;max-width:560px;margin:0 auto 1.6rem}
+.hero-search{position:relative;max-width:520px;margin:0 auto;width:100%}
+.hero-search i{position:absolute;left:1.2rem;top:50%;transform:translateY(-50%);color:var(--green);font-size:.95rem}
+.hero-search input{width:100%;padding:1rem 1.2rem 1rem 2.9rem;border:2px solid transparent;border-radius:50px;font-family:inherit;font-size:.95rem;background:#fff;color:var(--text);box-shadow:0 8px 24px rgba(0,0,0,.15)}
+.hero-search input:focus{outline:none;border-color:var(--orange)}
+
+/* ===== SECTION HEADS ===== */
+.section-head{text-align:center;max-width:680px;margin:0 auto 2rem}
+.section-tag{color:var(--orange);font-weight:700;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.2rem);font-weight:800;margin:.4rem 0 .5rem;color:var(--green-deep)}
+.section-head p{color:var(--muted);font-size:.95rem}
+
+/* ===== CATEGORY GRID ===== */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}
+.cat-card{background:#fff;border-radius:16px;box-shadow:var(--shadow);overflow:hidden;cursor:pointer;transition:transform .25s,box-shadow .25s;position:relative;border:2px solid transparent}
+.cat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--orange)}
+.cat-card.active{border-color:var(--green);box-shadow:0 0 0 3px rgba(0,104,55,.15)}
+.cat-img{aspect-ratio:4/3;overflow:hidden;background:#F3F4F6}
+.cat-img img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.cat-card:hover .cat-img img{transform:scale(1.06)}
+.cat-body{padding:.85rem .9rem 1rem;text-align:center}
+.cat-body h3{font-size:.88rem;font-weight:700;color:var(--green-deep);margin-bottom:.2rem}
+.cat-body span{font-size:.72rem;color:var(--muted);font-weight:500}
+
+/* ===== PRODUCT FILTERS ===== */
+.prod-controls{display:flex;flex-direction:column;gap:1rem;margin-bottom:1.6rem}
+.promo-toggle{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}
+.filter-tab{background:#fff;border:2px solid var(--border);color:var(--text);padding:.55rem 1.15rem;border-radius:50px;font-weight:600;font-size:.82rem;cursor:pointer;font-family:inherit;transition:all .2s}
+.filter-tab:hover{border-color:var(--orange);color:var(--orange)}
+.filter-tab.active{background:var(--green);border-color:var(--green);color:#fff}
+.filter-tab.promo.active{background:var(--orange);border-color:var(--orange)}
+.results-info{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem;font-size:.85rem;color:var(--muted)}
+.results-info strong{color:var(--green-deep)}
+
+/* ===== PRODUCT CARDS ===== */
+.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.2rem}
+.prod-card{background:#fff;border-radius:14px;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;position:relative;transition:transform .25s,box-shadow .25s}
+.prod-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.prod-img-wrap{position:relative;aspect-ratio:1/1;background:#F3F4F6;overflow:hidden}
+.prod-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.prod-card:hover .prod-img-wrap img{transform:scale(1.05)}
+.prod-badge{position:absolute;top:.6rem;left:.6rem;font-size:.62rem;font-weight:800;letter-spacing:.5px;padding:.22rem .55rem;border-radius:50px;text-transform:uppercase;z-index:2;box-shadow:0 3px 8px rgba(0,0,0,.15)}
+.prod-badge.new{background:var(--green);color:#fff}
+.prod-badge.promo{background:var(--orange);color:#fff}
+.prod-badge.private{background:var(--green-deep);color:#fff}
+.discount-tag{position:absolute;top:.6rem;right:.6rem;font-size:.72rem;font-weight:800;background:#DC2626;color:#fff;padding:.25rem .55rem;border-radius:8px;box-shadow:0 3px 8px rgba(220,38,38,.35);z-index:2}
+.prod-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.prod-cat{font-size:.68rem;color:var(--orange);font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.prod-name{font-size:.92rem;font-weight:700;color:var(--green-deep);line-height:1.3;min-height:2.4em}
+.prod-size{font-size:.75rem;color:var(--muted)}
+.prod-rating{display:flex;align-items:center;gap:.3rem;font-size:.75rem;color:var(--text);margin-bottom:.2rem}
+.prod-rating i{color:#F59E0B;font-size:.7rem}
+.prod-rating span{color:var(--muted);font-size:.7rem}
+.prod-price-row{display:flex;align-items:baseline;gap:.5rem;margin-top:auto;padding-top:.4rem}
+.prod-price{font-size:1.05rem;font-weight:800;color:var(--green-deep)}
+.prod-price-old{font-size:.8rem;color:var(--muted);text-decoration:line-through}
+.prod-actions{display:flex;gap:.4rem;margin-top:.6rem}
+.add-list-btn{flex:1;background:var(--green);color:#fff;border:2px solid var(--green);padding:.5rem;border-radius:10px;font-size:.78rem;font-weight:700;cursor:pointer;font-family:inherit;transition:all .2s;display:inline-flex;align-items:center;justify-content:center;gap:.35rem}
+.add-list-btn:hover{background:var(--green-deep);border-color:var(--green-deep)}
+.add-list-btn.added{background:var(--orange);border-color:var(--orange)}
+.add-list-btn i{font-size:.75rem}
+
+.no-products{display:none;text-align:center;padding:3rem 1.5rem;background:var(--cream);border-radius:18px}
+.no-products.show{display:block}
+.no-products i{font-size:2.5rem;color:var(--orange);margin-bottom:.8rem}
+.no-products h3{font-size:1.15rem;font-weight:700;color:var(--green-deep);margin-bottom:.4rem}
+.no-products p{font-size:.9rem;color:var(--muted);margin-bottom:1rem}
+
+/* ===== PRIVATE LABEL ===== */
+.private-label{background:linear-gradient(120deg,var(--green) 0%,var(--green-deep) 100%);color:#fff;border-radius:24px;padding:3rem 2.2rem;box-shadow:var(--shadow);display:grid;grid-template-columns:1.1fr 0.9fr;gap:2rem;align-items:center;overflow:hidden;position:relative}
+.private-label::before{content:"";position:absolute;top:-60px;right:-60px;width:200px;height:200px;border-radius:50%;background:rgba(247,148,29,.25)}
+.pl-text{position:relative;z-index:1}
+.pl-badge{display:inline-flex;align-items:center;gap:.45rem;background:rgba(247,148,29,.25);border:1px solid var(--orange);color:#FFD8A8;padding:.3rem .85rem;border-radius:50px;font-size:.72rem;font-weight:700;letter-spacing:.6px;text-transform:uppercase;margin-bottom:.9rem}
+.pl-text h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;margin-bottom:.9rem;line-height:1.2}
+.pl-text h2 span{color:var(--orange)}
+.pl-text p{font-size:.95rem;opacity:.92;margin-bottom:1.3rem;line-height:1.75}
+.pl-perks{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:1.4rem}
+.pl-perks li{display:flex;gap:.5rem;align-items:flex-start;font-size:.85rem}
+.pl-perks i{color:var(--orange);margin-top:.3rem;font-size:.75rem}
+.pl-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.pl-image{position:relative;z-index:1;border-radius:16px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3);aspect-ratio:4/3}
+.pl-image img{width:100%;height:100%;object-fit:cover}
+
+/* ===== FRESH COUNTERS ===== */
+.counters-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.counter-card{background:var(--cream);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s}
+.counter-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.counter-img{aspect-ratio:16/10;overflow:hidden;background:#E5E7EB}
+.counter-img img{width:100%;height:100%;object-fit:cover}
+.counter-body{padding:1.2rem 1.3rem 1.4rem}
+.counter-body h3{font-size:1.05rem;font-weight:800;color:var(--green-deep);margin-bottom:.4rem;display:flex;align-items:center;gap:.55rem}
+.counter-body h3 i{color:var(--orange);font-size:.95rem}
+.counter-body p{font-size:.85rem;color:var(--muted);line-height:1.7}
+
+/* ===== WEEKLY OFFERS ===== */
+.offers{background:var(--cream)}
+.offers-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.offer-card{background:#fff;border-radius:16px;padding:1.5rem 1.4rem;box-shadow:var(--shadow);position:relative;overflow:hidden;border-left:5px solid var(--orange)}
+.offer-card::after{content:"";position:absolute;top:-30px;right:-30px;width:90px;height:90px;border-radius:50%;background:rgba(247,148,29,.12)}
+.offer-pct{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:1.05rem;padding:.3rem .75rem;border-radius:10px;margin-bottom:.7rem}
+.offer-card h3{font-size:1rem;font-weight:800;color:var(--green-deep);margin-bottom:.35rem}
+.offer-card p{font-size:.83rem;color:var(--muted);line-height:1.65;margin-bottom:.7rem}
+.offer-valid{font-size:.72rem;color:var(--green);font-weight:600;display:flex;align-items:center;gap:.35rem}
+.offer-valid i{font-size:.65rem}
+
+/* ===== CTA BANNER ===== */
+.cta-banner{background:linear-gradient(120deg,var(--green) 0%,var(--green-deep) 100%);color:#fff;border-radius:24px;padding:2.5rem 1.8rem;text-align:center;box-shadow:var(--shadow)}
+.cta-banner h2{font-size:clamp(1.4rem,2.8vw,2rem);font-weight:800;margin-bottom:.6rem}
+.cta-banner p{font-size:.95rem;opacity:.9;max-width:560px;margin:0 auto 1.3rem}
+.cta-banner .btn-group{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+
+/* ===== TOAST ===== */
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--green-deep);color:#fff;padding:.85rem 1.4rem;border-radius:50px;font-size:.87rem;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;transition:all .35s cubic-bezier(.34,1.56,.64,1);z-index:3000;display:flex;align-items:center;gap:.5rem}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+.toast i{color:var(--orange)}
+
+/* ===== FOOTER ===== */
+footer{background:var(--green-deep);color:#D1D5DB;padding:3.5rem 0 1.5rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2.5rem}
+.footer-brand .logo{color:#fff;margin-bottom:.8rem}
+.footer-brand p{font-size:.85rem;line-height:1.8;opacity:.8}
+.footer-col h4{color:#fff;font-size:.95rem;font-weight:700;margin-bottom:1rem}
+.footer-col ul li{margin-bottom:.5rem}
+.footer-col ul li a{font-size:.85rem;opacity:.8;transition:opacity .2s,color .2s}
+.footer-col ul li a:hover{opacity:1;color:var(--orange)}
+.footer-contact li{display:flex;align-items:flex-start;gap:.6rem;font-size:.85rem;margin-bottom:.8rem;opacity:.85}
+.footer-contact i{color:var(--orange);margin-top:.2rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.3rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.8rem;opacity:.7}
+.social-links{display:flex;gap:.8rem;margin-top:1rem}
+.social-links a{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;transition:background .25s,transform .25s}
+.social-links a:hover{background:var(--orange);transform:translateY(-3px)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:992px){
+  .private-label{grid-template-columns:1fr}
+  .pl-image{order:-1;max-width:100%}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{position:absolute;top:100%;left:0;width:100%;background:#fff;flex-direction:column;gap:0;padding:.5rem 0;box-shadow:0 12px 20px rgba(0,0,0,.08);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.8rem 5%;width:100%;border-bottom:1px solid #F3F4F6}
+  .nav-cta{display:none}
+  .prod-hero{min-height:44vh}
+  .private-label{padding:2rem 1.4rem}
+  .pl-perks{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+}
+@media(max-width:480px){
+  .products-grid{grid-template-columns:repeat(2,1fr);gap:.8rem}
+  .prod-body{padding:.7rem .7rem .8rem}
+  .prod-name{font-size:.8rem}
+  .prod-price{font-size:.9rem}
+  .add-list-btn{font-size:.7rem;padding:.45rem}
+  .cta-banner .btn-group{flex-direction:column}
+  .cta-banner .btn{width:100%;justify-content:center}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo" aria-label="Naivas home">
+      <img src="images/naivas-logo.png" alt="Naivas Supermarket logo" />
+      <span>naivas</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="careers.html">Careers</a>
+      <a href="stores.html">Stores</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="cart-btn" id="cartBtn" aria-label="Shopping list">
+        <i class="fa-solid fa-list-check"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <a href="careers.html" class="btn btn-green">Join Our Team</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="prod-hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fa-solid fa-bag-shopping"></i> Shop Naivas</div>
+      <h1>Freshness, <span>quality</span>, and everyday value</h1>
+      <p>Browse categories, discover Naivas private label, and grab this week's best offers.</p>
+      <div class="hero-search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="heroSearch" placeholder="Search products by name or category…" aria-label="Search products" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+<section style="padding:3rem 0 2rem">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Shop by Category</div>
+      <h2>Everything your family needs</h2>
+      <p>Tap a category to filter the product list below.</p>
+    </div>
+
+    <div class="cat-grid" id="catGrid"></div>
+  </div>
+</section>
+
+<!-- ================= PRODUCTS ================= -->
+<section style="padding:1rem 0 3rem">
+  <div class="container">
+    <div class="prod-controls">
+      <div class="promo-toggle" id="promoToggle">
+        <button class="filter-tab active" data-filter="all">All Products</button>
+        <button class="filter-tab promo" data-filter="promo">🔥 On Offer</button>
+        <button class="filter-tab" data-filter="private">Naivas Brand</button>
+        <button class="filter-tab" data-filter="new">New Arrivals</button>
+      </div>
+    </div>
+
+    <div class="results-info">
+      <span id="resultsText">Showing <strong>0</strong> products</span>
+    </div>
+
+    <div class="products-grid" id="productsGrid"></div>
+
+    <div class="no-products" id="noProducts">
+      <i class="fa-solid fa-box-open"></i>
+      <h3>No products found</h3>
+      <p>Try a different search term or reset the category filter.</p>
+      <button type="button" class="btn btn-primary btn-sm" id="resetProducts">
+        <i class="fa-solid fa-rotate-left"></i> Reset filters
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRIVATE LABEL ================= -->
+<section style="padding:1rem 0 3rem">
+  <div class="container">
+    <div class="private-label">
+      <div class="pl-text">
+        <span class="pl-badge"><i class="fa-solid fa-tag"></i> Naivas Private Label</span>
+        <h2>Same quality. <span>Even better value.</span></h2>
+        <p>Our private label range is packed for Kenyan homes — everyday essentials you already buy, at prices that stretch your budget further.</p>
+        <ul class="pl-perks">
+          <li><i class="fa-solid fa-check"></i> Sugar, flour, rice &amp; cooking oil</li>
+          <li><i class="fa-solid fa-check"></i> Milk, butter &amp; dairy essentials</li>
+          <li><i class="fa-solid fa-check"></i> Cleaning &amp; household products</li>
+          <li><i class="fa-solid fa-check"></i> Snacks, water &amp; beverages</li>
+          <li><i class="fa-solid fa-check"></i> Baby care essentials</li>
+          <li><i class="fa-solid fa-check"></i> Packed locally for Kenyan homes</li>
+        </ul>
+        <div class="pl-actions">
+          <button type="button" class="btn btn-primary" id="filterPrivateBtn">
+            <i class="fa-solid fa-eye"></i> See All Naivas Brand
+          </button>
+          <a href="stores.html" class="btn btn-outline">
+            <i class="fa-solid fa-store"></i> Find a Store
+          </a>
+        </div>
+      </div>
+      <div class="pl-image">
+        <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80" alt="Naivas private label pantry products" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FRESH COUNTERS ================= -->
+<section style="background:var(--cream);padding:3.5rem 0">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Fresh Counters</div>
+      <h2>Fresh from our counters daily</h2>
+      <p>Visit any Foodmarket or Hyper store to enjoy our fresh food sections.</p>
+    </div>
+
+    <div class="counters-grid">
+      <div class="counter-card">
+        <div class="counter-img">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=700&q=80" alt="Fresh produce" loading="lazy" />
+        </div>
+        <div class="counter-body">
+          <h3><i class="fa-solid fa-leaf"></i> Fresh Produce</h3>
+          <p>Locally-sourced fruits and vegetables, delivered fresh every morning from farms across Kenya.</p>
+        </div>
+      </div>
+
+      <div class="counter-card">
+        <div class="counter-img">
+          <img src="https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=700&q=80" alt="Butchery" loading="lazy" />
+        </div>
+        <div class="counter-body">
+          <h3><i class="fa-solid fa-drumstick-bite"></i> Butchery</h3>
+          <p>Fresh beef, goat, chicken and fish — cut to order by our trained butchers at selected branches.</p>
+        </div>
+      </div>
+
+      <div class="counter-card">
+        <div class="counter-img">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80" alt="Bakery" loading="lazy" />
+        </div>
+        <div class="counter-body">
+          <h3><i class="fa-solid fa-bread-slice"></i> Bakery</h3>
+          <p>Freshly baked bread, cakes, pastries and snacks, made in-store every single day.</p>
+        </div>
+      </div>
+
+      <div class="counter-card">
+        <div class="counter-img">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80" alt="Deli" loading="lazy" />
+        </div>
+        <div class="counter-body">
+          <h3><i class="fa-solid fa-utensils"></i> Deli &amp; Ready-to-Eat</h3>
+          <p>Hot meals, samosas, sausages, sandwiches and more — perfect for a quick lunch or dinner.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WEEKLY OFFERS ================= -->
+<section class="offers">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">This Week</div>
+      <h2>Weekly Offers</h2>
+      <p>Save on everyday essentials at every Naivas branch.</p>
+    </div>
+
+    <div class="offers-grid">
+      <div class="offer-card">
+        <span class="offer-pct">-15%</span>
+        <h3>Cooking Oil Deals</h3>
+        <p>Save 15% on selected 1L, 3L and 5L cooking oil brands — perfect time to stock up.</p>
+        <span class="offer-valid"><i class="fa-solid fa-clock"></i> Valid this week</span>
+      </div>
+
+      <div class="offer-card">
+        <span class="offer-pct">-20%</span>
+        <h3>Naivas Sugar &amp; Flour</h3>
+        <p>Enjoy 20% off 2kg, 5kg and 10kg packs of Naivas private label sugar and flour.</p>
+        <span class="offer-valid"><i class="fa-solid fa-clock"></i> Valid this week</span>
+      </div>
+
+      <div class="offer-card">
+        <span class="offer-pct">Buy 2 Save</span>
+        <h3>Laundry Detergents</h3>
+        <p>Buy any two 1kg packs of selected laundry detergents and save on the second.</p>
+        <span class="offer-valid"><i class="fa-solid fa-clock"></i> Valid this week</span>
+      </div>
+
+      <div class="offer-card">
+        <span class="offer-pct">-10%</span>
+        <h3>Fresh Produce Bundles</h3>
+        <p>10% off weekly fresh produce bundles — tomatoes, onions, potatoes and greens.</p>
+        <span class="offer-valid"><i class="fa-solid fa-clock"></i> Valid this week</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section style="padding:3rem 0">
+  <div class="container">
+    <div class="cta-banner">
+      <h2>Ready to shop?</h2>
+      <p>Find your nearest Naivas branch or discover the services we offer — from fresh counters to home delivery.</p>
+      <div class="btn-group">
+        <a href="stores.html" class="btn btn-outline"><i class="fa-solid fa-store"></i> Find a Store</a>
+        <a href="services.html" class="btn btn-primary"><i class="fa-solid fa-truck-fast"></i> Our Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= TOAST ================= -->
+<div class="toast" id="toast"><i class="fa-solid fa-circle-check"></i> <span id="toastMsg">Added</span></div>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="images/naivas-logo.png" alt="Naivas logo" />
+          <span>naivas</span>
+        </div>
+        <p>Kenya’s leading retailer by financials and branch network. Homegrown since 1990, serving freshness, quality, variety and value.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Naivas</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="stores.html">Store Locator</a></li>
+          <li><a href="products.html">Products</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help &amp; Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="faq.html">Fraud Awareness</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>Get in Touch</h4>
+        <ul>
+          <li><i class="fa-solid fa-phone"></i> 0711 080 000</li>
+          <li><i class="fa-solid fa-envelope"></i> onlinesupport@naivas.co.ke</li>
+          <li><i class="fa-solid fa-location-dot"></i> Sameer Industrial Park, Nairobi</li>
+        </ul>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Naivas Supermarket. All rights reserved.</span>
+      <span>Built for learning • Hosted on GitHub Pages</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   CATEGORIES
+========================================================= */
+const CATEGORIES = [
+  { id:"fresh",    name:"Fresh Food",    count:"Fruits, veg & more", icon:"fa-leaf",        img:"https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=500&q=80" },
+  { id:"pantry",   name:"Pantry",         count:"Sugar, flour, oil",  icon:"fa-wheat-awn",   img:"https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=500&q=80" },
+  { id:"dairy",    name:"Dairy & Eggs",   count:"Milk, butter, cheese", icon:"fa-cheese",    img:"https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=500&q=80" },
+  { id:"beverages",name:"Beverages",      count:"Juice, water, soda", icon:"fa-mug-hot",     img:"https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=500&q=80" },
+  { id:"household",name:"Household",      count:"Cleaning & home",    icon:"fa-spray-can-sparkles", img:"https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=500&q=80" },
+  { id:"personal", name:"Personal Care",  count:"Soap, lotion, more", icon:"fa-pump-soap",   img:"https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=500&q=80" },
+  { id:"baby",     name:"Baby & Kids",    count:"Diapers, formula",   icon:"fa-baby",        img:"https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=500&q=80" },
+  { id:"bakery",   name:"Bakery",         count:"Bread, cakes, more", icon:"fa-bread-slice", img:"https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=500&q=80" }
+];
+
+/* =========================================================
+   PRODUCTS — 36 items
+========================================================= */
+const PRODUCTS = [
+  /* ---------- FRESH ---------- */
+  { id:"p01", name:"Tomatoes (Local)", category:"fresh", size:"1 kg", price:120, oldPrice:null, rating:4.6, reviews:128, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1546470427-e26264be0b0d?auto=format&fit=crop&w=500&q=80" },
+  { id:"p02", name:"Red Onions", category:"fresh", size:"1 kg", price:140, oldPrice:null, rating:4.5, reviews:94, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1587735243615-c03f25aaff15?auto=format&fit=crop&w=500&q=80" },
+  { id:"p03", name:"Irish Potatoes", category:"fresh", size:"2 kg", price:180, oldPrice:210, rating:4.4, reviews:76, badge:"promo", promo:true, private:false, isNew:false, img:"https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=500&q=80" },
+  { id:"p04", name:"Sukuma Wiki (Kale)", category:"fresh", size:"Bunch", price:40, oldPrice:null, rating:4.7, reviews:180, badge:"new", promo:false, private:false, isNew:true, img:"https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=500&q=80" },
+  { id:"p05", name:"Avocado (Hass)", category:"fresh", size:"3 pcs", price:150, oldPrice:null, rating:4.6, reviews:112, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1601039641847-7857b994d704?auto=format&fit=crop&w=500&q=80" },
+
+  /* ---------- PANTRY ---------- */
+  { id:"p06", name:"Naivas White Sugar", category:"pantry", size:"2 kg", price:290, oldPrice:340, rating:4.5, reviews:220, badge:"private", promo:true, private:true, isNew:false, img:"https://images.unsplash.com/photo-1610725664285-7c57e6eeac3f?auto=format&fit=crop&w=500&q=80" },
+  { id:"p07", name:"Naivas Maize Flour", category:"pantry", size:"2 kg", price:170, oldPrice:null, rating:4.6, reviews:310, badge:"private", promo:false, private:true, isNew:false, img:"https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=500&q=80" },
+  { id:"p08", name:"Naivas Cooking Oil", category:"pantry", size:"1 L", price:340, oldPrice:390, rating:4.4, reviews:145, badge:"private", promo:true, private:true, isNew:false, img:"https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=500&q=80" },
+  { id:"p09", name:"Basmati Rice", category:"pantry", size:"2 kg", price:520, oldPrice:null, rating:4.6, reviews:98, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=500&q=80" },
+  { id:"p10", name:"Spaghetti Pasta", category:"pantry", size:"500 g", price:135, oldPrice:null, rating:4.3, reviews:64, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1551462147-37885acc36f1?auto=format&fit=crop&w=500&q=80" },
+
+  /* ---------- DAIRY ---------- */
+  { id:"p11", name:"Fresh Whole Milk", category:"dairy", size:"500 ml", price:65, oldPrice:null, rating:4.7, reviews:340, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=500&q=80" },
+  { id:"p12", name:"Naivas Butter", category:"dairy", size:"250 g", price:290, oldPrice:null, rating:4.5, reviews:72, badge:"private", promo:false, private:true, isNew:false, img:"https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=500&q=80" },
+  { id:"p13", name:"Cheddar Cheese", category:"dairy", size:"250 g", price:420, oldPrice:null, rating:4.4, reviews:56, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=500&q=80" },
+  { id:"p14", name:"Farm Eggs", category:"dairy", size:"Tray of 30", price:480, oldPrice:520, rating:4.6, reviews:186, badge:"promo", promo:true, private:false, isNew:false, img:"https://images.unsplash.com/photo-1506976785307-8732e854ad03?auto=format&fit=crop&w=500&q=80" },
+  { id:"p15", name:"Natural Yoghurt", category:"dairy", size:"500 ml", price:120, oldPrice:null, rating:4.5, reviews:88, badge:"new", promo:false, private:false, isNew:true, img:"https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=500&q=80" },
+
+  /* ---------- BEVERAGES ---------- */
+  { id:"p16", name:"Naivas Drinking Water", category:"beverages", size:"1.5 L", price:60, oldPrice:null, rating:4.6, reviews:210, badge:"private", promo:false, private:true, isNew:false, img:"https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=500&q=80" },
+  { id:"p17", name:"Mango Juice", category:"beverages", size:"1 L", price:210, oldPrice:240, rating:4.5, reviews:118, badge:"promo", promo:true, private:false, isNew:false, img:"https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=500&q=80" },
+  { id:"p18", name:"Instant Coffee", category:"beverages", size:"100 g", price:390, oldPrice:null, rating:4.4, reviews:76, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=500&q=80" },
+  { id:"p19", name:"Kenyan Black Tea", category:"beverages", size:"500 g", price:340, oldPrice:null, rating:4.6, reviews:220, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=500&q=80" },
+  { id:"p20", name:"Cola Soda", category:"beverages", size:"500 ml", price:65, oldPrice:null, rating:4.2, reviews:54, badge:"new", promo:false, private:false, isNew:true, img:"https://images.unsplash.com/photo-1581636625402-29b2a704ef13?auto=format&fit=crop&w=500&q=80" },
+
+  /* ---------- HOUSEHOLD ---------- */
+  { id:"p21", name:"Naivas Laundry Detergent", category:"household", size:"1 kg", price:320, oldPrice:380, rating:4.5, reviews:190, badge:"private", promo:true, private:true, isNew:false, img:"https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?auto=format&fit=crop&w=500&q=80" },
+  { id:"p22", name:"Dishwashing Liquid", category:"household", size:"750 ml", price:210, oldPrice:null, rating:4.4, reviews:104, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=500&q=80" },
+  { id:"p23", name:"Naivas Toilet Tissue", category:"household", size:"10 rolls", price:420, oldPrice:null, rating:4.5, reviews:156, badge:"private", promo:false, private:true, isNew:false, img:"https://images.unsplash.com/photo-1584556812952-905ffd0c611a?auto=format&fit=crop&w=500&q=80" },
+  { id:"p24", name:"Multi-Surface Cleaner", category:"household", size:"1 L", price:260, oldPrice:null, rating:4.3, reviews:78, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=500&q=80" },
+  { id:"p25", name:"Garbage Bags", category:"household", size:"Pack of 30", price:190, oldPrice:null, rating:4.2, reviews:44, badge:"new", promo:false, private:false, isNew:true, img:"https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?auto=format&fit=crop&w=500&q=80" },
+
+  /* ---------- PERSONAL CARE ---------- */
+  { id:"p26", name:"Naivas Bathing Soap", category:"personal", size:"4-pack", price:260, oldPrice:300, rating:4.5, reviews:132, badge:"private", promo:true, private:true, isNew:false, img:"https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=500&q=80" },
+  { id:"p27", name:"Body Lotion", category:"personal", size:"400 ml", price:390, oldPrice:null, rating:4.4, reviews:72, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=500&q=80" },
+  { id:"p28", name:"Toothpaste", category:"personal", size:"100 ml", price:180, oldPrice:null, rating:4.5, reviews:98, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1559591937-abc3a34ac2c0?auto=format&fit=crop&w=500&q=80" },
+  { id:"p29", name:"Deodorant Roll-On", category:"personal", size:"50 ml", price:220, oldPrice:null, rating:4.3, reviews:60, badge:"new", promo:false, private:false, isNew:true, img:"https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=500&q=80" },
+
+  /* ---------- BABY ---------- */
+  { id:"p30", name:"Naivas Baby Diapers", category:"baby", size:"Pack of 40", price:890, oldPrice:990, rating:4.6, reviews:210, badge:"private", promo:true, private:true, isNew:false, img:"https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=500&q=80" },
+  { id:"p31", name:"Baby Wipes", category:"baby", size:"Pack of 80", price:240, oldPrice:null, rating:4.5, reviews:120, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=500&q=80" },
+  { id:"p32", name:"Baby Cereal", category:"baby", size:"400 g", price:490, oldPrice:null, rating:4.5, reviews:76, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=500&q=80" },
+
+  /* ---------- BAKERY ---------- */
+  { id:"p33", name:"Fresh White Bread", category:"bakery", size:"600 g", price:70, oldPrice:null, rating:4.6, reviews:340, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=500&q=80" },
+  { id:"p34", name:"Brown Bread", category:"bakery", size:"600 g", price:80, oldPrice:null, rating:4.5, reviews:190, badge:"", promo:false, private:false, isNew:false, img:"https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=500&q=80" },
+  { id:"p35", name:"Chocolate Muffins", category:"bakery", size:"4 pcs", price:240, oldPrice:290, rating:4.7, reviews:88, badge:"promo", promo:true, private:false, isNew:false, img:"https://images.unsplash.com/photo-1607958996333-41aef7caefaa?auto=format&fit=crop&w=500&q=80" },
+  { id:"p36", name:"Birthday Cake", category:"bakery", size:"1 kg", price:1200, oldPrice:null, rating:4.8, reviews:52, badge:"new", promo:false, private:false, isNew:true, img:"https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=500&q=80" }
+];
+
+/* =========================================================
+   HELPERS
+========================================================= */
+const $ = id => document.getElementById(id);
+const formatKsh = n => "KSh " + n.toLocaleString("en-KE");
+
+/* =========================================================
+   STATE
+========================================================= */
+let state = { category: "all", filter: "all", search: "" };
+
+/* Shopping list persisted in localStorage */
+let shoppingList = JSON.parse(localStorage.getItem("naivas_list") || "[]");
+
+function saveList(){
+  localStorage.setItem("naivas_list", JSON.stringify(shoppingList));
+  updateCartBadge();
+}
+function updateCartBadge(){
+  const c = $("cartCount");
+  if (shoppingList.length > 0){
+    c.textContent = shoppingList.length;
+    c.classList.add("show");
+  } else {
+    c.classList.remove("show");
+  }
+}
+
+/* =========================================================
+   RENDER CATEGORIES
+========================================================= */
+function renderCategories(){
+  $("catGrid").innerHTML = CATEGORIES.map(c => `
+    <div class="cat-card ${state.category === c.id ? 'active' : ''}" data-cat="${c.id}">
+      <div class="cat-img"><img src="${c.img}" alt="${c.name}" loading="lazy" /></div>
+      <div class="cat-body">
+        <h3>${c.name}</h3>
+        <span>${c.count}</span>
+      </div>
+    </div>
+  `).join("");
+}
+
+$("catGrid").addEventListener("click", e => {
+  const card = e.target.closest(".cat-card");
+  if (!card) return;
+  state.category = (state.category === card.dataset.cat) ? "all" : card.dataset.cat;
+  renderCategories();
+  renderProducts();
+  document.querySelector("#productsGrid").scrollIntoView({behavior:"smooth", block:"start"});
+});
+
+/* =========================================================
+   RENDER PRODUCTS
+========================================================= */
+function renderProducts(){
+  const grid = $("productsGrid");
+  const results = $("resultsText");
+  const noProd = $("noProducts");
+
+  const q = state.search.toLowerCase().trim();
+
+  let list = PRODUCTS.filter(p => {
+    if (state.category !== "all" && p.category !== state.category) return false;
+    if (state.filter === "promo" && !p.promo) return false;
+    if (state.filter === "private" && !p.private) return false;
+    if (state.filter === "new" && !p.isNew) return false;
+    if (q && !(p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q))) return false;
+    return true;
+  });
+
+  results.innerHTML = `Showing <strong>${list.length}</strong> of <strong>${PRODUCTS.length}</strong> products`;
+
+  if (list.length === 0){
+    grid.innerHTML = "";
+    noProd.classList.add("show");
+    return;
+  }
+  noProd.classList.remove("show");
+
+  grid.innerHTML = list.map(p => {
+    const inList = shoppingList.includes(p.id);
+    const discount = p.oldPrice ? Math.round((1 - p.price / p.oldPrice) * 100) : 0;
+
+    const badgeHtml = p.badge === "private"
+      ? '<span class="prod-badge private">Naivas</span>'
+      : p.badge === "new"
+        ? '<span class="prod-badge new">New</span>'
+        : p.badge === "promo"
+          ? '<span class="prod-badge promo">Offer</span>'
+          : "";
+
+    return `
+      <article class="prod-card">
+        <div class="prod-img-wrap">
+          ${badgeHtml}
+          ${discount > 0 ? `<span class="discount-tag">-${discount}%</span>` : ""}
+          <img src="${p.img}" alt="${p.name}" loading="lazy" />
+        </div>
+        <div class="prod-body">
+          <span class="prod-cat">${p.category}</span>
+          <h3 class="prod-name">${p.name}</h3>
+          <span class="prod-size">${p.size}</span>
+          <div class="prod-rating">
+            <i class="fa-solid fa-star"></i>
+            <span>${p.rating} (${p.reviews})</span>
+          </div>
+          <div class="prod-price-row">
+            <span class="prod-price">${formatKsh(p.price)}</span>
+            ${p.oldPrice ? `<span class="prod-price-old">${formatKsh(p.oldPrice)}</span>` : ""}
+          </div>
+          <div class="prod-actions">
+            <button type="button" class="add-list-btn ${inList ? 'added' : ''}" data-prod="${p.id}">
+              <i class="fa-solid ${inList ? 'fa-check' : 'fa-plus'}"></i>
+              ${inList ? 'Added' : 'Add to List'}
+            </button>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+$("productsGrid").addEventListener("click", e => {
+  const btn = e.target.closest(".add-list-btn");
+  if (!btn) return;
+  const id = btn.dataset.prod;
+  const product = PRODUCTS.find(p => p.id === id);
+  if (!product) return;
+
+  if (shoppingList.includes(id)){
+    shoppingList = shoppingList.filter(x => x !== id);
+    showToast("Removed from list", "fa-trash");
+  } else {
+    shoppingList.push(id);
+    showToast(product.name + " added", "fa-circle-check");
+  }
+  saveList();
+  renderProducts();
+});
+
+/* =========================================================
+   FILTERS
+========================================================= */
+$("promoToggle").addEventListener("click", e => {
+  const btn = e.target.closest(".filter-tab");
+  if (!btn) return;
+  document.querySelectorAll("#promoToggle .filter-tab").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  state.filter = btn.dataset.filter;
+  renderProducts();
+});
+
+$("heroSearch").addEventListener("input", e => {
+  state.search = e.target.value;
+  renderProducts();
+});
+
+$("resetProducts").addEventListener("click", () => {
+  state = { category: "all", filter: "all", search: "" };
+  $("heroSearch").value = "";
+  document.querySelectorAll("#promoToggle .filter-tab").forEach(b => b.classList.remove("active"));
+  document.querySelector('#promoToggle .filter-tab[data-filter="all"]').classList.add("active");
+  renderCategories();
+  renderProducts();
+});
+
+/* Private label button in spotlight */
+$("filterPrivateBtn").addEventListener("click", () => {
+  state.filter = "private";
+  state.category = "all";
+  document.querySelectorAll("#promoToggle .filter-tab").forEach(b => b.classList.remove("active"));
+  document.querySelector('#promoToggle .filter-tab[data-filter="private"]').classList.add("active");
+  renderCategories();
+  renderProducts();
+  $("productsGrid").scrollIntoView({behavior:"smooth", block:"start"});
+});
+
+/* =========================================================
+   TOAST
+========================================================= */
+let toastTimer = null;
+function showToast(msg, icon){
+  const t = $("toast");
+  $("toastMsg").textContent = msg;
+  t.querySelector("i").className = "fa-solid " + icon;
+  t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("show"), 1800);
+}
+
+/* =========================================================
+   MOBILE MENU + CART
+========================================================= */
+$("menuToggle").addEventListener("click", () => {
+  $("navLinks").classList.toggle("open");
+});
+$("cartBtn").addEventListener("click", () => {
+  if (shoppingList.length === 0){
+    showToast("Your list is empty — add products", "fa-circle-info");
+    return;
+  }
+  showToast(shoppingList.length + " item(s) on your list", "fa-list-check");
+});
+
+/* =========================================================
+   INIT
+========================================================= */
+renderCategories();
+renderProducts();
+updateCartBadge();
+</script>
+
+</body>
+</html>

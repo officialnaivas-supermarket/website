@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Our Services | Naivas Supermarket Kenya</title>
+<meta name="description" content="Naivas services — online shopping, home delivery, click & collect, loyalty programme, corporate and B2B solutions, gift vouchers, bulk orders and customer care." />
+
+<link rel="icon" type="image/png" href="images/favicon.png" />
+<link rel="apple-touch-icon" href="images/favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<style>
+:root{
+  --green:#006837; --green-deep:#1b4d3e; --orange:#F7941D; --orange-soft:#FFF1E0;
+  --cream:#FDF6EC; --text:#1F2937; --muted:#6B7280; --white:#FFFFFF; --border:#E5E7EB;
+  --radius:18px; --shadow:0 10px 30px rgba(0,0,0,.08); --shadow-hover:0 18px 40px rgba(0,0,0,.12);
+  --max:1200px; --success:#15803d; --danger:#DC2626;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Poppins",sans-serif;color:var(--text);background:var(--white);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+.container{width:92%;max-width:var(--max);margin-inline:auto}
+section{scroll-margin-top:90px}
+
+/* ===== BUTTONS ===== */
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.7rem;border-radius:50px;font-weight:600;font-size:.95rem;transition:all .25s ease;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:#e07e0f;transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-deep);transform:translateY(-2px)}
+.btn-outline{border-color:var(--white);color:#fff}
+.btn-outline:hover{background:#fff;color:var(--green)}
+.btn-ghost{background:#fff;border-color:var(--border);color:var(--text)}
+.btn-ghost:hover{border-color:var(--orange);color:var(--orange)}
+.btn-sm{padding:.55rem 1.1rem;font-size:.82rem}
+
+/* ===== HEADER ===== */
+header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.45rem;color:var(--green)}
+.logo img{height:42px;width:auto}
+.logo span{color:var(--orange)}
+.nav-links{display:flex;gap:1.4rem;align-items:center}
+.nav-links a{font-size:.9rem;font-weight:500;color:var(--text);position:relative;padding:.25rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-3px;width:0;height:2.5px;background:var(--orange);transition:width .25s ease}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-links a.active{color:var(--green);font-weight:600}
+.nav-cta{display:flex;gap:.6rem;align-items:center}
+.nav-cta .btn{padding:.6rem 1.2rem;font-size:.85rem}
+.menu-toggle{display:none;background:none;border:none;font-size:1.5rem;color:var(--green);cursor:pointer}
+
+/* ===== HERO ===== */
+.serv-hero{position:relative;min-height:52vh;display:flex;align-items:center;
+  background:linear-gradient(100deg,rgba(0,104,55,.94) 0%,rgba(27,77,62,.88) 60%,rgba(0,0,0,.35) 100%),
+  url("https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  color:#fff;padding:3rem 0}
+.serv-hero .hero-content{max-width:700px;text-align:center;margin:0 auto}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(247,148,29,.2);border:1px solid rgba(247,148,29,.6);color:#FFD8A8;padding:.35rem 1rem;border-radius:50px;font-size:.78rem;font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-bottom:1rem}
+.serv-hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.15;font-weight:800;margin-bottom:1rem}
+.serv-hero h1 span{color:var(--orange)}
+.serv-hero p{font-size:1.02rem;opacity:.92;max-width:560px;margin:0 auto 1.6rem}
+.hero-pills{display:flex;gap:.55rem;justify-content:center;flex-wrap:wrap}
+.hero-pill{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);color:#fff;padding:.35rem 1rem;border-radius:50px;font-size:.78rem;font-weight:600;display:inline-flex;align-items:center;gap:.4rem}
+.hero-pill i{color:var(--orange);font-size:.75rem}
+
+/* ===== SECTION HEADS ===== */
+.section-head{text-align:center;max-width:680px;margin:0 auto 2.2rem}
+.section-tag{color:var(--orange);font-weight:700;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.2rem);font-weight:800;margin:.4rem 0 .5rem;color:var(--green-deep)}
+.section-head p{color:var(--muted);font-size:.95rem}
+
+/* ===== SERVICE OVERVIEW CARDS ===== */
+.serv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.serv-card{background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:1.6rem 1.4rem;transition:transform .25s,box-shadow .25s;border-top:4px solid var(--orange);cursor:pointer;display:flex;flex-direction:column}
+.serv-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.serv-card.green{border-top-color:var(--green)}
+.serv-card.deep{border-top-color:var(--green-deep)}
+.serv-card.orange{border-top-color:var(--orange)}
+.serv-icon{width:54px;height:54px;border-radius:14px;background:var(--orange-soft);display:grid;place-items:center;font-size:1.4rem;color:var(--orange);margin-bottom:1rem}
+.serv-card.green .serv-icon{background:#E8F5E9;color:var(--green)}
+.serv-card.deep .serv-icon{background:var(--green-deep);color:#fff}
+.serv-card h3{font-size:1.05rem;font-weight:800;color:var(--green-deep);margin-bottom:.4rem}
+.serv-card p{font-size:.86rem;color:var(--muted);line-height:1.65;margin-bottom:.9rem;flex:1}
+.serv-link{font-size:.82rem;font-weight:700;color:var(--orange);display:inline-flex;align-items:center;gap:.35rem;margin-top:auto}
+.serv-link i{transition:transform .2s}
+.serv-card:hover .serv-link i{transform:translateX(4px)}
+
+/* ===== FEATURED ONLINE SHOPPING ===== */
+.feature-block{background:linear-gradient(120deg,var(--green) 0%,var(--green-deep) 100%);color:#fff;border-radius:24px;padding:3rem 2.2rem;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;overflow:hidden;position:relative}
+.feature-block::before{content:"";position:absolute;top:-80px;right:-80px;width:260px;height:260px;border-radius:50%;background:rgba(247,148,29,.22)}
+.feature-block::after{content:"";position:absolute;bottom:-100px;left:-40px;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.08)}
+.fb-text{position:relative;z-index:1}
+.fb-badge{display:inline-flex;align-items:center;gap:.45rem;background:rgba(247,148,29,.25);border:1px solid var(--orange);color:#FFD8A8;padding:.3rem .85rem;border-radius:50px;font-size:.72rem;font-weight:700;letter-spacing:.6px;text-transform:uppercase;margin-bottom:.9rem}
+.fb-text h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;margin-bottom:.9rem;line-height:1.2}
+.fb-text h2 span{color:var(--orange)}
+.fb-text p{font-size:.95rem;opacity:.92;margin-bottom:1.4rem;line-height:1.75}
+.fb-steps{display:grid;grid-template-columns:1fr 1fr;gap:.8rem 1.2rem;margin-bottom:1.5rem}
+.fb-step{display:flex;gap:.7rem;align-items:flex-start}
+.fb-step-num{width:28px;height:28px;border-radius:50%;background:var(--orange);color:#fff;font-weight:800;font-size:.8rem;display:grid;place-items:center;flex-shrink:0}
+.fb-step strong{display:block;font-size:.88rem;font-weight:700;margin-bottom:.15rem}
+.fb-step span{font-size:.76rem;opacity:.85;line-height:1.5}
+.fb-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.fb-image{position:relative;z-index:1;border-radius:16px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3);aspect-ratio:4/3}
+.fb-image img{width:100%;height:100%;object-fit:cover}
+
+/* ===== DELIVERY COVERAGE TABLE ===== */
+.delivery-table{background:#fff;border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.delivery-table table{width:100%;border-collapse:collapse}
+.delivery-table th{background:var(--green-deep);color:#fff;padding:1rem;text-align:left;font-size:.82rem;font-weight:700;letter-spacing:.3px;text-transform:uppercase}
+.delivery-table td{padding:1rem;font-size:.88rem;color:var(--text);border-bottom:1px solid var(--border)}
+.delivery-table tr:last-child td{border-bottom:none}
+.delivery-table tr:hover td{background:var(--cream)}
+.zone-name{font-weight:700;color:var(--green-deep);display:flex;align-items:center;gap:.45rem}
+.zone-name i{color:var(--orange);font-size:.75rem}
+.zone-fee{font-weight:800;color:var(--green)}
+.zone-free{color:var(--orange);font-weight:700;font-size:.8rem}
+
+/* ===== LOYALTY TIERS ===== */
+.tiers-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;margin-bottom:2rem}
+.tier-card{background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:1.6rem 1.4rem;text-align:center;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.tier-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.tier-card.bronze{border-top:5px solid #B45309}
+.tier-card.silver{border-top:5px solid #9CA3AF}
+.tier-card.gold{border-top:5px solid #D97706}
+.tier-icon{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;margin:0 auto 1rem;font-size:1.6rem;color:#fff}
+.tier-card.bronze .tier-icon{background:linear-gradient(135deg,#B45309,#78350F)}
+.tier-card.silver .tier-icon{background:linear-gradient(135deg,#9CA3AF,#6B7280)}
+.tier-card.gold .tier-icon{background:linear-gradient(135deg,#F59E0B,#D97706)}
+.tier-card h3{font-size:1.05rem;font-weight:800;color:var(--green-deep);margin-bottom:.25rem}
+.tier-card .tier-level{font-size:.72rem;color:var(--orange);font-weight:700;letter-spacing:.5px;text-transform:uppercase;margin-bottom:.8rem}
+.tier-card ul{text-align:left;display:flex;flex-direction:column;gap:.4rem;font-size:.82rem;color:var(--text)}
+.tier-card ul li{display:flex;gap:.5rem;align-items:flex-start}
+.tier-card ul i{color:var(--green);font-size:.72rem;margin-top:.35rem}
+
+/* ===== CORPORATE B2B ===== */
+.b2b{background:var(--cream)}
+.b2b-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.b2b-text h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800;color:var(--green-deep);margin-bottom:.9rem;line-height:1.2}
+.b2b-text h2 span{color:var(--orange)}
+.b2b-text p{font-size:.95rem;color:var(--text);margin-bottom:1.3rem;line-height:1.75}
+.b2b-perks{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-bottom:1.5rem}
+.b2b-perks li{display:flex;gap:.55rem;align-items:flex-start;font-size:.86rem}
+.b2b-perks i{color:var(--orange);margin-top:.3rem;font-size:.8rem}
+.b2b-image{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3}
+.b2b-image img{width:100%;height:100%;object-fit:cover}
+
+/* ===== PAYMENT METHODS ===== */
+.payment-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem}
+.pay-card{background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:1.5rem 1.3rem;text-align:center;transition:transform .25s,box-shadow .25s;border:2px solid var(--border)}
+.pay-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:var(--orange)}
+.pay-icon{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;font-size:1.5rem;margin:0 auto .9rem;color:#fff}
+.pay-card.mpesa .pay-icon{background:linear-gradient(135deg,#00A651,#006837)}
+.pay-card.card .pay-icon{background:linear-gradient(135deg,#1E40AF,#1E3A8A)}
+.pay-card.cash .pay-icon{background:linear-gradient(135deg,var(--orange),#B45309)}
+.pay-card.voucher .pay-icon{background:linear-gradient(135deg,var(--green-deep),var(--green))}
+.pay-card h3{font-size:.98rem;font-weight:800;color:var(--green-deep);margin-bottom:.3rem}
+.pay-card p{font-size:.8rem;color:var(--muted);line-height:1.6}
+
+/* ===== CUSTOMER CARE ===== */
+.care-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.care-card{background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:1.5rem 1.4rem;text-align:center;transition:transform .25s,box-shadow .25s}
+.care-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.care-icon{width:56px;height:56px;border-radius:50%;background:var(--orange-soft);color:var(--orange);display:grid;place-items:center;font-size:1.4rem;margin:0 auto .9rem}
+.care-card h3{font-size:.98rem;font-weight:800;color:var(--green-deep);margin-bottom:.35rem}
+.care-card p{font-size:.82rem;color:var(--muted);margin-bottom:.7rem}
+.care-card a{display:inline-block;font-size:.85rem;font-weight:700;color:var(--orange);word-break:break-word}
+.care-card a:hover{text-decoration:underline}
+
+/* ===== FAQ TEASER ===== */
+.faq-list{max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:.8rem}
+.faq-item{background:#fff;border-radius:14px;box-shadow:var(--shadow);overflow:hidden;border-left:4px solid var(--orange)}
+.faq-q{padding:1.1rem 1.3rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;font-weight:700;font-size:.92rem;color:var(--green-deep);user-select:none}
+.faq-q i{color:var(--orange);transition:transform .25s;font-size:.85rem;flex-shrink:0}
+.faq-item.open .faq-q i{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-item.open .faq-a{max-height:400px}
+.faq-a-inner{padding:0 1.3rem 1.2rem;font-size:.88rem;color:var(--muted);line-height:1.75}
+
+/* ===== CTA BANNER ===== */
+.cta-banner{background:linear-gradient(120deg,var(--green) 0%,var(--green-deep) 100%);color:#fff;border-radius:24px;padding:2.5rem 1.8rem;text-align:center;box-shadow:var(--shadow)}
+.cta-banner h2{font-size:clamp(1.4rem,2.8vw,2rem);font-weight:800;margin-bottom:.6rem}
+.cta-banner p{font-size:.95rem;opacity:.9;max-width:560px;margin:0 auto 1.3rem}
+.cta-banner .btn-group{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+
+/* ===== FOOTER ===== */
+footer{background:var(--green-deep);color:#D1D5DB;padding:3.5rem 0 1.5rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2.5rem}
+.footer-brand .logo{color:#fff;margin-bottom:.8rem}
+.footer-brand p{font-size:.85rem;line-height:1.8;opacity:.8}
+.footer-col h4{color:#fff;font-size:.95rem;font-weight:700;margin-bottom:1rem}
+.footer-col ul li{margin-bottom:.5rem}
+.footer-col ul li a{font-size:.85rem;opacity:.8;transition:opacity .2s,color .2s}
+.footer-col ul li a:hover{opacity:1;color:var(--orange)}
+.footer-contact li{display:flex;align-items:flex-start;gap:.6rem;font-size:.85rem;margin-bottom:.8rem;opacity:.85}
+.footer-contact i{color:var(--orange);margin-top:.2rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.3rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.8rem;opacity:.7}
+.social-links{display:flex;gap:.8rem;margin-top:1rem}
+.social-links a{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;transition:background .25s,transform .25s}
+.social-links a:hover{background:var(--orange);transform:translateY(-3px)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:992px){
+  .feature-block{grid-template-columns:1fr}
+  .fb-image{order:-1}
+  .b2b-grid{grid-template-columns:1fr}
+  .b2b-image{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{position:absolute;top:100%;left:0;width:100%;background:#fff;flex-direction:column;gap:0;padding:.5rem 0;box-shadow:0 12px 20px rgba(0,0,0,.08);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.8rem 5%;width:100%;border-bottom:1px solid #F3F4F6}
+  .nav-cta{display:none}
+  .serv-hero{min-height:44vh}
+  .feature-block{padding:2rem 1.4rem}
+  .fb-steps{grid-template-columns:1fr}
+  .b2b-perks{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .delivery-table th,.delivery-table td{padding:.75rem .6rem;font-size:.78rem}
+  .delivery-table th{font-size:.7rem}
+}
+@media(max-width:480px){
+  .cta-banner .btn-group{flex-direction:column}
+  .cta-banner .btn{width:100%;justify-content:center}
+  .fb-actions{flex-direction:column}
+  .fb-actions .btn{width:100%;justify-content:center}
+  .delivery-table{overflow-x:auto;display:block}
+  .delivery-table table{min-width:520px}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo" aria-label="Naivas home">
+      <img src="images/naivas-logo.png" alt="Naivas Supermarket logo" />
+      <span>naivas</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="careers.html">Careers</a>
+      <a href="stores.html">Stores</a>
+      <a href="products.html">Products</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="careers.html" class="btn btn-green">Join Our Team</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="serv-hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fa-solid fa-star"></i> Our Services</div>
+      <h1>More than a supermarket — <span>a service you can count on</span></h1>
+      <p>From online shopping and home delivery to loyalty rewards and corporate solutions — Naivas makes every shop easier.</p>
+      <div class="hero-pills">
+        <span class="hero-pill"><i class="fa-solid fa-cart-shopping"></i> Online Shop</span>
+        <span class="hero-pill"><i class="fa-solid fa-truck-fast"></i> Home Delivery</span>
+        <span class="hero-pill"><i class="fa-solid fa-store"></i> Click &amp; Collect</span>
+        <span class="hero-pill"><i class="fa-solid fa-gift"></i> Loyalty Rewards</span>
+        <span class="hero-pill"><i class="fa-solid fa-briefcase"></i> Corporate B2B</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES OVERVIEW ================= -->
+<section style="padding:3.5rem 0 2rem">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Everything We Offer</div>
+      <h2>Our services</h2>
+      <p>Eight ways Naivas serves you better — choose a service to learn more.</p>
+    </div>
+
+    <div class="serv-grid">
+      <div class="serv-card green" data-scroll="online">
+        <div class="serv-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+        <h3>Online Shopping</h3>
+        <p>Shop from home and have your order delivered or ready for pickup at your nearest Naivas.</p>
+        <span class="serv-link">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+
+      <div class="serv-card green" data-scroll="delivery">
+        <div class="serv-icon"><i class="fa-solid fa-truck-fast"></i></div>
+        <h3>Home Delivery</h3>
+        <p>Fast delivery across Nairobi and major towns. Same-day delivery on orders placed before 2 PM.</p>
+        <span class="serv-link">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+
+      <div class="serv-card green" data-scroll="delivery">
+        <div class="serv-icon"><i class="fa-solid fa-store"></i></div>
+        <h3>Click &amp; Collect</h3>
+        <p>Order online and pick up at your local branch — skip the queue and go straight to collection.</p>
+        <span class="serv-link">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+
+      <div class="serv-card deep" data-scroll="loyalty">
+        <div class="serv-icon"><i class="fa-solid fa-gem"></i></div>
+        <h3>Loyalty Programme</h3>
+        <p>Earn points on every purchase, unlock exclusive offers and rise through Bronze, Silver and Gold tiers.</p>
+        <span class="serv-link">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+
+      <div class="serv-card deep" data-scroll="b2b">
+        <div class="serv-icon"><i class="fa-solid fa-briefcase"></i></div>
+        <h3>Corporate &amp; B2B</h3>
+        <p>Bulk supply, invoicing and a dedicated account manager for businesses, schools and institutions.</p>
+        <span class="serv-link">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+
+      <div class="serv-card orange">
+        <div class="serv-icon"><i class="fa-solid fa-gift"></i></div>
+        <h3>Gift Vouchers</h3>
+        <p>Naivas gift vouchers — perfect for birthdays, weddings and staff appreciation. Redeemable at any branch.</p>
+        <span class="serv-link">Contact us <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+
+      <div class="serv-card orange">
+        <div class="serv-icon"><i class="fa-solid fa-boxes-stacked"></i></div>
+        <h3>Bulk Orders</h3>
+        <p>Ordering in bulk for a wedding, party or event? We'll prepare your order and have it ready for pickup.</p>
+        <span class="serv-link">Contact us <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+
+      <div class="serv-card orange" data-scroll="care">
+        <div class="serv-icon"><i class="fa-solid fa-headset"></i></div>
+        <h3>Customer Care</h3>
+        <p>Talk to us by phone, email, WhatsApp or social media — we're here 7 days a week to help.</p>
+        <span class="serv-link">Learn more <i class="fa-solid fa-arrow-right"></i></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURED: ONLINE SHOPPING ================= -->
+<section id="online" style="padding:2rem 0 3rem">
+  <div class="container">
+    <div class="feature-block">
+      <div class="fb-text">
+        <span class="fb-badge"><i class="fa-solid fa-cart-shopping"></i> Online Shopping</span>
+        <h2>Shop Naivas from <span>the comfort of home</span></h2>
+        <p>Order online and choose home delivery or free pickup at your nearest branch. Fresh produce, pantry essentials and household items — all from the palm of your hand.</p>
+
+        <div class="fb-steps">
+          <div class="fb-step">
+            <div class="fb-step-num">1</div>
+            <div><strong>Browse</strong><span>Search products or shop by category</span></div>
+          </div>
+          <div class="fb-step">
+            <div class="fb-step-num">2</div>
+            <div><strong>Add to Cart</strong><span>Choose quantities and special notes</span></div>
+          </div>
+          <div class="fb-step">
+            <div class="fb-step-num">3</div>
+            <div><strong>Pay Securely</strong><span>M-Pesa, card, or cash on delivery</span></div>
+          </div>
+          <div class="fb-step">
+            <div class="fb-step-num">4</div>
+            <div><strong>Get it Delivered</strong><span>Same-day or scheduled delivery</span></div>
+          </div>
+        </div>
+
+        <div class="fb-actions">
+          <a href="products.html" class="btn btn-primary"><i class="fa-solid fa-bag-shopping"></i> Start Shopping</a>
+          <a href="stores.html" class="btn btn-outline"><i class="fa-solid fa-store"></i> Find a Store</a>
+        </div>
+      </div>
+
+      <div class="fb-image">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80" alt="Shopping online with Naivas" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DELIVERY COVERAGE ================= -->
+<section id="delivery" style="padding:2rem 0 3rem">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Home Delivery</div>
+      <h2>Delivery coverage &amp; fees</h2>
+      <p>Fast, reliable delivery to your door — see our coverage zones and fees below.</p>
+    </div>
+
+    <div class="delivery-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Zone</th>
+            <th>Delivery Time</th>
+            <th>Fee</th>
+            <th>Free Delivery From</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="zone-name"><i class="fa-solid fa-location-dot"></i> Nairobi Central</span></td>
+            <td>Same day (2–4 hrs)</td>
+            <td class="zone-fee">KSh 150</td>
+            <td class="zone-free">Orders above KSh 3,000</td>
+          </tr>
+          <tr>
+            <td><span class="zone-name"><i class="fa-solid fa-location-dot"></i> Nairobi Suburbs</span></td>
+            <td>Same day (4–6 hrs)</td>
+            <td class="zone-fee">KSh 200</td>
+            <td class="zone-free">Orders above KSh 3,500</td>
+          </tr>
+          <tr>
+            <td><span class="zone-name"><i class="fa-solid fa-location-dot"></i> Nairobi Outskirts</span></td>
+            <td>Next day</td>
+            <td class="zone-fee">KSh 250</td>
+            <td class="zone-free">Orders above KSh 4,000</td>
+          </tr>
+          <tr>
+            <td><span class="zone-name"><i class="fa-solid fa-location-dot"></i> Mombasa</span></td>
+            <td>Same day (4–6 hrs)</td>
+            <td class="zone-fee">KSh 200</td>
+            <td class="zone-free">Orders above KSh 3,500</td>
+          </tr>
+          <tr>
+            <td><span class="zone-name"><i class="fa-solid fa-location-dot"></i> Kisumu &amp; Eldoret</span></td>
+            <td>Same day (4–6 hrs)</td>
+            <td class="zone-fee">KSh 250</td>
+            <td class="zone-free">Orders above KSh 4,000</td>
+          </tr>
+          <tr>
+            <td><span class="zone-name"><i class="fa-solid fa-location-dot"></i> Other Towns</span></td>
+            <td>Next day</td>
+            <td class="zone-fee">KSh 300</td>
+            <td class="zone-free">Orders above KSh 5,000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="text-align:center;font-size:.82rem;color:var(--muted);margin-top:1rem">
+      <i class="fa-solid fa-circle-info" style="color:var(--orange)"></i>
+      Delivery availability and fees depend on your branch. Place your order by <strong>2:00 PM</strong> for same-day delivery.
+    </p>
+  </div>
+</section>
+
+<!-- ================= LOYALTY ================= -->
+<section id="loyalty" style="background:var(--cream);padding:3.5rem 0">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Loyalty Programme</div>
+      <h2>Rewards for every shop</h2>
+      <p>Earn points every time you shop at Naivas. The more you shop, the more you unlock.</p>
+    </div>
+
+    <div class="tiers-grid">
+      <div class="tier-card bronze">
+        <div class="tier-icon"><i class="fa-solid fa-medal"></i></div>
+        <h3>Bronze</h3>
+        <div class="tier-level">Entry Tier</div>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> 1 point per KSh 100 spent</li>
+          <li><i class="fa-solid fa-check"></i> Monthly member-only offers</li>
+          <li><i class="fa-solid fa-check"></i> Birthday discount (5%)</li>
+          <li><i class="fa-solid fa-check"></i> Free monthly digital flyer</li>
+        </ul>
+      </div>
+
+      <div class="tier-card silver">
+        <div class="tier-icon"><i class="fa-solid fa-award"></i></div>
+        <h3>Silver</h3>
+        <div class="tier-level">KSh 30,000+ per year</div>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> 1.5 points per KSh 100 spent</li>
+          <li><i class="fa-solid fa-check"></i> All Bronze benefits</li>
+          <li><i class="fa-solid fa-check"></i> Early access to promotions</li>
+          <li><i class="fa-solid fa-check"></i> Free home delivery twice a month</li>
+        </ul>
+      </div>
+
+      <div class="tier-card gold">
+        <div class="tier-icon"><i class="fa-solid fa-crown"></i></div>
+        <h3>Gold</h3>
+        <div class="tier-level">KSh 80,000+ per year</div>
+        <ul>
+          <li><i class="fa-solid fa-check"></i> 2 points per KSh 100 spent</li>
+          <li><i class="fa-solid fa-check"></i> All Silver benefits</li>
+          <li><i class="fa-solid fa-check"></i> Free unlimited home delivery</li>
+          <li><i class="fa-solid fa-check"></i> Dedicated customer care line</li>
+          <li><i class="fa-solid fa-check"></i> Exclusive quarterly surprises</li>
+        </ul>
+      </div>
+    </div>
+
+    <p style="text-align:center;font-size:.82rem;color:var(--muted);margin-top:.5rem">
+      <i class="fa-solid fa-circle-info" style="color:var(--orange)"></i>
+      Enrol free at any Naivas checkout or through our customer care team — no card required.
+    </p>
+  </div>
+</section>
+
+<!-- ================= CORPORATE B2B ================= -->
+<section id="b2b" class="b2b" style="padding:3.5rem 0">
+  <div class="container">
+    <div class="b2b-grid">
+      <div class="b2b-text">
+        <div class="section-tag">Corporate &amp; B2B</div>
+        <h2>Supply solutions for <span>businesses &amp; institutions</span></h2>
+        <p>Whether you're a hotel, school, office or restaurant — Naivas offers flexible bulk purchasing, invoicing and dedicated support to keep your business running smoothly.</p>
+
+        <ul class="b2b-perks">
+          <li><i class="fa-solid fa-check"></i> Bulk pricing &amp; volume discounts</li>
+          <li><i class="fa-solid fa-check"></i> Monthly invoicing terms</li>
+          <li><i class="fa-solid fa-check"></i> Dedicated account manager</li>
+          <li><i class="fa-solid fa-check"></i> Scheduled repeat deliveries</li>
+          <li><i class="fa-solid fa-check"></i> Custom product sourcing</li>
+          <li><i class="fa-solid fa-check"></i> Priority customer service</li>
+        </ul>
+
+        <a href="contact.html" class="btn btn-primary">
+          <i class="fa-solid fa-envelope"></i> Request a B2B Quote
+        </a>
+      </div>
+
+      <div class="b2b-image">
+        <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=900&q=80" alt="Naivas corporate supply" loading="lazy" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PAYMENT METHODS ================= -->
+<section style="padding:3.5rem 0">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Payments</div>
+      <h2>Pay your way</h2>
+      <p>Multiple payment options in-store and online — choose what works best for you.</p>
+    </div>
+
+    <div class="payment-grid">
+      <div class="pay-card mpesa">
+        <div class="pay-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+        <h3>M-Pesa</h3>
+        <p>Fast and secure payments via M-Pesa at any Naivas checkout or online.</p>
+      </div>
+
+      <div class="pay-card card">
+        <div class="pay-icon"><i class="fa-solid fa-credit-card"></i></div>
+        <h3>Debit &amp; Credit Cards</h3>
+        <p>Visa, Mastercard and other major cards accepted at selected branches.</p>
+      </div>
+
+      <div class="pay-card cash">
+        <div class="pay-icon"><i class="fa-solid fa-money-bill-wave"></i></div>
+        <h3>Cash</h3>
+        <p>Cash accepted at all 114+ branches — plus cash on delivery in selected zones.</p>
+      </div>
+
+      <div class="pay-card voucher">
+        <div class="pay-icon"><i class="fa-solid fa-ticket"></i></div>
+        <h3>Naivas Vouchers</h3>
+        <p>Redeem gift vouchers and loyalty rewards at any branch. Perfect for gifting.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CUSTOMER CARE ================= -->
+<section id="care" style="background:var(--cream);padding:3.5rem 0">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Customer Care</div>
+      <h2>We're here to help</h2>
+      <p>Reach our team through any channel — 7 days a week, 8 AM to 8 PM.</p>
+    </div>
+
+    <div class="care-grid">
+      <div class="care-card">
+        <div class="care-icon"><i class="fa-solid fa-phone"></i></div>
+        <h3>Call Us</h3>
+        <p>Talk to a real person, 7 days a week</p>
+        <a href="tel:+254711080000">0711 080 000</a>
+      </div>
+
+      <div class="care-card">
+        <div class="care-icon"><i class="fa-solid fa-envelope"></i></div>
+        <h3>Email</h3>
+        <p>We reply within 24 hours</p>
+        <a href="mailto:onlinesupport@naivas.co.ke">onlinesupport@naivas.co.ke</a>
+      </div>
+
+      <div class="care-card">
+        <div class="care-icon"><i class="fa-brands fa-whatsapp"></i></div>
+        <h3>WhatsApp</h3>
+        <p>Chat with our customer service</p>
+        <a href="https://wa.me/254711080000" target="_blank" rel="noopener">+254 711 080 000</a>
+      </div>
+
+      <div class="care-card">
+        <div class="care-icon"><i class="fa-solid fa-headset"></i></div>
+        <h3>In-Store</h3>
+        <p>Speak to our staff at any branch</p>
+        <a href="stores.html">Find a Store</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ TEASER ================= -->
+<section style="padding:3.5rem 0">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Quick Answers</div>
+      <h2>Frequently asked</h2>
+      <p>Quick answers to the most common service questions. See the FAQ page for more.</p>
+    </div>
+
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <div class="faq-q">
+          <span>How do I place an online order?</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">
+          Browse products on our website, add items to your cart, and check out with your preferred payment method. You can choose home delivery or click &amp; collect at your local branch.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">
+          <span>What are the delivery hours?</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">
+          Deliveries run from 8 AM to 8 PM, 7 days a week. Orders placed before 2 PM are eligible for same-day delivery in supported zones. Orders placed after 2 PM are delivered the next day.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">
+          <span>Can I change or cancel my order?</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">
+          Yes — you can change or cancel an order by calling our customer care team on 0711 080 000 before the order is dispatched. Once dispatched, changes are not possible.
+        </div></div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">
+          <span>Is there a minimum order amount?</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">
+          There is no minimum order, but delivery is free above certain thresholds depending on your zone — see the delivery coverage table above.
+        </div></div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:1.6rem">
+      <a href="faq.html" class="btn btn-green"><i class="fa-solid fa-circle-question"></i> See All FAQs</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section style="padding:1rem 0 3rem">
+  <div class="container">
+    <div class="cta-banner">
+      <h2>Ready to try our services?</h2>
+      <p>Start shopping online, find your nearest branch, or get in touch with our team — we're here to help.</p>
+      <div class="btn-group">
+        <a href="products.html" class="btn btn-outline"><i class="fa-solid fa-bag-shopping"></i> Shop Now</a>
+        <a href="contact.html" class="btn btn-primary"><i class="fa-solid fa-envelope"></i> Contact Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="images/naivas-logo.png" alt="Naivas logo" />
+          <span>naivas</span>
+        </div>
+        <p>Kenya’s leading retailer by financials and branch network. Homegrown since 1990, serving freshness, quality, variety and value.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Naivas</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="stores.html">Store Locator</a></li>
+          <li><a href="products.html">Products</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help &amp; Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="faq.html">Fraud Awareness</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>Get in Touch</h4>
+        <ul>
+          <li><i class="fa-solid fa-phone"></i> 0711 080 000</li>
+          <li><i class="fa-solid fa-envelope"></i> onlinesupport@naivas.co.ke</li>
+          <li><i class="fa-solid fa-location-dot"></i> Sameer Industrial Park, Nairobi</li>
+        </ul>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Naivas Supermarket. All rights reserved.</span>
+      <span>Built for learning • Hosted on GitHub Pages</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* Mobile menu toggle */
+document.getElementById("menuToggle").addEventListener("click", () => {
+  document.getElementById("navLinks").classList.toggle("open");
+});
+
+/* Smooth scroll from service cards */
+document.querySelectorAll(".serv-card[data-scroll]").forEach(card => {
+  card.addEventListener("click", () => {
+    const target = document.getElementById(card.dataset.scroll);
+    if (target) target.scrollIntoView({behavior: "smooth", block: "start"});
+  });
+});
+
+/* FAQ accordion */
+document.querySelectorAll(".faq-item").forEach(item => {
+  item.querySelector(".faq-q").addEventListener("click", () => {
+    item.classList.toggle("open");
+  });
+});
+</script>
+
+</body>
+</html>

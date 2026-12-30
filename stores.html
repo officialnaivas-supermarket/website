@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Store Locator | Naivas Supermarket Kenya — 114+ Branches</title>
+<meta name="description" content="Find your nearest Naivas Supermarket in Kenya. Search by county, town or format — Foodmarket, Express and Hyper — with opening hours and directions." />
+
+<link rel="icon" type="image/png" href="images/favicon.png" />
+<link rel="apple-touch-icon" href="images/favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<style>
+:root{
+  --green:#006837; --green-deep:#1b4d3e; --orange:#F7941D; --orange-soft:#FFF1E0;
+  --cream:#FDF6EC; --text:#1F2937; --muted:#6B7280; --white:#FFFFFF; --border:#E5E7EB;
+  --radius:18px; --shadow:0 10px 30px rgba(0,0,0,.08); --shadow-hover:0 18px 40px rgba(0,0,0,.12);
+  --max:1200px; --success:#15803d; --danger:#DC2626;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Poppins",sans-serif;color:var(--text);background:var(--white);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+.container{width:92%;max-width:var(--max);margin-inline:auto}
+section{scroll-margin-top:90px}
+
+/* ===== BUTTONS ===== */
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.85rem 1.7rem;border-radius:50px;font-weight:600;font-size:.95rem;transition:all .25s ease;border:2px solid transparent;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:#e07e0f;transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-deep);transform:translateY(-2px)}
+.btn-outline{border-color:var(--white);color:#fff}
+.btn-outline:hover{background:#fff;color:var(--green)}
+.btn-ghost{background:#fff;border-color:var(--border);color:var(--text)}
+.btn-ghost:hover{border-color:var(--orange);color:var(--orange)}
+.btn-sm{padding:.55rem 1.1rem;font-size:.82rem}
+
+/* ===== HEADER ===== */
+header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.45rem;color:var(--green)}
+.logo img{height:42px;width:auto}
+.logo span{color:var(--orange)}
+.nav-links{display:flex;gap:1.4rem;align-items:center}
+.nav-links a{font-size:.9rem;font-weight:500;color:var(--text);position:relative;padding:.25rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-3px;width:0;height:2.5px;background:var(--orange);transition:width .25s ease}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-links a.active{color:var(--green);font-weight:600}
+.nav-cta{display:flex;gap:.6rem;align-items:center}
+.nav-cta .btn{padding:.6rem 1.2rem;font-size:.85rem}
+.menu-toggle{display:none;background:none;border:none;font-size:1.5rem;color:var(--green);cursor:pointer}
+
+/* ===== HERO ===== */
+.stores-hero{position:relative;min-height:52vh;display:flex;align-items:center;
+  background:linear-gradient(100deg,rgba(0,104,55,.94) 0%,rgba(27,77,62,.88) 60%,rgba(0,0,0,.35) 100%),
+  url("https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  color:#fff;padding:3rem 0}
+.stores-hero .hero-content{max-width:700px;text-align:center;margin:0 auto}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(247,148,29,.2);border:1px solid rgba(247,148,29,.6);color:#FFD8A8;padding:.35rem 1rem;border-radius:50px;font-size:.78rem;font-weight:600;letter-spacing:.5px;text-transform:uppercase;margin-bottom:1rem}
+.stores-hero h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.15;font-weight:800;margin-bottom:1rem}
+.stores-hero h1 span{color:var(--orange)}
+.stores-hero p{font-size:1.02rem;opacity:.92;max-width:560px;margin:0 auto 1.6rem}
+.hero-search{position:relative;max-width:520px;margin:0 auto;width:100%}
+.hero-search i{position:absolute;left:1.2rem;top:50%;transform:translateY(-50%);color:var(--green);font-size:.95rem}
+.hero-search input{width:100%;padding:1rem 1.2rem 1rem 2.9rem;border:2px solid transparent;border-radius:50px;font-family:inherit;font-size:.95rem;background:#fff;color:var(--text);box-shadow:0 8px 24px rgba(0,0,0,.15)}
+.hero-search input:focus{outline:none;border-color:var(--orange)}
+
+/* ===== STATS BAR ===== */
+.stats-bar{background:var(--green-deep);color:#fff;padding:2rem 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat-item i{font-size:1.5rem;color:var(--orange);margin-bottom:.3rem}
+.stat-item strong{display:block;font-size:1.5rem;font-weight:800;line-height:1.1}
+.stat-item span{font-size:.78rem;opacity:.85}
+
+/* ===== SECTION HEADS ===== */
+.section-head{text-align:center;max-width:680px;margin:0 auto 2rem}
+.section-tag{color:var(--orange);font-weight:700;font-size:.8rem;letter-spacing:1.5px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,3.2vw,2.2rem);font-weight:800;margin:.4rem 0 .5rem;color:var(--green-deep)}
+.section-head p{color:var(--muted);font-size:.95rem}
+
+/* ===== FILTERS ===== */
+.filters{background:#fff;border-radius:18px;box-shadow:var(--shadow);padding:1.2rem;margin-bottom:1.6rem}
+.filters-row{display:grid;grid-template-columns:1fr 1fr;gap:.9rem;margin-bottom:.9rem}
+.filter-field{display:flex;flex-direction:column;gap:.35rem}
+.filter-field label{font-size:.78rem;font-weight:600;color:var(--text);text-transform:uppercase;letter-spacing:.4px}
+.filter-field select{width:100%;padding:.7rem 1rem;border:2px solid var(--border);border-radius:10px;font-family:inherit;font-size:.9rem;background:#fff;cursor:pointer;transition:border-color .2s}
+.filter-field select:focus{outline:none;border-color:var(--orange)}
+
+.format-tabs{display:flex;gap:.5rem;flex-wrap:wrap}
+.format-tab{background:#fff;border:2px solid var(--border);color:var(--text);padding:.5rem 1.1rem;border-radius:50px;font-weight:600;font-size:.8rem;cursor:pointer;font-family:inherit;transition:all .2s}
+.format-tab:hover{border-color:var(--orange);color:var(--orange)}
+.format-tab.active{background:var(--green);border-color:var(--green);color:#fff}
+
+.results-info{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem;font-size:.85rem;color:var(--muted)}
+.results-info strong{color:var(--green-deep)}
+.reset-btn{background:none;border:none;color:var(--orange);font-weight:600;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;font-family:inherit}
+.reset-btn:hover{text-decoration:underline}
+
+/* ===== STORE CARDS ===== */
+.stores-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem}
+.store-card{background:#fff;border-radius:16px;box-shadow:var(--shadow);overflow:hidden;border-top:5px solid var(--green);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.store-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.store-card.foodmarket{border-top-color:var(--green)}
+.store-card.express{border-top-color:var(--orange)}
+.store-card.hyper{border-top-color:var(--green-deep)}
+
+.store-head{padding:1.1rem 1.2rem .6rem;display:flex;justify-content:space-between;align-items:flex-start;gap:.8rem;flex-wrap:wrap}
+.store-name-wrap{flex:1;min-width:0}
+.store-name-wrap h3{font-size:1.05rem;font-weight:800;color:var(--green-deep);margin-bottom:.2rem;line-height:1.3}
+.store-format{display:inline-block;font-size:.65rem;font-weight:700;letter-spacing:.5px;padding:.22rem .6rem;border-radius:50px;text-transform:uppercase}
+.store-format.foodmarket{background:#E8F5E9;color:var(--green)}
+.store-format.express{background:var(--orange-soft);color:#B45309}
+.store-format.hyper{background:var(--green-deep);color:#fff}
+
+.status-badge{display:inline-flex;align-items:center;gap:.35rem;font-size:.72rem;font-weight:700;padding:.25rem .6rem;border-radius:50px;white-space:nowrap;flex-shrink:0}
+.status-badge.open{background:#E8F5E9;color:var(--success)}
+.status-badge.closed{background:#FEE2E2;color:var(--danger)}
+.status-badge i{font-size:.55rem}
+
+.store-body{padding:0 1.2rem .9rem;flex:1;display:flex;flex-direction:column;gap:.55rem}
+.store-info{display:flex;gap:.55rem;align-items:flex-start;font-size:.85rem;color:var(--text)}
+.store-info i{color:var(--orange);font-size:.8rem;margin-top:.35rem;flex-shrink:0}
+.store-info span{line-height:1.5;word-break:break-word}
+
+.features{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.3rem}
+.feature{display:inline-flex;align-items:center;gap:.28rem;font-size:.7rem;font-weight:600;background:var(--cream);color:var(--green-deep);padding:.22rem .55rem;border-radius:50px}
+.feature i{font-size:.6rem;color:var(--orange)}
+
+.store-actions{padding:.9rem 1.2rem 1.1rem;border-top:1px solid var(--border);display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.store-actions .btn{width:100%;justify-content:center;padding:.6rem .8rem;font-size:.82rem}
+
+.no-results{display:none;text-align:center;padding:3rem 1.5rem;background:var(--cream);border-radius:18px}
+.no-results.show{display:block}
+.no-results i{font-size:2.5rem;color:var(--orange);margin-bottom:.8rem}
+.no-results h3{font-size:1.15rem;font-weight:700;color:var(--green-deep);margin-bottom:.4rem}
+.no-results p{font-size:.9rem;color:var(--muted);margin-bottom:1rem}
+
+/* ===== FORMATS SECTION ===== */
+.formats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.format-card{background:var(--cream);border-radius:16px;padding:1.6rem 1.4rem;box-shadow:var(--shadow)}
+.format-card h3{font-size:1.05rem;font-weight:800;color:var(--green-deep);margin-bottom:.5rem;display:flex;align-items:center;gap:.55rem}
+.format-card h3 i{color:var(--orange)}
+.format-card p{font-size:.87rem;color:var(--muted);line-height:1.7}
+
+/* ===== CTA BANNER ===== */
+.cta-banner{background:linear-gradient(120deg,var(--green) 0%,var(--green-deep) 100%);color:#fff;border-radius:24px;padding:2.5rem 1.8rem;text-align:center;box-shadow:var(--shadow)}
+.cta-banner h2{font-size:clamp(1.4rem,2.8vw,2rem);font-weight:800;margin-bottom:.6rem}
+.cta-banner p{font-size:.95rem;opacity:.9;max-width:560px;margin:0 auto 1.3rem}
+.cta-banner .btn-group{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+
+/* ===== FOOTER ===== */
+footer{background:var(--green-deep);color:#D1D5DB;padding:3.5rem 0 1.5rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2.5rem}
+.footer-brand .logo{color:#fff;margin-bottom:.8rem}
+.footer-brand p{font-size:.85rem;line-height:1.8;opacity:.8}
+.footer-col h4{color:#fff;font-size:.95rem;font-weight:700;margin-bottom:1rem}
+.footer-col ul li{margin-bottom:.5rem}
+.footer-col ul li a{font-size:.85rem;opacity:.8;transition:opacity .2s,color .2s}
+.footer-col ul li a:hover{opacity:1;color:var(--orange)}
+.footer-contact li{display:flex;align-items:flex-start;gap:.6rem;font-size:.85rem;margin-bottom:.8rem;opacity:.85}
+.footer-contact i{color:var(--orange);margin-top:.2rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.3rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.8rem;opacity:.7}
+.social-links{display:flex;gap:.8rem;margin-top:1rem}
+.social-links a{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;transition:background .25s,transform .25s}
+.social-links a:hover{background:var(--orange);transform:translateY(-3px)}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:992px){
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.5rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{position:absolute;top:100%;left:0;width:100%;background:#fff;flex-direction:column;gap:0;padding:.5rem 0;box-shadow:0 12px 20px rgba(0,0,0,.08);display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.8rem 5%;width:100%;border-bottom:1px solid #F3F4F6}
+  .nav-cta{display:none}
+  .stores-hero{min-height:44vh}
+  .filters-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;text-align:center}
+}
+@media(max-width:480px){
+  .stats-grid{grid-template-columns:1fr 1fr;gap:1.2rem}
+  .stat-item strong{font-size:1.25rem}
+  .stat-item i{font-size:1.2rem}
+  .store-actions{grid-template-columns:1fr}
+  .cta-banner .btn-group{flex-direction:column}
+  .cta-banner .btn{width:100%;justify-content:center}
+  .stores-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="container nav">
+    <a href="index.html" class="logo" aria-label="Naivas home">
+      <img src="images/naivas-logo.png" alt="Naivas Supermarket logo" />
+      <span>naivas</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="careers.html">Careers</a>
+      <a href="stores.html" class="active">Stores</a>
+      <a href="products.html">Products</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="careers.html" class="btn btn-green">Join Our Team</a>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="stores-hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fa-solid fa-location-dot"></i> Store Locator</div>
+      <h1>Find your nearest <span>Naivas</span></h1>
+      <p>Search by town, county or area — then get directions straight to the branch.</p>
+      <div class="hero-search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="heroSearch" placeholder="Search branch, town or county…" aria-label="Search branches" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATS BAR ================= -->
+<div class="stats-bar">
+  <div class="container stats-grid">
+    <div class="stat-item">
+      <i class="fa-solid fa-store"></i>
+      <strong>114+</strong>
+      <span>Branches nationwide</span>
+    </div>
+    <div class="stat-item">
+      <i class="fa-solid fa-map-location-dot"></i>
+      <strong>47</strong>
+      <span>Counties reached</span>
+    </div>
+    <div class="stat-item">
+      <i class="fa-solid fa-shapes"></i>
+      <strong>3</strong>
+      <span>Store formats</span>
+    </div>
+    <div class="stat-item">
+      <i class="fa-solid fa-clock"></i>
+      <strong>7 Days</strong>
+      <span>Open every week</span>
+    </div>
+  </div>
+</div>
+
+<!-- ================= STORE LOCATOR ================= -->
+<section style="padding:3rem 0 2rem">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Find a Branch</div>
+      <h2>Search our branches</h2>
+      <p>Filter by county or store format to find a Naivas near you.</p>
+    </div>
+
+    <div class="filters">
+      <div class="filters-row">
+        <div class="filter-field">
+          <label for="countyFilter">Filter by County</label>
+          <select id="countyFilter">
+            <option value="all">All Counties</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="townFilter">Filter by Town</label>
+          <select id="townFilter">
+            <option value="all">All Towns</option>
+          </select>
+        </div>
+      </div>
+      <div class="filter-field" style="margin-bottom:.4rem">
+        <label>Filter by Store Format</label>
+        <div class="format-tabs" id="formatTabs">
+          <button class="format-tab active" data-format="all">All Formats</button>
+          <button class="format-tab" data-format="foodmarket">Foodmarket</button>
+          <button class="format-tab" data-format="express">Express</button>
+          <button class="format-tab" data-format="hyper">Hyper</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="results-info">
+      <span id="resultsText">Showing <strong>0</strong> branches</span>
+      <button type="button" class="reset-btn" id="resetBtn" style="display:none">
+        <i class="fa-solid fa-rotate-left"></i> Reset filters
+      </button>
+    </div>
+
+    <div class="stores-grid" id="storesGrid"></div>
+
+    <div class="no-results" id="noResults">
+      <i class="fa-solid fa-magnifying-glass-minus"></i>
+      <h3>No branches found</h3>
+      <p>Try a different search or reset the filters to see all branches.</p>
+      <button type="button" class="btn btn-primary btn-sm" id="resetFromNoResults">
+        <i class="fa-solid fa-rotate-left"></i> Reset filters
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FORMATS EXPLAINER ================= -->
+<section style="background:var(--cream);padding:3rem 0">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-tag">Store Formats</div>
+      <h2>Three formats, one promise</h2>
+      <p>Wherever you shop with us, you get the same freshness, quality and value.</p>
+    </div>
+
+    <div class="formats-grid">
+      <div class="format-card">
+        <h3><i class="fa-solid fa-store"></i> Naivas Foodmarket</h3>
+        <p>Our flagship supermarket format with fresh produce, butchery, bakery, deli and a full household range — perfect for weekly shops.</p>
+      </div>
+      <div class="format-card">
+        <h3><i class="fa-solid fa-shop"></i> Naivas Express</h3>
+        <p>Smaller neighbourhood stores in busy urban centres for quick top-up shopping — fresh essentials, fast service, close to home.</p>
+      </div>
+      <div class="format-card">
+        <h3><i class="fa-solid fa-warehouse"></i> Naivas Hyper</h3>
+        <p>Our largest format. Everything under one roof — for families, bulk shoppers and small businesses with extended range and bulk options.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section style="padding:3rem 0">
+  <div class="container">
+    <div class="cta-banner">
+      <h2>Can’t find a store near you?</h2>
+      <p>We’re opening new branches every year. Check back often — or get in touch with our customer care team for help.</p>
+      <div class="btn-group">
+        <a href="contact.html" class="btn btn-outline"><i class="fa-solid fa-envelope"></i> Contact Us</a>
+        <a href="careers.html" class="btn btn-primary"><i class="fa-solid fa-briefcase"></i> Explore Careers</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="images/naivas-logo.png" alt="Naivas logo" />
+          <span>naivas</span>
+        </div>
+        <p>Kenya’s leading retailer by financials and branch network. Homegrown since 1990, serving freshness, quality, variety and value.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Naivas</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="stores.html">Store Locator</a></li>
+          <li><a href="products.html">Products</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help &amp; Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="faq.html">Fraud Awareness</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>Get in Touch</h4>
+        <ul>
+          <li><i class="fa-solid fa-phone"></i> 0711 080 000</li>
+          <li><i class="fa-solid fa-envelope"></i> onlinesupport@naivas.co.ke</li>
+          <li><i class="fa-solid fa-location-dot"></i> Sameer Industrial Park, Nairobi</li>
+        </ul>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Naivas Supermarket. All rights reserved.</span>
+      <span>Built for learning • Hosted on GitHub Pages</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   STORE DATA — 48 representative Naivas branches
+========================================================= */
+const FEATURES_LABELS = {
+  parking:  { label: "Parking",  icon: "fa-square-parking" },
+  atm:      { label: "ATM",      icon: "fa-building-columns" },
+  butchery: { label: "Butchery", icon: "fa-drumstick-bite" },
+  bakery:   { label: "Bakery",   icon: "fa-bread-slice" },
+  deli:     { label: "Deli",     icon: "fa-utensils" },
+  pharmacy: { label: "Pharmacy", icon: "fa-pills" },
+  mpesa:    { label: "M-Pesa",   icon: "fa-mobile-screen" },
+  wifi:     { label: "Wi-Fi",    icon: "fa-wifi" }
+};
+
+const STORES = [
+  /* ---------- NAIROBI ---------- */
+  { id:"westlands",     name:"Naivas Westlands",         format:"foodmarket", county:"Nairobi", town:"Westlands",       address:"Mpaka Road, Westlands",              phone:"0711 080 001", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","deli","mpesa"] },
+  { id:"ngongroad",     name:"Naivas Ngong Road",        format:"foodmarket", county:"Nairobi", town:"Ngong Road",      address:"Ngong Road, near Prestige Plaza",    phone:"0711 080 002", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","mpesa"] },
+  { id:"kilimani",      name:"Naivas Kilimani",          format:"foodmarket", county:"Nairobi", town:"Kilimani",        address:"Argwings Kodhek Road, Kilimani",     phone:"0711 080 003", openHour:7,  closeHour:22, features:["parking","atm","butchery","bakery","deli","pharmacy","mpesa"] },
+  { id:"buruburu",      name:"Naivas Buruburu",          format:"foodmarket", county:"Nairobi", town:"Buruburu",        address:"Buruburu Shopping Centre",           phone:"0711 080 004", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+  { id:"eastleigh",     name:"Naivas Eastleigh",         format:"foodmarket", county:"Nairobi", town:"Eastleigh",       address:"General Waruinge Street, Eastleigh", phone:"0711 080 005", openHour:7,  closeHour:21, features:["atm","butchery","mpesa"] },
+  { id:"umoja",         name:"Naivas Umoja",             format:"foodmarket", county:"Nairobi", town:"Umoja",           address:"Umoja Inner Core, Umoja 1",          phone:"0711 080 006", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+  { id:"kasarani",      name:"Naivas Kasarani",          format:"foodmarket", county:"Nairobi", town:"Kasarani",        address:"Mwiki Road, Kasarani",               phone:"0711 080 007", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","mpesa"] },
+  { id:"embakasi",      name:"Naivas Embakasi",          format:"foodmarket", county:"Nairobi", town:"Embakasi",        address:"Outer Ring Road, Embakasi",          phone:"0711 080 008", openHour:7,  closeHour:21, features:["parking","atm","mpesa"] },
+  { id:"komarock",      name:"Naivas Komarock",          format:"foodmarket", county:"Nairobi", town:"Komarock",        address:"Komarock Road, Kayole South",        phone:"0711 080 009", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+  { id:"kayole",        name:"Naivas Kayole",            format:"express",    county:"Nairobi", town:"Kayole",          address:"Kayole Junction, Spine Road",        phone:"0711 080 010", openHour:7,  closeHour:22, features:["atm","mpesa"] },
+  { id:"rongai",        name:"Naivas Rongai",            format:"foodmarket", county:"Kajiado", town:"Rongai",          address:"Ongata Rongai Town Centre",          phone:"0711 080 011", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","mpesa"] },
+  { id:"kitengela",     name:"Naivas Kitengela",         format:"foodmarket", county:"Kajiado", town:"Kitengela",       address:"Kitengela Town, Namanga Road",       phone:"0711 080 012", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+  { id:"ruiru",         name:"Naivas Ruiru",             format:"foodmarket", county:"Kiambu",  town:"Ruiru",           address:"Ruiru Town, near Kamakis",           phone:"0711 080 013", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","mpesa"] },
+  { id:"kahawa",        name:"Naivas Kahawa Wendani",    format:"express",    county:"Kiambu",  town:"Kahawa Wendani",  address:"Kahawa Wendani Shopping Centre",     phone:"0711 080 014", openHour:7,  closeHour:22, features:["atm","mpesa"] },
+  { id:"thikaroad",     name:"Naivas Thika Road Mall",   format:"hyper",      county:"Nairobi", town:"Kasarani",        address:"Thika Road Mall (TRM), Roysambu",    phone:"0711 080 015", openHour:8,  closeHour:22, features:["parking","atm","butchery","bakery","deli","pharmacy","mpesa","wifi"] },
+  { id:"gardencity",    name:"Naivas Garden City",       format:"foodmarket", county:"Nairobi", town:"Ruiru",           address:"Garden City Mall, Thika Road",       phone:"0711 080 016", openHour:8,  closeHour:22, features:["parking","atm","butchery","bakery","deli","pharmacy","mpesa","wifi"] },
+  { id:"tworivers",     name:"Naivas Two Rivers",        format:"foodmarket", county:"Kiambu",  town:"Ruiru",           address:"Two Rivers Mall, Limuru Road",       phone:"0711 080 017", openHour:8,  closeHour:22, features:["parking","atm","butchery","bakery","deli","pharmacy","mpesa","wifi"] },
+  { id:"imaradaima",    name:"Naivas Imara Daima",       format:"foodmarket", county:"Nairobi", town:"Imara Daima",     address:"Imara Daima Shopping Centre",        phone:"0711 080 018", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+  { id:"langata",       name:"Naivas Langata",           format:"foodmarket", county:"Nairobi", town:"Langata",         address:"Langata Road, near Galleria",        phone:"0711 080 019", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","deli","mpesa"] },
+  { id:"karen",         name:"Naivas Karen",             format:"foodmarket", county:"Nairobi", town:"Karen",           address:"Karen Shopping Centre, Dagoretti Road", phone:"0711 080 020", openHour:7, closeHour:21, features:["parking","atm","butchery","bakery","deli","mpesa"] },
+  { id:"mountainmall",  name:"Naivas Mountain Mall",     format:"hyper",      county:"Nairobi", town:"Roysambu",        address:"Mountain Mall, Thika Road",          phone:"0711 080 021", openHour:8,  closeHour:22, features:["parking","atm","butchery","bakery","deli","pharmacy","mpesa","wifi"] },
+  { id:"greenspan",     name:"Naivas Greenspan",         format:"foodmarket", county:"Nairobi", town:"Embakasi",        address:"Greenspan Mall, Donholm",            phone:"0711 080 022", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","mpesa"] },
+  { id:"southb",        name:"Naivas South B",           format:"foodmarket", county:"Nairobi", town:"South B",         address:"South B Shopping Centre, Mukenia Road", phone:"0711 080 023", openHour:7, closeHour:21, features:["parking","atm","butchery","mpesa"] },
+  { id:"donholm",       name:"Naivas Donholm",           format:"express",    county:"Nairobi", town:"Donholm",         address:"Donholm Shopping Centre, Rabai Road", phone:"0711 080 024", openHour:7, closeHour:22, features:["atm","mpesa"] },
+
+  /* ---------- COAST ---------- */
+  { id:"nyali",         name:"Naivas Nyali",             format:"foodmarket", county:"Mombasa", town:"Nyali",           address:"Nyali Cinemax Complex, Malindi Road", phone:"0711 080 025", openHour:8, closeHour:22, features:["parking","atm","butchery","bakery","deli","pharmacy","mpesa","wifi"] },
+  { id:"mtwapa",        name:"Naivas Mtwapa",            format:"foodmarket", county:"Kilifi",  town:"Mtwapa",          address:"Mtwapa Mall, Malindi Road",          phone:"0711 080 026", openHour:8,  closeHour:22, features:["parking","atm","butchery","bakery","mpesa"] },
+  { id:"changamwe",     name:"Naivas Changamwe",         format:"foodmarket", county:"Mombasa", town:"Changamwe",       address:"Changamwe Roundabout, Mombasa Road", phone:"0711 080 027", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+  { id:"likoni",        name:"Naivas Likoni",            format:"express",    county:"Mombasa", town:"Likoni",          address:"Likoni Ferry Area, Likoni Road",     phone:"0711 080 028", openHour:7,  closeHour:21, features:["atm","mpesa"] },
+  { id:"malindi",       name:"Naivas Malindi",           format:"foodmarket", county:"Kilifi",  town:"Malindi",         address:"Malindi Town Centre, Lamu Road",     phone:"0711 080 029", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","mpesa"] },
+
+  /* ---------- RIFT VALLEY ---------- */
+  { id:"nakuru",        name:"Naivas Nakuru CBD",        format:"foodmarket", county:"Nakuru",  town:"Nakuru",          address:"Kenyatta Avenue, Nakuru CBD",        phone:"0711 080 030", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","mpesa"] },
+  { id:"naivasha",      name:"Naivas Naivasha",          format:"foodmarket", county:"Nakuru",  town:"Naivasha",        address:"Naivasha Town, Moi Avenue",          phone:"0711 080 031", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+  { id:"eldoret",       name:"Naivas Eldoret",           format:"foodmarket", county:"Uasin Gishu", town:"Eldoret",     address:"Kenyatta Street, Eldoret CBD",       phone:"0711 080 032", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","deli","mpesa"] },
+  { id:"kericho",       name:"Naivas Kericho",           format:"foodmarket", county:"Kericho", town:"Kericho",         address:"Kericho Town, Moi Highway",          phone:"0711 080 033", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+
+  /* ---------- WESTERN ---------- */
+  { id:"kisumu",        name:"Naivas Kisumu Mega",       format:"foodmarket", county:"Kisumu",  town:"Kisumu",          address:"Mega City Mall, Kisumu",             phone:"0711 080 034", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","deli","pharmacy","mpesa"] },
+  { id:"kakamega",      name:"Naivas Kakamega",          format:"foodmarket", county:"Kakamega", town:"Kakamega",       address:"Kakamega Town, Mumias Road",         phone:"0711 080 035", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+  { id:"bungoma",       name:"Naivas Bungoma",           format:"foodmarket", county:"Bungoma", town:"Bungoma",         address:"Bungoma Town Centre, Moi Avenue",    phone:"0711 080 036", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+  { id:"kisii",         name:"Naivas Kisii",             format:"foodmarket", county:"Kisii",   town:"Kisii",           address:"Kisii Town, Hospital Road",          phone:"0711 080 037", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","mpesa"] },
+
+  /* ---------- CENTRAL ---------- */
+  { id:"nyeri",         name:"Naivas Nyeri",             format:"foodmarket", county:"Nyeri",   town:"Nyeri",           address:"Nyeri Town, Kimathi Way",            phone:"0711 080 038", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","mpesa"] },
+  { id:"karatina",      name:"Naivas Karatina",          format:"foodmarket", county:"Nyeri",   town:"Karatina",        address:"Karatina Town, Nyeri–Nyahururu Road", phone:"0711 080 039", openHour:7, closeHour:21, features:["parking","atm","butchery","mpesa"] },
+  { id:"thika",         name:"Naivas Thika",             format:"foodmarket", county:"Kiambu",  town:"Thika",           address:"Thika Town, Kenyatta Highway",       phone:"0711 080 040", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","mpesa"] },
+  { id:"meru",          name:"Naivas Meru",              format:"foodmarket", county:"Meru",    town:"Meru",            address:"Meru Town, Kenyatta Highway",        phone:"0711 080 041", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","mpesa"] },
+  { id:"embu",          name:"Naivas Embu",              format:"foodmarket", county:"Embu",    town:"Embu",            address:"Embu Town, Kenyatta Highway",        phone:"0711 080 042", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+  { id:"nanyuki",       name:"Naivas Nanyuki",           format:"foodmarket", county:"Laikipia", town:"Nanyuki",        address:"Nanyuki Town, Nyeri–Nanyuki Road",   phone:"0711 080 043", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+
+  /* ---------- EASTERN ---------- */
+  { id:"machakos",      name:"Naivas Machakos",          format:"foodmarket", county:"Machakos", town:"Machakos",       address:"Machakos Town, Mumbuni Road",        phone:"0711 080 044", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+  { id:"kitui",         name:"Naivas Kitui",             format:"foodmarket", county:"Kitui",   town:"Kitui",           address:"Kitui Town, Mombasa–Kitui Road",     phone:"0711 080 045", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+  { id:"garissa",       name:"Naivas Garissa",           format:"foodmarket", county:"Garissa", town:"Garissa",         address:"Garissa Town Centre, Kismayu Road",  phone:"0711 080 046", openHour:7,  closeHour:21, features:["parking","atm","butchery","mpesa"] },
+
+  /* ---------- NORTH RIFT ---------- */
+  { id:"kitale",        name:"Naivas Kitale",            format:"foodmarket", county:"Trans Nzoia", town:"Kitale",      address:"Kitale Town, Kenyatta Street",       phone:"0711 080 047", openHour:7,  closeHour:21, features:["parking","atm","butchery","bakery","mpesa"] },
+  { id:"kapsoya",       name:"Naivas Eldoret Kapsoya",   format:"express",    county:"Uasin Gishu", town:"Eldoret",     address:"Kapsoya, Eldoret",                   phone:"0711 080 048", openHour:7,  closeHour:22, features:["atm","mpesa"] }
+];
+
+/* =========================================================
+   HELPERS
+========================================================= */
+const $ = id => document.getElementById(id);
+const openTimeStr = h => {
+  if (h === 0) return "12:00 AM";
+  if (h < 12) return h + ":00 AM";
+  if (h === 12) return "12:00 PM";
+  if (h === 24) return "12:00 AM";
+  return (h - 12) + ":00 PM";
+};
+const formatLabel = f => f === "foodmarket" ? "Foodmarket" : f === "express" ? "Express" : "Hyper";
+
+function isOpenNow(store){
+  const now = new Date().getHours();
+  return now >= store.openHour && now < store.closeHour;
+}
+
+/* =========================================================
+   STATE
+========================================================= */
+let state = { search: "", county: "all", town: "all", format: "all" };
+
+/* =========================================================
+   POPULATE FILTERS
+========================================================= */
+function populateCountyFilter(){
+  const counties = [...new Set(STORES.map(s => s.county))].sort();
+  const sel = $("countyFilter");
+  counties.forEach(c => {
+    const o = document.createElement("option");
+    o.value = c; o.textContent = c;
+    sel.appendChild(o);
+  });
+}
+function populateTownFilter(){
+  const sel = $("townFilter");
+  sel.innerHTML = '<option value="all">All Towns</option>';
+  const towns = [...new Set(
+    STORES.filter(s => state.county === "all" || s.county === state.county)
+          .map(s => s.town)
+  )].sort();
+  towns.forEach(t => {
+    const o = document.createElement("option");
+    o.value = t; o.textContent = t;
+    sel.appendChild(o);
+  });
+}
+
+/* =========================================================
+   RENDER
+========================================================= */
+function renderStores(){
+  const grid = $("storesGrid");
+  const resultsText = $("resultsText");
+  const resetBtn = $("resetBtn");
+  const noResults = $("noResults");
+
+  const q = state.search.toLowerCase().trim();
+
+  let list = STORES.filter(s => {
+    if (state.county !== "all" && s.county !== state.county) return false;
+    if (state.town !== "all" && s.town !== state.town) return false;
+    if (state.format !== "all" && s.format !== state.format) return false;
+    if (q && !(s.name.toLowerCase().includes(q) || s.town.toLowerCase().includes(q) || s.county.toLowerCase().includes(q) || s.address.toLowerCase().includes(q))) return false;
+    return true;
+  });
+
+  const hasFilters = state.search || state.county !== "all" || state.town !== "all" || state.format !== "all";
+  resetBtn.style.display = hasFilters ? "inline-flex" : "none";
+
+  resultsText.innerHTML = `Showing <strong>${list.length}</strong> of <strong>${STORES.length}</strong> branches`;
+
+  if (list.length === 0){
+    grid.innerHTML = "";
+    noResults.classList.add("show");
+    return;
+  }
+  noResults.classList.remove("show");
+
+  grid.innerHTML = list.map(s => {
+    const open = isOpenNow(s);
+    const featuresHtml = s.features.map(f => {
+      const info = FEATURES_LABELS[f];
+      if (!info) return "";
+      return `<span class="feature"><i class="fa-solid ${info.icon}"></i> ${info.label}</span>`;
+    }).join("");
+
+    const mapsQuery = encodeURIComponent(s.name + " " + s.town + " Kenya");
+    const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${mapsQuery}`;
+    const telHref = "tel:" + s.phone.replace(/\s+/g, "");
+
+    return `
+      <article class="store-card ${s.format}">
+        <div class="store-head">
+          <div class="store-name-wrap">
+            <h3>${s.name}</h3>
+            <span class="store-format ${s.format}">${formatLabel(s.format)}</span>
+          </div>
+          <span class="status-badge ${open ? "open" : "closed"}">
+            <i class="fa-solid fa-circle"></i> ${open ? "Open now" : "Closed"}
+          </span>
+        </div>
+        <div class="store-body">
+          <div class="store-info">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>${s.address}<br><strong style="color:var(--green-deep)">${s.town}, ${s.county} County</strong></span>
+          </div>
+          <div class="store-info">
+            <i class="fa-solid fa-clock"></i>
+            <span>${openTimeStr(s.openHour)} – ${openTimeStr(s.closeHour)} daily</span>
+          </div>
+          <div class="store-info">
+            <i class="fa-solid fa-phone"></i>
+            <span><a href="${telHref}" style="color:var(--green-deep);font-weight:600">${s.phone}</a></span>
+          </div>
+          ${featuresHtml ? `<div class="features">${featuresHtml}</div>` : ""}
+        </div>
+        <div class="store-actions">
+          <a href="${mapsUrl}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+            <i class="fa-solid fa-diamond-turn-right"></i> Directions
+          </a>
+          <a href="${telHref}" class="btn btn-ghost btn-sm">
+            <i class="fa-solid fa-phone"></i> Call
+          </a>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+/* =========================================================
+   EVENT LISTENERS
+========================================================= */
+function syncSearchInputs(value){
+  $("heroSearch").value = value;
+  state.search = value;
+  renderStores();
+}
+
+$("heroSearch").addEventListener("input", e => {
+  state.search = e.target.value;
+  renderStores();
+});
+
+$("countyFilter").addEventListener("change", e => {
+  state.county = e.target.value;
+  state.town = "all";
+  populateTownFilter();
+  renderStores();
+});
+
+$("townFilter").addEventListener("change", e => {
+  state.town = e.target.value;
+  renderStores();
+});
+
+$("formatTabs").addEventListener("click", e => {
+  const btn = e.target.closest(".format-tab");
+  if (!btn) return;
+  document.querySelectorAll(".format-tab").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  state.format = btn.dataset.format;
+  renderStores();
+});
+
+function resetAllFilters(){
+  state = { search: "", county: "all", town: "all", format: "all" };
+  $("heroSearch").value = "";
+  $("countyFilter").value = "all";
+  populateTownFilter();
+  $("townFilter").value = "all";
+  document.querySelectorAll(".format-tab").forEach(b => b.classList.remove("active"));
+  document.querySelector('.format-tab[data-format="all"]').classList.add("active");
+  renderStores();
+}
+$("resetBtn").addEventListener("click", resetAllFilters);
+$("resetFromNoResults").addEventListener("click", resetAllFilters);
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+$("menuToggle").addEventListener("click", () => {
+  $("navLinks").classList.toggle("open");
+});
+
+/* =========================================================
+   INIT
+========================================================= */
+populateCountyFilter();
+populateTownFilter();
+renderStores();
+</script>
+
+</body>
+</html>
